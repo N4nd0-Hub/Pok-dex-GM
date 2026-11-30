@@ -344,6 +344,20 @@ window.POKEDEX_EVOLUTION_SETUP = function (api) {
         baseStats:stats,category:clean(r.category),description:clean(r.description),requirements,level};
     });
   }
+  /* Espécie publicada sem nenhuma edição pendente: mudar só o vínculo evolutivo
+     não deve esconder a evolução do site e da ficha até alguém lembrar de
+     republicar. Essas são republicadas na hora; as que têm outras edições
+     pendentes continuam esperando o GM publicar. */
+  const inSync=s=>Boolean(s&&s.status==='published'&&s.publishedRevision!=null&&Number(s.revision)===Number(s.publishedRevision)&&!s.repository?.sourceOnly);
+  async function republishLinks(ids){
+    const done=[],failed=[];
+    for(const id of ids){
+      const r=await app.client.rpc('pokedex_publish',{p_id:id});
+      const name=byId(app.items,id)?.name||id;
+      if(r.error)failed.push(`${name}: ${r.error.message}`);else done.push(name);
+    }
+    return {done,failed};
+  }
   async function saveChain(){
     if(!isEditable()||!wizard||wizard.saving)return;
     let entries;
@@ -357,6 +371,7 @@ window.POKEDEX_EVOLUTION_SETUP = function (api) {
     const btn=document.getElementById('chainSaveButton');if(btn){btn.disabled=true;btn.textContent='Salvando estágios…';}
     let publishErrors=[];const publishedNames=[],publishedIds=[];
     const inherit=inheritedData(entries);
+    const syncedBefore=entries.filter(e=>e.existing&&inSync(byId(app.items,e.id))).map(e=>e.id);
     try {
       if(app.mode==='demo'){
         const ids=entries.map(e=>e.id), names=entries.map(e=>e.existing?byId(app.items,e.id).name:e.name);
@@ -433,7 +448,13 @@ window.POKEDEX_EVOLUTION_SETUP = function (api) {
           }
         }
       }
-      if(app.mode!=='demo'&&(arts.length||shouldPublish))await loadCatalog();
+      if(app.mode!=='demo'&&!shouldPublish&&syncedBefore.length){
+        if(btn)btn.textContent='Atualizando o site…';
+        const r=await republishLinks(syncedBefore);
+        publishedNames.push(...r.done);publishedIds.push(...syncedBefore.filter(id=>r.done.includes(byId(app.items,id)?.name||id)));
+        publishErrors.push(...r.failed);
+      }
+      if(app.mode!=='demo'&&(arts.length||shouldPublish||syncedBefore.length))await loadCatalog();
       const snapshot=clone(entries), msg=publishErrors.length?
         `Linha salva, mas ${publishErrors.length} item(ns) precisam de atenção.`:
         shouldPublish?`${entries.length} estágio(s) salvos e publicados.`:
@@ -693,6 +714,7 @@ window.POKEDEX_EVOLUTION_SETUP = function (api) {
     const ce={...child.evolution,chainId:cid,stage:(Number(parent.evolution?.stage)||0)+1,
       previousId:parent.id,previous:parent.name,requirements:requirement||'Nível '+level,level};
     const btn=document.getElementById('splitSaveButton');if(btn){btn.disabled=true;btn.textContent='Vinculando…';}
+    const syncedBefore=[parent,child].filter(inSync).map(s=>s.id);let pubNote='';
     try{
       if(app.mode==='demo'){
         for(const [item,evo] of [[parent,pe],[child,ce]]){
@@ -715,9 +737,15 @@ window.POKEDEX_EVOLUTION_SETUP = function (api) {
           if(rollback.error)console.warn('Reversão manual pode ser necessária',rollback.error);
           throw c.error||Error('A evolução foi alterada em outra sessão.');
         }
+        if(syncedBefore.length){
+          if(btn)btn.textContent='Atualizando o site…';
+          const r=await republishLinks(syncedBefore);
+          pubNote=r.failed.length?` Não consegui republicar: ${r.failed.join('; ')}.`:` ${r.done.join(' e ')} já ${r.done.length>1?'aparecem':'aparece'} com a evolução no site e na ficha.`;
+        }
         await loadCatalog();
       }
-      closeModal(true);render();toast('Evolução alternativa vinculada. Publique as fichas alteradas quando estiverem prontas.','success');
+      const pending=[parent,child].filter(s=>s.status==='published'&&!syncedBefore.includes(s.id)).map(s=>s.name);
+      closeModal(true);render();toast('Evolução vinculada.'+pubNote+(pending.length?` ${pending.join(' e ')} ${pending.length>1?'têm':'tem'} outras edições pendentes: publique quando estiverem prontas.`:''),'success');
     }catch(e){toast('Erro ao vincular: '+(e.message||e),'error');}
     finally{if(btn&&document.contains(btn)){btn.disabled=false;btn.textContent='Vincular evolução';}}
   }
