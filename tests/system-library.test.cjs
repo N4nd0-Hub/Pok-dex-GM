@@ -97,3 +97,24 @@ test('a versão GM tem preferência; os moves da ficha preservam efeitos e preci
     assert.ok(mapped.text.includes(move.description), move.name);
   }
 });
+
+test('lê os bancos nos arquivos da ficha e soma os 18 Domínios às Abilities', async () => {
+  const semDominios = { ...snapshot, abilities: snapshot.abilities.filter(row => row.section !== 'Domínios') };
+  const doms = snapshot.abilities.filter(row => row.section === 'Domínios');
+  assert.equal(doms.length, 18);
+  const files = {
+    'scripts/app-core.js?v=9': sourceHTML(semDominios),
+    'scripts/domains-v8.js?v=9': 'const DOMAINS=[' + doms.map(row => '\n    {name:' + JSON.stringify(row.name) + ',type:"Fire",domain:"X",\n     description:' + JSON.stringify(row.description) + '}').join(',') + '\n  ];'
+  };
+  const context = runtime(async url => {
+    if (url === './system-bank.json') return { ok: true, json: async () => semDominios };
+    const file = Object.keys(files).find(name => String(url).endsWith(name));
+    return { ok: true, headers: { get: () => 'etag-' }, text: async () => file ? files[file] : '<script src="scripts/app-core.js?v=9" defer></script><script src="scripts/domains-v8.js?v=9"></script>' };
+  });
+  vm.runInContext('globalThis.URL=undefined', context); context.URL = URL;
+  vm.runInContext(fs.readFileSync(path.join(root, 'system-library.js'), 'utf8'), context);
+  const library = context.window.POKEDEX_SYSTEM_LIBRARY;
+  await library.ready; await library.refresh();
+  assert.equal(library.status, 'synced');
+  assert.equal(library.data.abilities.filter(row => row.section === 'Domínios').length, 18);
+});

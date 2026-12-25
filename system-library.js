@@ -64,6 +64,19 @@
     throw Error('O banco da ficha está incompleto: ' + name);
   }
 
+  // Domínios: Abilities exclusivas dos Pokémon Apex, em scripts/domains-v8.js da ficha.
+  function extractDomains(code) {
+    if (!code) return [];
+    return extractArray(code.replace(/([{,]\s*)(name|type|domain|description):(?=")/g, '$1"$2":'), 'DOMAINS');
+  }
+  function withDomains(abilities, domains) {
+    const known = new Set(abilities.map(row => normalize(row.name)));
+    return abilities.concat(domains.filter(row => !known.has(normalize(row.name))).map(row => ({
+      name: row.name, description: row.description, section: 'Domínios', sectionFull: 'Domínios',
+      source: 'Domínios', priority: 'primary', order: 999
+    })));
+  }
+
   async function fetchFromSheet() {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 25000);
@@ -76,12 +89,22 @@
       if (tag && bank.sourceETag === tag) return bank;
       const response = await fetch(SOURCE, { cache: 'no-cache', signal: controller.signal });
       if (!response.ok) throw Error('Não foi possível ler o banco da ficha.');
-      const html = await response.text();
+      const page = await response.text();
+      // Os bancos ficam em arquivos à parte da página da ficha; o endereço vem dela, com a versão certa.
+      const read = async file => {
+        const src = new RegExp('src="(' + file.replace(/[.\\/]/g, '\\$&') + '[^"]*)"').exec(page)?.[1];
+        if (!src) return '';
+        const part = await fetch(new URL(src, SOURCE).href, { cache: 'no-cache', signal: controller.signal });
+        if (!part.ok) throw Error('Não foi possível ler o banco da ficha.');
+        return part.text();
+      };
+      const html = /\bconst\s+CUSTOM_ABILITY_BANK\s*=/.test(page) ? page : await read('scripts/app-core.js');
+      const domains = extractDomains(await read('scripts/domains-v8.js'));
       return validate({
         schema: 'heaven-and-hell-system-v1', title: 'Ficha Pokémon · Heaven & Hell',
         sourceUrl: SOURCE, revision: tag || response.headers?.get('last-modified') || 'ficha-atual',
         sourceETag: tag || response.headers?.get('etag') || '',
-        abilities: extractArray(html, 'CUSTOM_ABILITY_BANK'),
+        abilities: withDomains(extractArray(html, 'CUSTOM_ABILITY_BANK'), domains),
         moves: extractArray(html, 'CUSTOM_MOVE_BANK'),
         rules: extractArray(html, 'HHRPG_RULES')
       });

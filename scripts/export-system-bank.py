@@ -17,13 +17,22 @@ def read_constant(html, name):
     return value
 
 
-def export(source, output, source_etag=None):
+def read_domains(path):
+    """Domínios da ficha (scripts/domains-v8.js), no formato das outras Abilities."""
+    code = re.sub(r'([{,]\s*)(name|type|domain|description):(?=")', r'\1"\2":', path.read_text(encoding="utf-8"))
+    return [{"name": d["name"], "description": d["description"], "section": "Domínios", "sectionFull": "Domínios",
+             "source": "Domínios", "priority": "primary", "order": 999} for d in read_constant(code, "DOMAINS")]
+
+
+def export(source, output, source_etag=None, domains=None):
     html = source.read_text(encoding="utf-8")
     banks = {
         "abilities": read_constant(html, "CUSTOM_ABILITY_BANK"),
         "moves": read_constant(html, "CUSTOM_MOVE_BANK"),
         "rules": read_constant(html, "HHRPG_RULES"),
     }
+    if domains:
+        banks["abilities"] += read_domains(domains)
     for key, rows in banks.items():
         field = "id" if key == "rules" else "name"
         names = [str(row.get(field, "")).strip().casefold() for row in rows]
@@ -46,8 +55,9 @@ def export(source, output, source_etag=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--input", type=Path, required=True, help="scripts/app-core.js da ficha")
     parser.add_argument("--output", type=Path, default=Path("system-bank.json"))
     parser.add_argument("--source-etag", help="ETag da ficha publicada, opcional")
+    parser.add_argument("--domains", type=Path, help="scripts/domains-v8.js da ficha")
     args = parser.parse_args()
-    export(args.input, args.output, args.source_etag)
+    export(args.input, args.output, args.source_etag, args.domains)
