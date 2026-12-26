@@ -524,6 +524,30 @@
       "É considerado um move sonoro."
     ],
     "description": "O usuário assobia uma melodia incompleta que faz o alvo perder a noção de direção. Aplica Confusion por 1d3 turnos. Caso o alvo já esteja com a Precisão reduzida, também sofre -1 Estágio de Sp.Def. Não pode aplicar novamente Confusion enquanto a condição anterior ainda estiver ativa."
+  },
+  {
+    "id": "sky-gallop",
+    "name": "Sky Gallop",
+    "type": "Electric",
+    "category": "Physical",
+    "power": 100,
+    "powerLabel": "",
+    "accuracy": 75,
+    "accuracyLabel": "",
+    "alwaysHits": false,
+    "effectChance": 20,
+    "source": "custom",
+    "tags": [
+      "Contato",
+      "Electric + Flying",
+      "STAB duplo"
+    ],
+    "learnableBy": [
+      "Raikirin"
+    ],
+    "learnRule": "",
+    "specialRules": [],
+    "description": "Contato. Causa dano dos tipos Electric e Flying ao mesmo tempo: a fraqueza do alvo conta os dois e cada tipo dá o próprio STAB. Tem 20% de chance de causar Paralysis no alvo."
   }
 ];
   const normalizeApiSlug=value=>String(value||'').trim().toLowerCase()
