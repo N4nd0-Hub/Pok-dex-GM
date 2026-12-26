@@ -1,0 +1,181 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "lamplace",
+  "name": "Lamplace",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 39,
+  "category": "Pokémon Lampião",
+  "description": "A luz dentro da cabeça alimenta os dois braços, que flutuam soltos do corpo.",
+  "type1": "Electric",
+  "type2": "Ghost",
+  "baseStats": {
+    "hp": 60,
+    "atk": 35,
+    "def": 55,
+    "spa": 100,
+    "spd": 70,
+    "spe": 85
+  },
+  "abilities": [
+    "Levitate"
+  ],
+  "moves": [
+    {
+      "name": "Astonish",
+      "learn": "Lv. 1",
+      "text": "30% de chance de causar Flinch."
+    },
+    {
+      "name": "Thunder Shock",
+      "learn": "Lv. 1",
+      "text": "10% de chance de causar Paralysis."
+    },
+    {
+      "name": "Confuse Ray",
+      "learn": "Lv. 5",
+      "text": "Deixa o alvo confuso."
+    },
+    {
+      "name": "Charge",
+      "learn": "Lv. 9",
+      "text": "O próximo Move Electric do usuário causa o dobro de dano. Também aumenta a Sp. Def do usuário em 1 estágio."
+    },
+    {
+      "name": "Spark",
+      "learn": "Lv. 13",
+      "text": "30% de chance de causar Paralysis."
+    },
+    {
+      "name": "Spirit Flicker",
+      "type": "Ghost",
+      "category": "Special",
+      "power": 50,
+      "accuracy": 90,
+      "text": "20% de chance de causar Flinch. Se o alvo estiver com Sleep ou confuso, causa +1 dado da QD de dano (o espírito aproveita a mente enfraquecida).",
+      "learn": "Lv. 17"
+    },
+    {
+      "name": "Thunder Wave",
+      "learn": "Lv. 20",
+      "text": "Causa Paralysis no alvo."
+    },
+    {
+      "name": "Night Shade",
+      "learn": "Lv. 24",
+      "text": "Causa dano fixo igual ao nível do usuário."
+    },
+    {
+      "name": "Charge Beam",
+      "learn": "Lv. 28",
+      "text": "70% de chance de aumentar o Sp. Atk do usuário em 1 estágio."
+    },
+    {
+      "name": "Hex",
+      "learn": "Lv. 32",
+      "text": "O Power dobra se o alvo estiver com algum status."
+    },
+    {
+      "name": "Electro Ball",
+      "learn": "Lv. 36",
+      "text": "Quanto mais rápido o usuário for em relação ao alvo, maior o Power (até 150)."
+    },
+    {
+      "name": "Shadow Ball",
+      "learn": "Lv. 40",
+      "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+    },
+    {
+      "name": "Discharge",
+      "learn": "Lv. 44",
+      "text": "30% de chance de causar Paralysis."
+    },
+    {
+      "name": "Eerie Impulse",
+      "learn": "Lv. 47",
+      "text": "Reduz o Sp. Atk do alvo em 2 estágios."
+    },
+    {
+      "name": "Thunderbolt",
+      "learn": "Lv. 50",
+      "text": "10% de chance de causar Paralysis."
+    },
+    {
+      "name": "Destiny Bond",
+      "learn": "Lv. 54"
+    },
+    {
+      "name": "Electric Terrain",
+      "learn": "Lv. 58",
+      "text": "Cria Electric Terrain por 5 turnos: quem está no chão não dorme e causa mais dano com Moves Electric."
+    },
+    {
+      "name": "Thunder",
+      "learn": "Lv. 62",
+      "text": "30% de chance de causar Paralysis."
+    },
+    {
+      "name": "Volt Switch",
+      "learn": "TM / treinamento",
+      "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+    },
+    {
+      "name": "Will-O-Wisp",
+      "learn": "TM / treinamento",
+      "text": "Causa Burn no alvo."
+    },
+    {
+      "name": "Calm Mind",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Energy Ball",
+      "learn": "TM / treinamento",
+      "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+    },
+    {
+      "name": "Dazzling Gleam",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Psychic",
+      "learn": "TM / treinamento",
+      "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+    },
+    {
+      "name": "Rain Dance",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Light Screen",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Taunt",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Substitute",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Rest",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "bulbwick",
+    "next": "cephalure",
+    "level": "41",
+    "requirements": "Nível 41"
+  },
+  "specialRules": "",
+  "art": "artes/lamplace.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-26T09:00:00Z"
+}
