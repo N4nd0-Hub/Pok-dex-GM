@@ -716,6 +716,694 @@
       }
     },
     {
+      "id": "6847ff18-d9b1-53a0-8753-c2ad9bac6435",
+      "slug": "bulbwick",
+      "dex": 38,
+      "name": "Bulbwick",
+      "classification": "fakemon",
+      "category": "Pokémon Lâmpada",
+      "description": "Flutua devagar no escuro, com uma luz fraca acesa dentro do corpo.",
+      "type1": "Electric",
+      "type2": "Ghost",
+      "baseStats": {
+        "hp": 50,
+        "atk": 25,
+        "def": 40,
+        "spa": 65,
+        "spd": 55,
+        "spe": 70
+      },
+      "abilities": [
+        {
+          "name": "Levitate",
+          "text": "O usuário é imune a Moves Ground e a efeitos que exigem contato com o chão, incluindo Spikes, Toxic Spikes, Sticky Web e Arena Trap. Também pode atravessar terreno difícil sem sofrer penalidades de movimento."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Astonish",
+          "type": "Ghost",
+          "category": "Physical",
+          "power": 30,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "30% de chance de causar Flinch."
+        },
+        {
+          "name": "Thunder Shock",
+          "type": "Electric",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Confuse Ray",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 5",
+          "text": "Deixa o alvo confuso."
+        },
+        {
+          "name": "Charge",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "O próximo Move Electric do usuário causa o dobro de dano. Também aumenta a Sp. Def do usuário em 1 estágio."
+        },
+        {
+          "name": "Spark",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 13",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Spirit Flicker",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 17",
+          "text": "20% de chance de causar Flinch. Se o alvo estiver com Sleep ou confuso, causa +1 dado da QD de dano (o espírito aproveita a mente enfraquecida)."
+        },
+        {
+          "name": "Thunder Wave",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 20",
+          "text": "Causa Paralysis no alvo."
+        },
+        {
+          "name": "Night Shade",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Causa dano fixo igual ao nível do usuário."
+        },
+        {
+          "name": "Charge Beam",
+          "type": "Electric",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 28",
+          "text": "70% de chance de aumentar o Sp. Atk do usuário em 1 estágio."
+        },
+        {
+          "name": "Hex",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 32",
+          "text": "O Power dobra se o alvo estiver com algum status."
+        },
+        {
+          "name": "Electro Ball",
+          "type": "Electric",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 36",
+          "text": "Quanto mais rápido o usuário for em relação ao alvo, maior o Power (até 150)."
+        },
+        {
+          "name": "Shadow Ball",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 40",
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Discharge",
+          "type": "Electric",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 44",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Eerie Impulse",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 47",
+          "text": "Reduz o Sp. Atk do alvo em 2 estágios."
+        },
+        {
+          "name": "Thunderbolt",
+          "type": "Electric",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 50",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Thunder",
+          "type": "Electric",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 70,
+          "accuracyCanonical": 70,
+          "learn": "TM / treinamento",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Volt Switch",
+          "type": "Electric",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Will-O-Wisp",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "TM / treinamento",
+          "text": "Causa Burn no alvo."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Energy Ball",
+          "type": "Grass",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Psychic",
+          "type": "Psychic",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Light Screen",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Dura 3 turnos e protege todos os aliados do lado do usuário; com Light Clay dura 5 turnos. Quando um aliado sofre dano de golpe Especial, reduz o dano final em Nível do usuário ÷ 2 como dano fixo. Críticos ignoram Light Screen. Super efetivo continua aplicando suas regras normalmente; a Screen entra apenas no final como corte fixo.\n\nPrecisão especial: —.\nTags: Rework • Screen • Redução Especial • Time Side."
+        },
+        {
+          "name": "Taunt",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Provoca o alvo por 3 turnos, impedindo-o de usar Moves Status."
+        },
+        {
+          "name": "Substitute",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Consome 1/4 do HP máximo do usuário para criar um substituto que recebe ataques e bloqueia efeitos de status conforme as regras do Move, até ser destruído."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Rest",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário dorme por 2 turnos e recupera completamente seu HP."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "Lamplace",
+        "level": "",
+        "requirements": "",
+        "chainId": "8cbfa05e-439b-54fd-9791-bc1df652510c",
+        "stage": 0,
+        "previousId": null,
+        "nextIds": [
+          "e240d84e-5b84-51dd-8cd6-f0fd1ca2fe37"
+        ]
+      },
+      "specialRules": "Convergente de Litwick.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/bulbwick.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-26T09:00:00Z",
+      "updatedAt": "2026-12-26T09:00:00Z",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "repository": {
+        "key": "bulbwick",
+        "file": "pokemons/bulbwick.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "a6484589-66b0-5d03-9bb0-5d1dc3150698",
+      "slug": "cephalure",
+      "dex": 40,
+      "name": "Cephalure",
+      "classification": "fakemon",
+      "category": "Pokémon Lustre",
+      "description": "Atrai a presa com o brilho da cabeça e a prende nos tentáculos elétricos.",
+      "type1": "Electric",
+      "type2": "Ghost",
+      "baseStats": {
+        "hp": 75,
+        "atk": 45,
+        "def": 75,
+        "spa": 145,
+        "spd": 85,
+        "spe": 105
+      },
+      "abilities": [
+        {
+          "name": "Levitate",
+          "text": "O usuário é imune a Moves Ground e a efeitos que exigem contato com o chão, incluindo Spikes, Toxic Spikes, Sticky Web e Arena Trap. Também pode atravessar terreno difícil sem sofrer penalidades de movimento."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Astonish",
+          "type": "Ghost",
+          "category": "Physical",
+          "power": 30,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "30% de chance de causar Flinch."
+        },
+        {
+          "name": "Thunder Shock",
+          "type": "Electric",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Confuse Ray",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 5",
+          "text": "Deixa o alvo confuso."
+        },
+        {
+          "name": "Charge",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "O próximo Move Electric do usuário causa o dobro de dano. Também aumenta a Sp. Def do usuário em 1 estágio."
+        },
+        {
+          "name": "Spark",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 13",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Spirit Flicker",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 17",
+          "text": "20% de chance de causar Flinch. Se o alvo estiver com Sleep ou confuso, causa +1 dado da QD de dano (o espírito aproveita a mente enfraquecida)."
+        },
+        {
+          "name": "Thunder Wave",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 20",
+          "text": "Causa Paralysis no alvo."
+        },
+        {
+          "name": "Night Shade",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Causa dano fixo igual ao nível do usuário."
+        },
+        {
+          "name": "Charge Beam",
+          "type": "Electric",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 28",
+          "text": "70% de chance de aumentar o Sp. Atk do usuário em 1 estágio."
+        },
+        {
+          "name": "Hex",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 32",
+          "text": "O Power dobra se o alvo estiver com algum status."
+        },
+        {
+          "name": "Electro Ball",
+          "type": "Electric",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 36",
+          "text": "Quanto mais rápido o usuário for em relação ao alvo, maior o Power (até 150)."
+        },
+        {
+          "name": "Shadow Ball",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 40",
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Discharge",
+          "type": "Electric",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 44",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Eerie Impulse",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 47",
+          "text": "Reduz o Sp. Atk do alvo em 2 estágios."
+        },
+        {
+          "name": "Thunderbolt",
+          "type": "Electric",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 50",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Destiny Bond",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 54",
+          "text": "Se o usuário desmaiar antes do seu próximo turno, o Pokémon que o derrubou também desmaia."
+        },
+        {
+          "name": "Electric Terrain",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 58",
+          "text": "Cria Electric Terrain por 5 turnos: quem está no chão não dorme e causa mais dano com Moves Electric."
+        },
+        {
+          "name": "Thunder",
+          "type": "Electric",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 70,
+          "accuracyCanonical": 70,
+          "learn": "Lv. 62",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Volt Switch",
+          "type": "Electric",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Will-O-Wisp",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "TM / treinamento",
+          "text": "Causa Burn no alvo."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Energy Ball",
+          "type": "Grass",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Psychic",
+          "type": "Psychic",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Light Screen",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Dura 3 turnos e protege todos os aliados do lado do usuário; com Light Clay dura 5 turnos. Quando um aliado sofre dano de golpe Especial, reduz o dano final em Nível do usuário ÷ 2 como dano fixo. Críticos ignoram Light Screen. Super efetivo continua aplicando suas regras normalmente; a Screen entra apenas no final como corte fixo.\n\nPrecisão especial: —.\nTags: Rework • Screen • Redução Especial • Time Side."
+        },
+        {
+          "name": "Taunt",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Provoca o alvo por 3 turnos, impedindo-o de usar Moves Status."
+        },
+        {
+          "name": "Substitute",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Consome 1/4 do HP máximo do usuário para criar um substituto que recebe ataques e bloqueia efeitos de status conforme as regras do Move, até ser destruído."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Rest",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário dorme por 2 turnos e recupera completamente seu HP."
+        }
+      ],
+      "evolution": {
+        "previous": "Lamplace",
+        "next": "",
+        "level": "",
+        "requirements": "Dusk Stone",
+        "chainId": "8cbfa05e-439b-54fd-9791-bc1df652510c",
+        "stage": 2,
+        "previousId": "e240d84e-5b84-51dd-8cd6-f0fd1ca2fe37",
+        "nextIds": []
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/cephalure.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-26T09:00:00Z",
+      "updatedAt": "2026-12-26T09:00:00Z",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "repository": {
+        "key": "cephalure",
+        "file": "pokemons/cephalure.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "6d4586dd-0b12-54ce-abe1-fce86ed21c12",
       "slug": "kabukid",
       "dex": 36,
@@ -950,6 +1638,361 @@
       "repository": {
         "key": "kabukid",
         "file": "pokemons/kabukid.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "e240d84e-5b84-51dd-8cd6-f0fd1ca2fe37",
+      "slug": "lamplace",
+      "dex": 39,
+      "name": "Lamplace",
+      "classification": "fakemon",
+      "category": "Pokémon Lampião",
+      "description": "A luz dentro da cabeça alimenta os dois braços, que flutuam soltos do corpo.",
+      "type1": "Electric",
+      "type2": "Ghost",
+      "baseStats": {
+        "hp": 60,
+        "atk": 35,
+        "def": 55,
+        "spa": 100,
+        "spd": 70,
+        "spe": 85
+      },
+      "abilities": [
+        {
+          "name": "Levitate",
+          "text": "O usuário é imune a Moves Ground e a efeitos que exigem contato com o chão, incluindo Spikes, Toxic Spikes, Sticky Web e Arena Trap. Também pode atravessar terreno difícil sem sofrer penalidades de movimento."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Astonish",
+          "type": "Ghost",
+          "category": "Physical",
+          "power": 30,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "30% de chance de causar Flinch."
+        },
+        {
+          "name": "Thunder Shock",
+          "type": "Electric",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Confuse Ray",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 5",
+          "text": "Deixa o alvo confuso."
+        },
+        {
+          "name": "Charge",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "O próximo Move Electric do usuário causa o dobro de dano. Também aumenta a Sp. Def do usuário em 1 estágio."
+        },
+        {
+          "name": "Spark",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 13",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Spirit Flicker",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 17",
+          "text": "20% de chance de causar Flinch. Se o alvo estiver com Sleep ou confuso, causa +1 dado da QD de dano (o espírito aproveita a mente enfraquecida)."
+        },
+        {
+          "name": "Thunder Wave",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 20",
+          "text": "Causa Paralysis no alvo."
+        },
+        {
+          "name": "Night Shade",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Causa dano fixo igual ao nível do usuário."
+        },
+        {
+          "name": "Charge Beam",
+          "type": "Electric",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 28",
+          "text": "70% de chance de aumentar o Sp. Atk do usuário em 1 estágio."
+        },
+        {
+          "name": "Hex",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 32",
+          "text": "O Power dobra se o alvo estiver com algum status."
+        },
+        {
+          "name": "Electro Ball",
+          "type": "Electric",
+          "category": "Special",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 36",
+          "text": "Quanto mais rápido o usuário for em relação ao alvo, maior o Power (até 150)."
+        },
+        {
+          "name": "Shadow Ball",
+          "type": "Ghost",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 40",
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Discharge",
+          "type": "Electric",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 44",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Eerie Impulse",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 47",
+          "text": "Reduz o Sp. Atk do alvo em 2 estágios."
+        },
+        {
+          "name": "Thunderbolt",
+          "type": "Electric",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 50",
+          "text": "10% de chance de causar Paralysis."
+        },
+        {
+          "name": "Destiny Bond",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 54",
+          "text": "Se o usuário desmaiar antes do seu próximo turno, o Pokémon que o derrubou também desmaia."
+        },
+        {
+          "name": "Electric Terrain",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 58",
+          "text": "Cria Electric Terrain por 5 turnos: quem está no chão não dorme e causa mais dano com Moves Electric."
+        },
+        {
+          "name": "Thunder",
+          "type": "Electric",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 70,
+          "accuracyCanonical": 70,
+          "learn": "Lv. 62",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Volt Switch",
+          "type": "Electric",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Will-O-Wisp",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "TM / treinamento",
+          "text": "Causa Burn no alvo."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Energy Ball",
+          "type": "Grass",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Psychic",
+          "type": "Psychic",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Light Screen",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Dura 3 turnos e protege todos os aliados do lado do usuário; com Light Clay dura 5 turnos. Quando um aliado sofre dano de golpe Especial, reduz o dano final em Nível do usuário ÷ 2 como dano fixo. Críticos ignoram Light Screen. Super efetivo continua aplicando suas regras normalmente; a Screen entra apenas no final como corte fixo.\n\nPrecisão especial: —.\nTags: Rework • Screen • Redução Especial • Time Side."
+        },
+        {
+          "name": "Taunt",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Provoca o alvo por 3 turnos, impedindo-o de usar Moves Status."
+        },
+        {
+          "name": "Substitute",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Consome 1/4 do HP máximo do usuário para criar um substituto que recebe ataques e bloqueia efeitos de status conforme as regras do Move, até ser destruído."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Rest",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário dorme por 2 turnos e recupera completamente seu HP."
+        }
+      ],
+      "evolution": {
+        "previous": "Bulbwick",
+        "next": "Cephalure",
+        "level": "41",
+        "requirements": "Nível 41",
+        "chainId": "8cbfa05e-439b-54fd-9791-bc1df652510c",
+        "stage": 1,
+        "previousId": "6847ff18-d9b1-53a0-8753-c2ad9bac6435",
+        "nextIds": [
+          "a6484589-66b0-5d03-9bb0-5d1dc3150698"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/lamplace.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-26T09:00:00Z",
+      "updatedAt": "2026-12-26T09:00:00Z",
+      "publishedAt": "2026-12-26T09:00:00Z",
+      "repository": {
+        "key": "lamplace",
+        "file": "pokemons/lamplace.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -2704,7 +3747,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Tem 30% de chance de causar Flinch no alvo."
+          "text": "30% de chance de causar Flinch."
         },
         {
           "name": "Disable",
@@ -2744,7 +3787,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10",
-          "text": "Confuses o alvo."
+          "text": "Deixa o alvo confuso."
         },
         {
           "name": "Round",
@@ -2774,7 +3817,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 17",
-          "text": "Has double Poder if o alvo tem major status ailment."
+          "text": "O Power dobra se o alvo estiver com algum status."
         },
         {
           "name": "Will-O-Wisp",
@@ -2784,7 +3827,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 20",
-          "text": "Burns o alvo."
+          "text": "Causa Burn no alvo."
         },
         {
           "name": "Lost Lullaby",
@@ -2844,7 +3887,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Inflicts dano equal to o usuário’s level."
+          "text": "Causa dano fixo igual ao nível do usuário."
         },
         {
           "name": "Snarl",
@@ -2914,7 +3957,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Tem 20% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Energy Ball",
@@ -2924,7 +3967,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Hyper Voice",
@@ -4205,7 +5248,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1 / lembrança",
-          "text": "Tem 30% de chance de causar Flinch no alvo."
+          "text": "30% de chance de causar Flinch."
         },
         {
           "name": "Disable",
@@ -4245,7 +5288,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10 / herdado",
-          "text": "Confuses o alvo."
+          "text": "Deixa o alvo confuso."
         },
         {
           "name": "Round",
@@ -4275,7 +5318,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 17 / herdado",
-          "text": "Has double Poder if o alvo tem major status ailment."
+          "text": "O Power dobra se o alvo estiver com algum status."
         },
         {
           "name": "Will-O-Wisp",
@@ -4285,7 +5328,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 20 / herdado",
-          "text": "Burns o alvo."
+          "text": "Causa Burn no alvo."
         },
         {
           "name": "Lost Lullaby",
@@ -4365,7 +5408,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 40",
-          "text": "Tem 20% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Protect",
@@ -4465,7 +5508,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Inflicts dano equal to o usuário’s level."
+          "text": "Causa dano fixo igual ao nível do usuário."
         },
         {
           "name": "Snarl",
@@ -4495,7 +5538,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "TM / treinamento",
-          "text": "Paralyzes o alvo."
+          "text": "Causa Paralysis no alvo."
         },
         {
           "name": "Rest",
@@ -4535,7 +5578,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Hyper Voice",
@@ -4630,7 +5673,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1 / lembrança",
-          "text": "Tem 30% de chance de causar Flinch no alvo."
+          "text": "30% de chance de causar Flinch."
         },
         {
           "name": "Disable",
@@ -4670,7 +5713,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10 / herdado / herdado",
-          "text": "Confuses o alvo."
+          "text": "Deixa o alvo confuso."
         },
         {
           "name": "Round",
@@ -4700,7 +5743,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 17 / herdado / herdado",
-          "text": "Has double Poder if o alvo tem major status ailment."
+          "text": "O Power dobra se o alvo estiver com algum status."
         },
         {
           "name": "Will-O-Wisp",
@@ -4710,7 +5753,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 20 / herdado / herdado",
-          "text": "Burns o alvo."
+          "text": "Causa Burn no alvo."
         },
         {
           "name": "Lost Lullaby",
@@ -4790,7 +5833,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 40 / herdado",
-          "text": "Tem 20% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Phantom Force",
@@ -4850,7 +5893,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 54",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Leaf Storm",
@@ -4960,7 +6003,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Inflicts dano equal to o usuário’s level."
+          "text": "Causa dano fixo igual ao nível do usuário."
         },
         {
           "name": "Snarl",
@@ -4990,7 +6033,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "TM / treinamento",
-          "text": "Paralyzes o alvo."
+          "text": "Causa Paralysis no alvo."
         },
         {
           "name": "Rest",
@@ -5617,5 +6660,5 @@
       }
     }
   ],
-  "hash": "0a7c48a6334d3d29b720603f295efc290903ef7075428de14cbcbe1c45838f9b"
+  "hash": "cc601a7d37b07181d8fa2634cdc48be4bab369347db8c9332da854340890ca5f"
 }
