@@ -334,7 +334,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power aumenta em 50%."
+          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power dobra."
         },
         {
           "name": "Ice Punch",
@@ -1056,7 +1056,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power aumenta em 50%."
+          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power dobra."
         },
         {
           "name": "Payback",
@@ -1627,7 +1627,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power aumenta em 50%."
+          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power dobra."
         },
         {
           "name": "Payback",
@@ -2190,7 +2190,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power aumenta em 50%."
+          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power dobra."
         },
         {
           "name": "Payback",
@@ -4931,7 +4931,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power aumenta em 50%."
+          "text": "Derruba o item do alvo, que fica sem ele até o fim da batalha. Se o alvo segurar um item removível, o Power dobra."
         },
         {
           "name": "Throat Chop",
