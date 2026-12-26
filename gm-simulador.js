@@ -89,7 +89,7 @@
     };
     for(const a of b.abilities)vê('ability',{name:a.name,text:a.text},b.nome);for(const m of b.megas||[])for(const a of m.abilities)vê('ability',{name:a.name,text:a.text},m.nome);
     for(const m of b.moves)vê('golpe',{name:m.name,type:m.type,category:m.category,power:m.power,text:m.text},b.nome);
-    const dados=[];if(b.baseStats&&K.some(k=>!(Number(b.baseStats[k])>1)))dados.push('Há Base Stats em 1 ou zerados.');if(!b.abilities.length)dados.push('Sem Ability.');if(!b.moves.length)dados.push('Sem moves: ele luta com Struggle.');
+    const dados=[];if(b.baseStats&&K.some(k=>!(Number(b.baseStats[k])>1)))dados.push('Há Base Stats em 1 ou zerados.');if(!b.abilities.length)dados.push('Sem Ability.');if(!b.moves.length&&!b.golpesDe)dados.push('Sem moves: ele luta com Struggle.');
     for(const m of b.moves){if(!/status/i.test(m.category||'')&&!(Number(m.power)>0)&&!L.pronta('golpe',m.name))dados.push(`${m.name}: move de dano sem Power.`);if(m.type&&!A().TYPES.includes(m.type))dados.push(`${m.name}: tipo ${m.type} não existe.`);}
     return {itens:out,dados};
   }
