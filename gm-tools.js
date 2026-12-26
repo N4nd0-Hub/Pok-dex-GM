@@ -211,7 +211,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     const megas=app.customMegas.filter(x=>x.status!=='archived').length;
     return `<div class="gm-workbench-head">
       <div><span class="eyebrow">CENTRAL DO GM</span><h1>Criação & Rework</h1>
-      <p>Cada tarefa tem seu próprio fluxo. Nada de usar o mesmo botão para Fakemon, Rework, Mega e biblioteca.</p></div>
+      </div>
       <div class="gm-workbench-summary"><span><b>${libraryEntries('ability').length}</b> Abilities</span><span><b>${libraryEntries('move').length}</b> Moves do sistema</span><span><b>${libraryEntries('rules').length}</b> Regras</span><span><b>${megas}</b> Megas próprias</span></div>
     </div>
     <div class="gm-tool-grid">
@@ -219,6 +219,8 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
       <section class="gm-tool-card rework"><span class="gm-tool-icon">↻</span><div><span class="eyebrow">POKÉAPI → H&H</span><h2>Alterar Pokémon</h2><p>Busque um Pokémon oficial na PokéAPI, importe Tipagem, BST e Abilities e abra diretamente como Rework.</p></div><button class="btn btn-primary" data-action="toolReworkWizard">⌕ Buscar Pokémon oficial</button></section>
       <section class="gm-tool-card mega"><span class="gm-tool-icon">⬡</span><div><span class="eyebrow">MEGA INDEPENDENTE</span><h2>Criar Fake Mega Evolution</h2><p>Cria somente a Mega. O Pokémon-base fica na PokéAPI e não é duplicado nem transformado em Fakemon no seu banco.</p></div><button class="btn btn-primary" data-action="toolMegaWizard">✦ Criar Mega Evolution</button></section>
       <section class="gm-tool-card library"><span class="gm-tool-icon">⚙</span><div><span class="eyebrow">BANCO DA FICHA</span><h2>Abilities, Moves & Regras</h2><p>Consulte os efeitos alterados de Heaven & Hell, busque movimentos e adicione tudo direto ao Pokémon.</p></div><button class="btn btn-primary" data-action="toolLibrary">Abrir Biblioteca</button></section>
+      <section class="gm-tool-card simula"><span class="gm-tool-icon">⚔</span><div><span class="eyebrow">BATALHA DA FICHA</span><h2>Simulador de Fakemon</h2><p>Lute com o Pokémon antes de publicar, meça a força dele e revise se cada Ability e move funciona.</p></div><button class="btn btn-primary" data-sim-abre="">Abrir simulador</button></section>
+      <section class="gm-tool-card leitor"><span class="gm-tool-icon">?</span><div><span class="eyebrow">TEXTO → REGRA</span><h2>Leitor de Ability e move</h2><p>Escreva o efeito e veja, frase por frase, o que a batalha entende.</p></div><button class="btn btn-primary" data-action="leitor">Abrir leitor</button></section>
     </div>
     <section class="gm-tool-recent"><div class="section-head"><div><span class="eyebrow muted-text">ATALHOS</span><h2>Megas independentes recentes</h2></div></div>
       <div class="gm-recent-grid">${app.customMegas.filter(x=>x.status!=='archived').slice(0,6).map(m=>`<button class="gm-recent-mega" data-action="toolMegaEdit" data-id="${esc(m.id)}"><img src="${esc(m.artUrl||m.parentSpriteUrl||'')}" alt=""><span><b>${esc(m.name)}</b><small>${esc(m.parentName)} · ${esc(m.status)}</small></span></button>`).join('')||'<p class="gm-empty-note">Nenhuma Mega independente criada ainda.</p>'}</div>
