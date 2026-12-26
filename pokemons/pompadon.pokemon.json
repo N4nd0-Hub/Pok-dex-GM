@@ -1,0 +1,138 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "pompadon",
+  "name": "Pompadon",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 37,
+  "category": "",
+  "description": "Evolução de Kabukid. Aprendeu que confiança é tão poderosa quanto força.",
+  "type1": "Bug",
+  "type2": "Fighting",
+  "baseStats": {
+    "hp": 73,
+    "atk": 125,
+    "def": 93,
+    "spa": 46,
+    "spd": 91,
+    "spe": 126
+  },
+  "abilities": [
+    {
+      "name": "Swagger Drive",
+      "text": "Pompadon aprendeu que confiança é tão poderosa quanto força.\n• Sempre que entra em campo, ganha +1 estágio de Attack.\n• Ao acertar um golpe crítico, entra em Swagger Mode por 2 turnos: Moves físicos causam +1 dado da QD de dano e Pompadon fica imune a reduções de Attack e Speed.\n• Errar um golpe não encerra o Swagger Mode.\n• Fora de combate, ganha +1 dado da QD de Felicidade a cada vitória, “alimentado pelos aplausos”."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Grease Kick",
+      "type": "Fighting",
+      "category": "Physical",
+      "power": 85,
+      "accuracy": 90,
+      "text": "Move exclusivo de Pompadon. Se acertar antes do alvo agir no turno, causa +1 dado da QD de dano. 25% de chance de reduzir a Precisão do alvo em 1 estágio (respingos na cara). Durante o Swagger Mode, o bônus sobe para +2 dados da QD.",
+      "learn": "Ao evoluir"
+    },
+    {
+      "name": "Fury Cutter",
+      "learn": "Lv. 1",
+      "text": "O Poder dobra a cada uso seguido que acerta (máximo 160). Errar ou usar outro Move reinicia."
+    },
+    {
+      "name": "Focus Energy",
+      "learn": "Lv. 1",
+      "text": "Aumenta a chance de crítico do usuário em 2 estágios."
+    },
+    {
+      "name": "Mach Punch",
+      "learn": "Lv. 5",
+      "text": "Prioridade +1."
+    },
+    {
+      "name": "Bug Bite",
+      "learn": "Lv. 9",
+      "text": "Se o alvo estiver segurando uma Berry, o usuário a come e recebe o efeito dela."
+    },
+    {
+      "name": "Low Sweep",
+      "learn": "Lv. 13",
+      "text": "Reduz a Speed do alvo em 1 estágio."
+    },
+    {
+      "name": "Endure",
+      "learn": "Lv. 16",
+      "text": "Prioridade +4. O usuário sobrevive com pelo menos 1 de HP a qualquer golpe neste turno. Usar seguidas vezes pode falhar."
+    },
+    {
+      "name": "Revenge",
+      "learn": "Lv. 20",
+      "text": "Prioridade −4. O Poder dobra se o usuário recebeu dano do alvo antes de agir neste turno."
+    },
+    {
+      "name": "Detect",
+      "learn": "Lv. 23",
+      "text": "Prioridade +4. Funciona igual a Protect."
+    },
+    {
+      "name": "Brick Break",
+      "learn": "Lv. 26",
+      "text": "Destrói Reflect e Light Screen do lado do alvo antes de causar dano."
+    },
+    {
+      "name": "Counter",
+      "learn": "Lv. 29",
+      "text": "Prioridade −5. Devolve o dobro do dano físico que o usuário recebeu neste turno."
+    },
+    {
+      "name": "X-Scissor",
+      "learn": "Lv. 32",
+      "text": "Causa dano sem efeito adicional."
+    },
+    {
+      "name": "Bulk Up",
+      "learn": "Lv. 34",
+      "text": "Aumenta Attack e Defense do usuário em 1 estágio."
+    },
+    {
+      "name": "Agility",
+      "learn": "Lv. 36",
+      "text": "Aumenta a Speed do usuário em 2 estágios."
+    },
+    {
+      "name": "First Impression",
+      "learn": "Lv. 38",
+      "text": "Prioridade +2. Só funciona no primeiro turno depois que o usuário entra em campo."
+    },
+    {
+      "name": "Close Combat",
+      "learn": "Lv. 40",
+      "text": "Depois do ataque, reduz Defense e Sp. Def do usuário em 1 estágio."
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento",
+      "text": "Prioridade +4. Protege o usuário de quase todos os Moves neste turno. Usar seguidas vezes pode falhar."
+    },
+    {
+      "name": "U-turn",
+      "learn": "TM / treinamento",
+      "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+    },
+    {
+      "name": "Skitter Smack",
+      "learn": "TM / treinamento",
+      "text": "Reduz o Sp. Atk do alvo em 1 estágio."
+    }
+  ],
+  "evolution": {
+    "previous": "kabukid",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Move exclusivo: Grease Kick.",
+  "art": "artes/pompadon.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-26T08:30:00Z"
+}
