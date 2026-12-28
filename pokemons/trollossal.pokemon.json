@@ -1,0 +1,104 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "trollossal",
+  "name": "Trollossal",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 44,
+  "category": "",
+  "description": "Fica tanto tempo parado que florestas inteiras já nasceram nas costas dele. Só se levanta para proteger alguém.",
+  "type1": "Grass",
+  "type2": "Rock",
+  "baseStats": {
+    "hp": 123,
+    "atk": 55,
+    "def": 104,
+    "spa": 65,
+    "spd": 102,
+    "spe": 38
+  },
+  "abilities": [
+    {
+      "name": "Rooted Harmony",
+      "text": "É imune a Sleep, Burn, Poison, Badly Poisoned, Paralysis e Freeze.\n• Quando resiste a um desses status, ganha +1 estágio de Defense, Sp. Def ou Attack, sorteado (uma vez por rodada)."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Harden",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Absorb",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Leech Seed",
+      "learn": "Lv. 4"
+    },
+    {
+      "name": "Rock Throw",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Ingrain",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Protect",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Earth Power",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Mossy Barrier",
+      "type": "Grass",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Move exclusivo de Trollossal. Prioridade +2. Aumenta Defense e Sp. Def do usuário em 1 estágio e recupera 1/16 do HP Máximo no fim de cada rodada, por 3 rodadas. Em dupla, o usuário também entra na frente do próximo golpe de um alvo só feito contra o parceiro nesta rodada.",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Mega Drain",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Power Gem",
+      "learn": "Lv. 24"
+    },
+    {
+      "name": "Synthesis",
+      "learn": "Lv. 30"
+    },
+    {
+      "name": "Giga Drain",
+      "learn": "Lv. 36"
+    },
+    {
+      "name": "Stone Edge",
+      "learn": "Lv. 42"
+    },
+    {
+      "name": "Body Press",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Stealth Rock",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Move exclusivo: Mossy Barrier.",
+  "art": "artes/trollossal.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T02:00:00Z"
+}

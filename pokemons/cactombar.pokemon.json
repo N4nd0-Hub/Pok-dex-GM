@@ -1,0 +1,108 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "cactombar",
+  "name": "Cactombar",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 43,
+  "category": "",
+  "description": "Resolve tudo ao meio-dia, cara a cara. Quem chega perto demais descobre que os espinhos também queimam.",
+  "type1": "Grass",
+  "type2": "Fire",
+  "baseStats": {
+    "hp": 68,
+    "atk": 72,
+    "def": 74,
+    "spa": 43,
+    "spd": 59,
+    "spe": 71
+  },
+  "abilities": [
+    {
+      "name": "Thorn Recoil",
+      "text": "Quem o acerta com um golpe de contato recebe metade do dano que causou + 1d6 (no máximo 1/4 do HP Máximo de quem atacou).\n• Quem erra um golpe de contato contra ele perde 1/16 do HP Máximo.\n• É imune a Burn.\n• Ao ser atingido por um golpe Fire, seu próximo Move físico causa +1 dado da QD de dano.\n• Ao ser atingido, ganha +1 estágio de Speed por 2 rodadas; não acumula."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Sand Attack",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Leer",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Ember",
+      "learn": "Lv. 3"
+    },
+    {
+      "name": "Needle Arm",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Flame Wheel",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Sucker Punch",
+      "learn": "Lv. 11"
+    },
+    {
+      "name": "Spiky Shield",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "High Noon Burst",
+      "type": "Grass",
+      "category": "Physical",
+      "power": 25,
+      "accuracy": 90,
+      "text": "Move exclusivo de Cactombar. Acerta de 2 a 6 vezes, alternando Grass e Fire a cada acerto. Se o usuário sofreu um golpe de contato nesta rodada ou na anterior, acerta 1 vez a mais (até 7). Cada acerto tem 10% de chance de causar Flinch. +5 na margem de crítico.",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Bullet Seed",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Fire Punch",
+      "learn": "Lv. 24"
+    },
+    {
+      "name": "Swords Dance",
+      "learn": "Lv. 30"
+    },
+    {
+      "name": "Seed Bomb",
+      "learn": "Lv. 34"
+    },
+    {
+      "name": "Sunny Day",
+      "learn": "Lv. 38"
+    },
+    {
+      "name": "Flare Blitz",
+      "learn": "Lv. 45"
+    },
+    {
+      "name": "Drain Punch",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Will-O-Wisp",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Move exclusivo: High Noon Burst.",
+  "art": "artes/cactombar.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T02:00:00Z"
+}

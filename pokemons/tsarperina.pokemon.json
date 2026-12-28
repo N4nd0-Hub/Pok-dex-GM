@@ -1,0 +1,112 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "tsarperina",
+  "name": "Tsarperina",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 45,
+  "category": "",
+  "description": "A selva inteira cresce na direção dela. Um gesto basta para as flores se abrirem, e outro para fecharem o caminho.",
+  "type1": "Grass",
+  "type2": "Fairy",
+  "baseStats": {
+    "hp": 73,
+    "atk": 69,
+    "def": 80,
+    "spa": 87,
+    "spd": 97,
+    "spe": 54
+  },
+  "abilities": [
+    {
+      "name": "Verdant Prison"
+    }
+  ],
+  "moves": [
+    {
+      "name": "Sweet Kiss",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Mega Drain",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Leech Seed",
+      "learn": "Lv. 5"
+    },
+    {
+      "name": "Magical Leaf",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Draining Kiss",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Protect",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Magical Terrain",
+      "type": "Fairy",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Move exclusivo de Tsarperina. Cria Misty Terrain por 5 rodadas. Enquanto ele durar, os Moves Fairy do usuário e dos aliados causam +1 dado da QD de dano.",
+      "learn": "Lv. 14"
+    },
+    {
+      "name": "Aromatherapy",
+      "learn": "Lv. 15"
+    },
+    {
+      "name": "Royal Decree",
+      "type": "Fairy",
+      "category": "Special",
+      "power": 50,
+      "accuracy": 90,
+      "text": "Move exclusivo de Tsarperina. Se o Domínio da Selva do próprio time estiver ativo: o time inteiro recupera 1/16 do HP Máximo, os inimigos perdem 1 estágio de Speed e os Moves Fairy do time causam +1 dado da QD de dano até o fim da rodada seguinte.",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Giga Drain",
+      "learn": "Lv. 24"
+    },
+    {
+      "name": "Dazzling Gleam",
+      "learn": "Lv. 30"
+    },
+    {
+      "name": "Calm Mind",
+      "learn": "Lv. 36"
+    },
+    {
+      "name": "Moonblast",
+      "learn": "Lv. 42"
+    },
+    {
+      "name": "Energy Ball",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Synthesis",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Triple Axel",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Moves exclusivos: Magical Terrain e Royal Decree.",
+  "art": "artes/tsarperina.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T02:00:00Z"
+}
