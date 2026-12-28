@@ -1822,6 +1822,195 @@
       }
     },
     {
+      "id": "8652188c-59ee-53fa-9a70-0f393ec91066",
+      "slug": "fonkub",
+      "dex": 54,
+      "name": "Fonkub",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Faz cara de bravo para tudo, até para a própria sombra. O topete só desmancha quando ele resolve correr na chuva.",
+      "type1": "Water",
+      "type2": "",
+      "baseStats": {
+        "hp": 48,
+        "atk": 60,
+        "def": 40,
+        "spa": 55,
+        "spd": 45,
+        "spe": 62
+      },
+      "abilities": [
+        {
+          "name": "Swift Swim",
+          "text": "Durante Rain Dance ou chuva natural, o usuário recebe +2 estágios de Speed e ignora terreno difícil causado por água. O bônus é renovado a cada rodada, não acumula e termina quando a chuva acabar."
+        },
+        {
+          "name": "Inner Focus",
+          "text": "O usuário é imune a Flinch e também não perde ação por efeitos narrativos de intimidação ou medo."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Gun",
+          "type": "Water",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Dispara um jato de água contra o alvo."
+        },
+        {
+          "name": "Quick Attack",
+          "type": "Normal",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Avança rapidamente contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Leer",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Aqua Jet",
+          "type": "Water",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 4",
+          "text": "Envolve o corpo em água e investe contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Bite",
+          "type": "Dark",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 10",
+          "text": "Tem 30% de chance de causar Flinch no alvo."
+        },
+        {
+          "name": "Bubble Beam",
+          "type": "Water",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 13",
+          "text": "Dispara um jato de bolhas. 10% de chance de reduzir a Speed do alvo em 1 estágio."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 16",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 19",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Aqua Tail",
+          "type": "Water",
+          "category": "Physical",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 28",
+          "text": "Golpeia o alvo com a cauda envolvida por uma corrente de água."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "Katwer",
+        "level": "",
+        "requirements": "",
+        "chainId": "cc52aa7e-1305-556e-ac2f-d24bfbf69607",
+        "stage": 0,
+        "previousId": null,
+        "nextIds": [
+          "6bd42f3f-454a-5d0f-ade1-f11916d3d429"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/fonkub.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T06:30:00Z",
+      "updatedAt": "2026-12-28T06:30:00Z",
+      "publishedAt": "2026-12-28T06:30:00Z",
+      "repository": {
+        "key": "fonkub",
+        "file": "pokemons/fonkub.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "78a89cb2-ffcd-5175-ab9b-91c5b797dba1",
       "slug": "greninja",
       "dex": 658,
@@ -2235,6 +2424,235 @@
       "repository": {
         "key": "kabukid",
         "file": "pokemons/kabukid.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "6bd42f3f-454a-5d0f-ade1-f11916d3d429",
+      "slug": "katwer",
+      "dex": 55,
+      "name": "Katwer",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Patrulha a praia de óculos e cachecol, sempre pronto para um resgate. Salta tão alto das ondas que parece treinar para voar.",
+      "type1": "Water",
+      "type2": "",
+      "baseStats": {
+        "hp": 61,
+        "atk": 78,
+        "def": 52,
+        "spa": 77,
+        "spd": 65,
+        "spe": 82
+      },
+      "abilities": [
+        {
+          "name": "Swift Swim",
+          "text": "Durante Rain Dance ou chuva natural, o usuário recebe +2 estágios de Speed e ignora terreno difícil causado por água. O bônus é renovado a cada rodada, não acumula e termina quando a chuva acabar."
+        },
+        {
+          "name": "Inner Focus",
+          "text": "O usuário é imune a Flinch e também não perde ação por efeitos narrativos de intimidação ou medo."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Gun",
+          "type": "Water",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Dispara um jato de água contra o alvo."
+        },
+        {
+          "name": "Quick Attack",
+          "type": "Normal",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Avança rapidamente contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Leer",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Aqua Jet",
+          "type": "Water",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 4",
+          "text": "Envolve o corpo em água e investe contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Aerial Ace",
+          "type": "Flying",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Este Move nunca erra."
+        },
+        {
+          "name": "Bubble Beam",
+          "type": "Water",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 14",
+          "text": "Dispara um jato de bolhas. 10% de chance de reduzir a Speed do alvo em 1 estágio."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 16",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 18",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Tailwind",
+          "type": "Flying",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 20",
+          "text": "Por 3 turnos, friendly Pokémon have doubled Velocidade."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 24",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Aqua Tail",
+          "type": "Water",
+          "category": "Physical",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 28",
+          "text": "Golpeia o alvo com a cauda envolvida por uma corrente de água."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 34",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        }
+      ],
+      "evolution": {
+        "previous": "Fonkub",
+        "next": "Superbeon",
+        "level": "12",
+        "requirements": "Nível 12",
+        "chainId": "cc52aa7e-1305-556e-ac2f-d24bfbf69607",
+        "stage": 1,
+        "previousId": "8652188c-59ee-53fa-9a70-0f393ec91066",
+        "nextIds": [
+          "ec81b349-aafb-5b78-b39b-b2eadab77119"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/katwer.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T06:30:00Z",
+      "updatedAt": "2026-12-28T06:30:00Z",
+      "publishedAt": "2026-12-28T06:30:00Z",
+      "repository": {
+        "key": "katwer",
+        "file": "pokemons/katwer.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -7334,25 +7752,29 @@
         }
       ],
       "evolution": {
-        "previous": "",
+        "previous": "Katwer",
         "next": "",
-        "level": "",
-        "requirements": ""
+        "level": "22",
+        "requirements": "Nível 22",
+        "chainId": "cc52aa7e-1305-556e-ac2f-d24bfbf69607",
+        "stage": 2,
+        "previousId": "6bd42f3f-454a-5d0f-ade1-f11916d3d429",
+        "nextIds": []
       },
       "specialRules": "",
       "notes": "",
       "coverArtId": null,
       "coverUrl": "pokemons/artes/superbeon.png",
       "status": "published",
-      "revision": 1,
-      "publishedRevision": 1,
-      "createdAt": "2026-12-28T03:00:00Z",
-      "updatedAt": "2026-12-28T03:00:00Z",
-      "publishedAt": "2026-12-28T03:00:00Z",
+      "revision": 2,
+      "publishedRevision": 2,
+      "createdAt": "2026-12-28T06:30:00Z",
+      "updatedAt": "2026-12-28T06:30:00Z",
+      "publishedAt": "2026-12-28T06:30:00Z",
       "repository": {
         "key": "superbeon",
         "file": "pokemons/superbeon.pokemon.json",
-        "revision": 1,
+        "revision": 2,
         "sourceOnly": true
       }
     },
@@ -9058,5 +9480,5 @@
       }
     }
   ],
-  "hash": "41a876fbb9cdb4d4337bb2e4c9a0ddaa0098563ed0a70d434f6128859c155284"
+  "hash": "5f6297bbb2a378099a233a3dfdc10734e476c3e2c244da1e11cf4d048252055f"
 }
