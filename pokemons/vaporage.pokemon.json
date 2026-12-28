@@ -107,14 +107,14 @@
     }
   ],
   "evolution": {
-    "previous": "",
+    "previous": "Charcadet",
     "next": "",
     "level": "",
-    "requirements": ""
+    "requirements": "Subir de nível durante Rain segurando um Life Vest"
   },
   "specialRules": "",
   "art": "artes/vaporage.png",
   "forms": [],
-  "revision": 1,
-  "updatedAt": "2026-12-28T03:00:00Z"
+  "revision": 2,
+  "updatedAt": "2026-12-28T06:00:00Z"
 }

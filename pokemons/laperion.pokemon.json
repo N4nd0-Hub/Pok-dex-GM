@@ -139,14 +139,14 @@
     }
   ],
   "evolution": {
-    "previous": "",
+    "previous": "Lapisle",
     "next": "",
-    "level": "",
-    "requirements": ""
+    "level": "22",
+    "requirements": "Nível 22"
   },
   "specialRules": "",
   "art": "artes/laperion.png",
   "forms": [],
-  "revision": 1,
-  "updatedAt": "2026-12-28T03:00:00Z"
+  "revision": 2,
+  "updatedAt": "2026-12-28T06:00:00Z"
 }

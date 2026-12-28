@@ -1,0 +1,90 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "classification": "fakemon",
+  "status": "published",
+  "category": "",
+  "specialRules": "",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T06:00:00Z",
+  "key": "shellap",
+  "name": "Shellap",
+  "dex": 52,
+  "description": "Mora numa concha maior que o próprio corpo e nada sorrindo ao lado dos barcos. Quando a maré assusta, se esconde e espera passar.",
+  "type1": "Water",
+  "type2": "",
+  "baseStats": {
+    "hp": 65,
+    "atk": 35,
+    "def": 60,
+    "spa": 50,
+    "spd": 55,
+    "spe": 35
+  },
+  "abilities": [
+    "Shell Armor",
+    "Water Absorb"
+  ],
+  "moves": [
+    {
+      "name": "Water Gun",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Withdraw",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Mist",
+      "learn": "Lv. 3"
+    },
+    {
+      "name": "Mud Shot",
+      "learn": "Lv. 5"
+    },
+    {
+      "name": "Whirlpool",
+      "learn": "Lv. 7"
+    },
+    {
+      "name": "Aqua Ring",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Protect",
+      "learn": "Lv. 11"
+    },
+    {
+      "name": "Water Pulse",
+      "learn": "Lv. 14"
+    },
+    {
+      "name": "Calm Current",
+      "type": "Water",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Por 2 rodadas, golpes críticos contra o usuário e os aliados causam −2 dados da QD de dano.",
+      "learn": "Lv. 17"
+    },
+    {
+      "name": "Rain Dance",
+      "learn": "Lv. 20"
+    },
+    {
+      "name": "Surf",
+      "learn": "Lv. 28"
+    },
+    {
+      "name": "Ice Beam",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "Lapisle",
+    "level": "",
+    "requirements": ""
+  },
+  "art": "artes/shellap.png"
+}
