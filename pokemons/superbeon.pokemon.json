@@ -102,14 +102,14 @@
     }
   ],
   "evolution": {
-    "previous": "",
+    "previous": "Katwer",
     "next": "",
-    "level": "",
-    "requirements": ""
+    "level": "22",
+    "requirements": "Nível 22"
   },
   "specialRules": "",
   "art": "artes/superbeon.png",
   "forms": [],
-  "revision": 1,
-  "updatedAt": "2026-12-28T03:00:00Z"
+  "revision": 2,
+  "updatedAt": "2026-12-28T06:30:00Z"
 }

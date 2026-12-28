@@ -1,0 +1,105 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "classification": "fakemon",
+  "status": "published",
+  "category": "",
+  "specialRules": "",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T06:30:00Z",
+  "key": "katwer",
+  "name": "Katwer",
+  "dex": 55,
+  "description": "Patrulha a praia de óculos e cachecol, sempre pronto para um resgate. Salta tão alto das ondas que parece treinar para voar.",
+  "type1": "Water",
+  "type2": "",
+  "baseStats": {
+    "hp": 61,
+    "atk": 78,
+    "def": 52,
+    "spa": 77,
+    "spd": 65,
+    "spe": 82
+  },
+  "abilities": [
+    "Swift Swim",
+    "Inner Focus"
+  ],
+  "moves": [
+    {
+      "name": "Water Gun",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Quick Attack",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Leer",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Aqua Jet",
+      "learn": "Lv. 4"
+    },
+    {
+      "name": "Charm",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Water Pulse",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Aerial Ace",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Bubble Beam",
+      "learn": "Lv. 14"
+    },
+    {
+      "name": "Aqua Ring",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Rain Dance",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Tailwind",
+      "learn": "Lv. 20"
+    },
+    {
+      "name": "Calm Mind",
+      "learn": "Lv. 24"
+    },
+    {
+      "name": "Aqua Tail",
+      "learn": "Lv. 28"
+    },
+    {
+      "name": "Surf",
+      "learn": "Lv. 34"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Ice Beam",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "U-turn",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "Fonkub",
+    "next": "Superbeon",
+    "level": "12",
+    "requirements": "Nível 12"
+  },
+  "art": "artes/katwer.png"
+}
