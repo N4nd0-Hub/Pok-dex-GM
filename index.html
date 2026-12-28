@@ -86,7 +86,8 @@ window.POKEDEX_CONFIG = {
   <script src="./evolution-chains.js?v=20261130a" defer></script>
   <link rel="stylesheet" href="./system-library.css?bank=1">
   <script src="./system-library.js?bank=2" defer></script>
-  <script src="./move-lookup.js?bank=2" defer></script>
+  <script src="./move-texts-pt.js?v=1" defer></script>
+  <script src="./move-lookup.js?bank=3" defer></script>
   <script src="./gm-tools.js?bank=1" defer></script>
   <script src="./move-pool-data.js?v=1" defer></script>
   <script src="./move-profiles.js?v=4" defer></script>
@@ -98,7 +99,7 @@ window.POKEDEX_CONFIG = {
   <script src="./gm-simulador.js?v=2" defer></script>
 
   <link rel="stylesheet" href="./move-profiles.css?v=5">
-  <link rel="stylesheet" href="./gm-visual.css?v=1">
+  <link rel="stylesheet" href="./gm-visual.css?v=2">
 </head>
 <body>
 <div class="app-shell">
@@ -235,7 +236,7 @@ function fromAsset(a){return {id:a.id,speciesId:a.species_id,formId:a.form_id,st
 function toAsset(a){return {id:a.id,species_id:a.speciesId,form_id:a.formId||null,storage_path:a.storagePath,thumb_path:a.thumbPath||null,public_path:a.publicPath||null,thumb_public_path:a.thumbPublicPath||null,public_url:a.publicUrl||null,thumb_public_url:a.thumbPublicUrl||null,mime_type:a.mimeType,file_size:a.fileSize,width:a.width,height:a.height}}
 async function loadCatalogBase(){if(app.mode==='demo'){await demoLoad();return}try{const [ps,pf]=await Promise.all([fetchAll('pokedex_public_species'),fetchAll('pokedex_public_forms')]);app.published=ps.map(fromPub);app.publicForms=pf.map(fromPubForm);await idbSet('kv','cache-public',{published:app.published,publicForms:app.publicForms,savedAt:Date.now()});if(app.gm){const [s,f,a,log]=await Promise.all([fetchAll('pokedex_species'),fetchAll('pokedex_forms'),fetchAll('pokedex_assets'),fetchAll('pokedex_audit')]);app.items=s.map(fromSpecies);app.forms=f.map(fromForm);app.assets=a.map(fromAsset);app.audit=log;await idbSet('kv','cache-gm',{userId:app.user?.id,items:app.items,forms:app.forms,assets:app.assets,audit:app.audit})}else{app.items=[];app.forms=[];app.assets=[];app.audit=[]}app.offline=false}catch(e){const cache=await idbGet('kv','cache-public').catch(()=>null);if(!cache)throw e;app.published=cache.published;app.publicForms=cache.publicForms;if(app.gm){const priv=await idbGet('kv','cache-gm');if(priv?.userId===app.user?.id){app.items=priv.items;app.forms=priv.forms;app.assets=priv.assets;app.audit=priv.audit}else app.gm=false}app.offline=true;toast('Sem conexão. Exibindo último catálogo salvo em cache; alterações online indisponíveis.','warning')}}
 async function loadCatalog(){await loadCatalogBase();await window.POKEDEX_REPOSITORY_UI?.load(true)}
-function visible(){return app.gm?app.items:app.published}
+function visible(){const L=app.gm?app.items:app.published;return window.POKEDEX_MOVE_TEXTS?.limpa(L)||L}
 function visibleForms(){return app.gm?app.forms:app.publicForms}
 function isEditable(){return app.gm&&!app.offline}
 function statusBadge(s){return `<span class="badge ${esc(s)}">${esc(statusText(s))}</span>`}

@@ -57,7 +57,9 @@ async function build(options={}){
   const root=options.root||ROOT,folder=path.join(root,'pokemons'),out=path.join(folder,'catalogo.json');
   const bank=JSON.parse(fs.readFileSync(path.join(root,'system-bank.json'),'utf8'));
   const context=vm.createContext({window:{POKEDEX_SYSTEM_LIBRARY:{data:bank,ready:Promise.resolve()}},fetch:options.fetch||fetch,AbortController,setTimeout,clearTimeout});
+  vm.runInContext(fs.readFileSync(path.join(ROOT,'move-texts-pt.js'),'utf8'),context);
   vm.runInContext(fs.readFileSync(path.join(ROOT,'move-lookup.js'),'utf8'),context);
+  const conserta=context.window.POKEDEX_MOVE_TEXTS.conserta;
   const lookup=context.window.POKEDEX_MOVE_LOOKUP.lookup;
   let previous={species:[]};try{previous=JSON.parse(fs.readFileSync(out,'utf8'));}catch{}
   const cachedMoves=previous.species.flatMap(s=>s.moves||[]);
@@ -79,7 +81,7 @@ async function build(options={}){
       const cached=!isSystem&&cachedMoves.find(m=>normalize(m.name)===normalize(name));
       base=cached||await lookup(name);
     }
-    const result={...base,...row,name:base?.name||name,text:row.text??row.description??base?.text??'',learn:text(row.learn,'Move.learn')};
+    const result={...base,...row,name:base?.name||name,text:conserta(name,row.text??row.description??base?.text??''),learn:text(row.learn,'Move.learn')};
     result.type=type(result.type,name+'.type');
     if(!['Physical','Special','Status'].includes(result.category))fail(name+': categoria inválida.');
     if(result.category==='Status')result.power=0;

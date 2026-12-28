@@ -44,7 +44,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Mud-Slap",
@@ -54,7 +54,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Tem 100% chance de lower o alvo’s Precisão em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Precisão do alvo em 1 estágio."
         },
         {
           "name": "Rock Smash",
@@ -64,7 +64,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 4",
-          "text": "Tem 50% chance de lower o alvo’s Defesa em 1 estágio."
+          "text": "Tem 50% de chance de reduzir a Defense do alvo em 1 estágio."
         },
         {
           "name": "Mud Shot",
@@ -74,7 +74,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 7",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Bulk Up",
@@ -114,7 +114,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 19",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Body Press",
@@ -124,7 +124,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 22",
-          "text": "Dano is calculated using o usuário's Defesa stat as its Ataque, including stat stage changes."
+          "text": "O dano é calculado usando a Defense do usuário no lugar do Attack."
         },
         {
           "name": "High Horsepower",
@@ -194,7 +194,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 43",
-          "text": "Reduz user’s Velocidade em 1 estágio."
+          "text": "Reduz a Speed do usuário em 1 estágio."
         },
         {
           "name": "Slack Off",
@@ -204,7 +204,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 46",
-          "text": "Heals o usuário by half its max HP."
+          "text": "Cura metade do HP máximo do usuário."
         },
         {
           "name": "Close Combat",
@@ -224,7 +224,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 53",
-          "text": "O usuário smashes into o alvo in a full-body tackle. This also reduz o usuário’s defensive stats."
+          "text": "Reduz Defense e Sp. Def do usuário em 1 estágio."
         },
         {
           "name": "Protect",
@@ -244,7 +244,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "TM / treinamento",
-          "text": "Changes the weather to a sandstorm for five turnos."
+          "text": "Muda o clima para tempestade de areia por 5 turnos."
         },
         {
           "name": "Sunny Day",
@@ -314,7 +314,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "TM / treinamento",
-          "text": "Immediately ends wild battles. Forces trainers to switch Pokémon."
+          "text": "Encerra na hora batalhas contra Pokémon selvagens. Obriga treinadores a trocar de Pokémon."
         },
         {
           "name": "Rapid Spin",
@@ -324,7 +324,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Frees o usuário from binding moves, removes Leech Seed, and blows away Spikes."
+          "text": "Livra o usuário de golpes de prender, remove Leech Seed e sopra para longe os Spikes."
         },
         {
           "name": "Knock Off",
@@ -364,7 +364,7 @@
           "accuracy": 80,
           "accuracyCanonical": 80,
           "learn": "TM / treinamento",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Iron Head",
@@ -473,7 +473,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 4",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Ice Shard",
@@ -493,7 +493,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "Tem 10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Bite",
@@ -523,7 +523,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 19",
-          "text": "Tem 50% chance de badly Poison o alvo."
+          "text": "Tem 50% de chance de envenenar gravemente o alvo (Badly Poisoned)."
         },
         {
           "name": "Ice Fang",
@@ -543,7 +543,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 25",
-          "text": "Inflicts double dano if o alvo is Poisoned."
+          "text": "Causa o dobro de dano se o alvo estiver com Poison."
         },
         {
           "name": "Haze",
@@ -573,7 +573,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 34",
-          "text": "Aumenta o usuário’s Velocidade em 2 estágios."
+          "text": "Aumenta a Speed do usuário em 2 estágios."
         },
         {
           "name": "Swords Dance",
@@ -1083,7 +1083,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Precisão em 1 estágio."
+          "text": "Reduz a Precisão do alvo em 1 estágio."
         },
         {
           "name": "Leer",
@@ -1093,7 +1093,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Ember",
@@ -1123,7 +1123,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 9",
-          "text": "Tem 10% chance de Burn o alvo. Lets frozen Pokémon thaw themselves."
+          "text": "Tem 10% de chance de causar Burn no alvo. Pokémon congelados podem usá-lo para se descongelar."
         },
         {
           "name": "Sucker Punch",
@@ -1133,7 +1133,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 11",
-          "text": "Only works if o alvo is about to use a damaging move."
+          "text": "Só funciona se o alvo estiver prestes a usar um golpe de dano."
         },
         {
           "name": "Spiky Shield",
@@ -1143,7 +1143,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 12",
-          "text": "Blocks damaging attacks and damages attacking Pokémon for 1/8 their max HP."
+          "text": "Bloqueia golpes de dano e fere quem ataca em 1/8 do HP máximo dele."
         },
         {
           "name": "High Noon Burst",
@@ -1213,7 +1213,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 45",
-          "text": "User takes 1/3 the dano inflicted in recuo. tem 10% chance de Burn o alvo."
+          "text": "O usuário recebe de recuo 1/3 do dano causado. Tem 10% de chance de causar Burn no alvo."
         },
         {
           "name": "Drain Punch",
@@ -1645,7 +1645,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Absorb",
@@ -1685,7 +1685,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 7",
-          "text": "Allows the trainer to switch out o usuário and pass effects along to its replacement."
+          "text": "Permite ao treinador trocar o usuário e passar os efeitos para o substituto."
         },
         {
           "name": "Spark",
@@ -1705,7 +1705,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 9",
-          "text": "Aumenta o usuário’s Velocidade em 2 estágios."
+          "text": "Aumenta a Speed do usuário em 2 estágios."
         },
         {
           "name": "Leaf Blade",
@@ -1715,7 +1715,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Biorelay",
@@ -1735,7 +1735,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 16",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Volt Switch",
@@ -1755,7 +1755,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 28",
-          "text": "Heals o usuário by half its max HP. Affected by weather."
+          "text": "Cura metade do HP máximo do usuário. É afetado pelo clima."
         },
         {
           "name": "Wild Charge",
@@ -1765,7 +1765,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 36",
-          "text": "User receives 1/4 the dano it inflicts in recuo."
+          "text": "O usuário recebe de recuo 1/4 do dano que causar."
         },
         {
           "name": "Electric Terrain",
@@ -1868,7 +1868,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Sweet Scent",
@@ -1878,7 +1878,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 3",
-          "text": "Reduz o alvo’s evasion em 1 estágio."
+          "text": "Reduz a Evasiva do alvo em 1 estágio."
         },
         {
           "name": "Baby-Doll Eyes",
@@ -1888,7 +1888,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 1 estágio."
+          "text": "Reduz o Attack do alvo em 1 estágio."
         },
         {
           "name": "Draining Kiss",
@@ -1898,7 +1898,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 9",
-          "text": "Drains 75% of the dano inflicted to heal o usuário."
+          "text": "Drena 75% do dano causado para curar o usuário."
         },
         {
           "name": "Charm",
@@ -1908,7 +1908,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Icy Wind",
@@ -1928,7 +1928,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 20",
-          "text": "User will recover half its max HP at the end of the next turno."
+          "text": "O usuário recupera metade do HP máximo no fim do próximo turno."
         },
         {
           "name": "Dazzling Gleam",
@@ -2037,7 +2037,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Aqua Jet",
@@ -2057,7 +2057,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Water Pulse",
@@ -2097,7 +2097,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 16",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Rain Dance",
@@ -2216,7 +2216,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Sweet Scent",
@@ -2226,7 +2226,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s evasion em 1 estágio."
+          "text": "Reduz a Evasiva do alvo em 1 estágio."
         },
         {
           "name": "Baby-Doll Eyes",
@@ -2236,7 +2236,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 1 estágio."
+          "text": "Reduz o Attack do alvo em 1 estágio."
         },
         {
           "name": "Draining Kiss",
@@ -2246,7 +2246,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 9",
-          "text": "Drains 75% of the dano inflicted to heal o usuário."
+          "text": "Drena 75% do dano causado para curar o usuário."
         },
         {
           "name": "Charm",
@@ -2256,7 +2256,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Icy Wind",
@@ -2276,7 +2276,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 18",
-          "text": "Reduz o alvo’s Special Defesa em 2 estágios."
+          "text": "Reduz a Sp. Def do alvo em 2 estágios."
         },
         {
           "name": "Wish",
@@ -2286,7 +2286,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 22",
-          "text": "User will recover half its max HP at the end of the next turno."
+          "text": "O usuário recupera metade do HP máximo no fim do próximo turno."
         },
         {
           "name": "Dazzling Gleam",
@@ -2431,7 +2431,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 22",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Taunt",
@@ -2491,7 +2491,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 22",
-          "text": "Aumenta o usuário’s evasion em 1 estágio."
+          "text": "Aumenta a Evasiva do usuário em 1 estágio."
         },
         {
           "name": "Substitute",
@@ -2833,7 +2833,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Aqua Jet",
@@ -2853,7 +2853,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Water Pulse",
@@ -2893,7 +2893,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 16",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Rain Dance",
@@ -3393,7 +3393,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 1",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Mist",
@@ -3403,7 +3403,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 1",
-          "text": "Protects o usuário’s stats from being changed by enemy moves."
+          "text": "Impede que golpes adversários mudem os atributos do usuário."
         },
         {
           "name": "Sand Tomb",
@@ -3413,7 +3413,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 4",
-          "text": "Prevents o alvo from fleeing and inflicts dano for 2-5 turnos."
+          "text": "Impede o alvo de fugir e causa dano por 2 a 5 turnos."
         },
         {
           "name": "Whirlpool",
@@ -3433,7 +3433,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 9",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Protect",
@@ -3513,7 +3513,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 21",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "Tem 10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Surf",
@@ -3563,7 +3563,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 42",
-          "text": "Tem 30% chance de lower o alvo’s Precisão em 1 estágio."
+          "text": "Tem 30% de chance de reduzir a Precisão do alvo em 1 estágio."
         },
         {
           "name": "Hydro Pump",
@@ -3670,7 +3670,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 1",
-          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+          "text": "Aumenta a Defense do usuário em 1 estágio."
         },
         {
           "name": "Mist",
@@ -3680,7 +3680,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 1",
-          "text": "Protects o usuário’s stats from being changed by enemy moves."
+          "text": "Impede que golpes adversários mudem os atributos do usuário."
         },
         {
           "name": "Mud Shot",
@@ -3690,7 +3690,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 1",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Sand Tomb",
@@ -3700,7 +3700,7 @@
           "accuracy": 85,
           "accuracyCanonical": 85,
           "learn": "Lv. 4",
-          "text": "Prevents o alvo from fleeing and inflicts dano for 2-5 turnos."
+          "text": "Impede o alvo de fugir e causa dano por 2 a 5 turnos."
         },
         {
           "name": "Whirlpool",
@@ -3720,7 +3720,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 9",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Protect",
@@ -3790,7 +3790,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 26",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "Tem 10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Surf",
@@ -5602,7 +5602,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Precisão em 1 estágio."
+          "text": "Reduz a Precisão do alvo em 1 estágio."
         },
         {
           "name": "Tackle",
@@ -5622,7 +5622,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 4",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Razor Leaf",
@@ -5632,7 +5632,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 6",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Bulldoze",
@@ -5642,7 +5642,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 8",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Ingrain",
@@ -5652,7 +5652,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 10",
-          "text": "Prevents o usuário from leaving battle. User regains 1/16 of its max HP every turno."
+          "text": "Impede o usuário de sair de campo. O usuário recupera 1/16 do HP máximo a cada turno."
         },
         {
           "name": "Dig",
@@ -5662,7 +5662,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "User digs underground, dodging all attacks, and hits next turno."
+          "text": "O usuário cava debaixo da terra, desviando de todos os ataques, e acerta no turno seguinte."
         },
         {
           "name": "Tectonic Ruin",
@@ -5682,7 +5682,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 18",
-          "text": "Heals o usuário by half its max HP. Affected by weather."
+          "text": "Cura metade do HP máximo do usuário. É afetado pelo clima."
         },
         {
           "name": "Rock Slide",
@@ -5861,7 +5861,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "Has double Poder if it’s used more than once per turno."
+          "text": "Tem o dobro de poder se for usado mais de uma vez no mesmo turno."
         },
         {
           "name": "Mega Drain",
@@ -5961,7 +5961,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "TM / treinamento",
-          "text": "Tem 100% chance de lower o alvo’s Special Ataque em 1 estágio."
+          "text": "Tem 100% de chance de reduzir o Sp. Atk do alvo em 1 estágio."
         },
         {
           "name": "Pain Split",
@@ -7326,7 +7326,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 1",
-          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+          "text": "Aumenta a Defense do usuário em 1 estágio."
         },
         {
           "name": "Mist",
@@ -7336,7 +7336,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 3",
-          "text": "Protects o usuário’s stats from being changed by enemy moves."
+          "text": "Impede que golpes adversários mudem os atributos do usuário."
         },
         {
           "name": "Mud Shot",
@@ -7346,7 +7346,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 5",
-          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+          "text": "Tem 100% de chance de reduzir a Speed do alvo em 1 estágio."
         },
         {
           "name": "Whirlpool",
@@ -7366,7 +7366,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 9",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Protect",
@@ -7541,7 +7541,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12 / herdado",
-          "text": "Has double Poder if it’s used more than once per turno."
+          "text": "Tem o dobro de poder se for usado mais de uma vez no mesmo turno."
         },
         {
           "name": "Mega Drain",
@@ -7591,7 +7591,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Ao evoluir / Lv. 24",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Spikes",
@@ -7761,7 +7761,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "TM / treinamento",
-          "text": "Tem 100% chance de lower o alvo’s Special Ataque em 1 estágio."
+          "text": "Tem 100% de chance de reduzir o Sp. Atk do alvo em 1 estágio."
         },
         {
           "name": "Stealth Rock",
@@ -7926,7 +7926,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Sweet Scent",
@@ -7936,7 +7936,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Reduz o alvo’s evasion em 1 estágio."
+          "text": "Reduz a Evasiva do alvo em 1 estágio."
         },
         {
           "name": "Baby-Doll Eyes",
@@ -7946,7 +7946,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 1 estágio."
+          "text": "Reduz o Attack do alvo em 1 estágio."
         },
         {
           "name": "Draining Kiss",
@@ -7956,7 +7956,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 9",
-          "text": "Drains 75% of the dano inflicted to heal o usuário."
+          "text": "Drena 75% do dano causado para curar o usuário."
         },
         {
           "name": "Charm",
@@ -7966,7 +7966,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Icy Wind",
@@ -7986,7 +7986,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 18",
-          "text": "Reduz o alvo’s Special Defesa em 2 estágios."
+          "text": "Reduz a Sp. Def do alvo em 2 estágios."
         },
         {
           "name": "Wish",
@@ -7996,7 +7996,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 22",
-          "text": "User will recover half its max HP at the end of the next turno."
+          "text": "O usuário recupera metade do HP máximo no fim do próximo turno."
         },
         {
           "name": "Dazzling Gleam",
@@ -8046,7 +8046,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 48",
-          "text": "Tem 30% chance de lower o alvo’s Special Ataque em 1 estágio."
+          "text": "Tem 30% de chance de reduzir o Sp. Atk do alvo em 1 estágio."
         },
         {
           "name": "Protect",
@@ -8076,7 +8076,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "TM / treinamento",
-          "text": "O usuário tells a chillingly bad joke before switching places with a party Pokémon in waiting. This summons a snowstorm lasting five turnos."
+          "text": "Faz nevar por 5 turnos e o usuário troca de lugar com um aliado."
         },
         {
           "name": "Freeze-Dry",
@@ -8159,7 +8159,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1",
-          "text": "Causa dano normal and pode atingir Pokémon in the air."
+          "text": "Causa dano normal e consegue atingir Pokémon no ar."
         },
         {
           "name": "Quick Attack",
@@ -8189,7 +8189,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Reduz o alvo’s Ataque em 2 estágios."
+          "text": "Reduz o Attack do alvo em 2 estágios."
         },
         {
           "name": "Water Pulse",
@@ -8229,7 +8229,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 14",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Air Cutter",
@@ -8239,7 +8239,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "Lv. 15",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Rain Dance",
@@ -8269,7 +8269,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 19",
-          "text": "Heals o usuário by half its max HP."
+          "text": "Cura metade do HP máximo do usuário."
         },
         {
           "name": "Air Slash",
@@ -8452,7 +8452,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12 / herdado / herdado",
-          "text": "Has double Poder if it’s used more than once per turno."
+          "text": "Tem o dobro de poder se for usado mais de uma vez no mesmo turno."
         },
         {
           "name": "Mega Drain",
@@ -8502,7 +8502,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 24 / herdado",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Spikes",
@@ -8582,7 +8582,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 44",
-          "text": "Aumenta o usuário’s Special Ataque em 2 estágios."
+          "text": "Aumenta o Sp. Atk do usuário em 2 estágios."
         },
         {
           "name": "Hyper Voice",
@@ -8632,7 +8632,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 58",
-          "text": "Reduz o usuário’s Special Ataque em 2 estágios after inflicting dano."
+          "text": "Depois de causar dano, reduz o Sp. Atk do usuário em 2 estágios."
         },
         {
           "name": "Protect",
@@ -8742,7 +8742,7 @@
           "accuracy": 90,
           "accuracyCanonical": 95,
           "learn": "TM / treinamento",
-          "text": "Tem 100% chance de lower o alvo’s Special Ataque em 1 estágio."
+          "text": "Tem 100% de chance de reduzir o Sp. Atk do alvo em 1 estágio."
         },
         {
           "name": "Stealth Rock",
@@ -8812,7 +8812,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Requires a turno to charge before attacking."
+          "text": "Precisa de um turno carregando antes de atacar."
         },
         {
           "name": "Sunny Day",
@@ -8925,7 +8925,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 1 / lembrança",
-          "text": "Reduz o alvo’s Defesa em 1 estágio."
+          "text": "Reduz a Defense do alvo em 1 estágio."
         },
         {
           "name": "Ice Shard",
@@ -8965,7 +8965,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 19 / herdado",
-          "text": "Tem 50% chance de badly Poison o alvo."
+          "text": "Tem 50% de chance de envenenar gravemente o alvo (Badly Poisoned)."
         },
         {
           "name": "Ice Fang",
@@ -8985,7 +8985,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 25 / herdado",
-          "text": "Inflicts double dano if o alvo is Poisoned."
+          "text": "Causa o dobro de dano se o alvo estiver com Poison."
         },
         {
           "name": "Haze",
@@ -9015,7 +9015,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 34 / herdado",
-          "text": "Aumenta o usuário’s Velocidade em 2 estágios."
+          "text": "Aumenta a Speed do usuário em 2 estágios."
         },
         {
           "name": "Swords Dance",
@@ -9065,7 +9065,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 48",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Gunk Shot",
@@ -9275,7 +9275,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Only works if o alvo is about to use a damaging move."
+          "text": "Só funciona se o alvo estiver prestes a usar um golpe de dano."
         }
       ],
       "evolution": {
@@ -9338,7 +9338,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 1",
-          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+          "text": "Aumenta a Defense do usuário em 1 estágio."
         },
         {
           "name": "Absorb",
@@ -9358,7 +9358,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 4",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Rock Throw",
@@ -9378,7 +9378,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 8",
-          "text": "Prevents o usuário from leaving battle. User regains 1/16 of its max HP every turno."
+          "text": "Impede o usuário de sair de campo. O usuário recupera 1/16 do HP máximo a cada turno."
         },
         {
           "name": "Protect",
@@ -9398,7 +9398,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 12",
-          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+          "text": "Tem 10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
         },
         {
           "name": "Mossy Barrier",
@@ -9438,7 +9438,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 30",
-          "text": "Heals o usuário by half its max HP. Affected by weather."
+          "text": "Cura metade do HP máximo do usuário. É afetado pelo clima."
         },
         {
           "name": "Giga Drain",
@@ -9458,7 +9458,7 @@
           "accuracy": 80,
           "accuracyCanonical": 80,
           "learn": "Lv. 42",
-          "text": "Has an increased chance for a acerto crítico."
+          "text": "Tem chance maior de acerto crítico."
         },
         {
           "name": "Body Press",
@@ -9468,7 +9468,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "TM / treinamento",
-          "text": "Dano is calculated using o usuário's Defesa stat as its Ataque, including stat stage changes."
+          "text": "O dano é calculado usando a Defense do usuário no lugar do Attack."
         },
         {
           "name": "Stealth Rock",
@@ -9557,7 +9557,7 @@
           "accuracy": 90,
           "accuracyCanonical": 90,
           "learn": "Lv. 5",
-          "text": "Seeds o alvo, stealing HP from it every turno."
+          "text": "Planta sementes no alvo, roubando HP dele a cada turno."
         },
         {
           "name": "Magical Leaf",
@@ -9577,7 +9577,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 10",
-          "text": "Drains 75% of the dano inflicted to heal o usuário."
+          "text": "Drena 75% do dano causado para curar o usuário."
         },
         {
           "name": "Protect",
@@ -9607,7 +9607,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 15",
-          "text": "Cures the entire party of major status effects."
+          "text": "Cura todo o time de condições de status principais."
         },
         {
           "name": "Royal Decree",
@@ -9657,7 +9657,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 42",
-          "text": "Tem 30% chance de lower o alvo’s Special Ataque em 1 estágio."
+          "text": "Tem 30% de chance de reduzir o Sp. Atk do alvo em 1 estágio."
         },
         {
           "name": "Energy Ball",
@@ -9677,7 +9677,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "TM / treinamento",
-          "text": "Heals o usuário by half its max HP. Affected by weather."
+          "text": "Cura metade do HP máximo do usuário. É afetado pelo clima."
         },
         {
           "name": "Triple Axel",
@@ -9766,7 +9766,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 4",
-          "text": "Causa dano normal. aumenta o usuário’s Velocidade em 1 estágio."
+          "text": "Causa dano normal. Aumenta a Speed do usuário em 1 estágio."
         },
         {
           "name": "Incinerate",
@@ -9776,7 +9776,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 6",
-          "text": "Destroys o alvo’s held berry."
+          "text": "Destrói a berry que o alvo está segurando."
         },
         {
           "name": "Water Pulse",
@@ -9816,7 +9816,7 @@
           "accuracy": null,
           "accuracyCanonical": null,
           "learn": "Lv. 12",
-          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+          "text": "Recupera 1/16 do HP máximo do usuário a cada turno."
         },
         {
           "name": "Will-O-Wisp",
@@ -9836,7 +9836,7 @@
           "accuracy": 90,
           "accuracyCanonical": 100,
           "learn": "Lv. 15",
-          "text": "Deals splash dano to Pokémon next to o alvo."
+          "text": "Causa dano respingado nos Pokémon ao lado do alvo."
         },
         {
           "name": "Rain Dance",
@@ -10071,5 +10071,5 @@
       }
     }
   ],
-  "hash": "f90c15ceda3eb851cca97a1ba232dd95cd412f83809cff0a5d9aa72af6c261a0"
+  "hash": "cab84fd8f0a79d67dba1ca2aac00ec806feb73a3ce2f98b28d06b475b7aa5d08"
 }
