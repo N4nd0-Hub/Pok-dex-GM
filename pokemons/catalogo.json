@@ -1822,6 +1822,185 @@
       }
     },
     {
+      "id": "78a89cb2-ffcd-5175-ab9b-91c5b797dba1",
+      "slug": "greninja",
+      "dex": 658,
+      "name": "Greninja",
+      "classification": "rework",
+      "category": "",
+      "description": "Rework de Greninja, com Mega Evolução própria.",
+      "type1": "Water",
+      "type2": "Dark",
+      "baseStats": {
+        "hp": 75,
+        "atk": 110,
+        "def": 75,
+        "spa": 105,
+        "spd": 80,
+        "spe": 95
+      },
+      "abilities": [
+        {
+          "name": "Protean",
+          "text": "Sempre que Greninja usa um golpe, seu tipo muda para o tipo do movimento e ele recebe STAB +1 dado da QD nesse golpe, mesmo que não seja de sua tipagem original. O tipo permanece alterado até o próximo turno, afetando fraquezas e resistências. Só pode mudar de tipo 1 vez por turno."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Water Shuriken",
+          "type": "Water",
+          "category": "Special",
+          "power": 15,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Move Special Multi-Hit de 2 a 5 acertos. Com Kappa Style, realiza 5 acertos. Prioridade +1. O Power indicado é por acerto."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Dark Pulse",
+          "type": "Dark",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Tem 20% de chance de causar Flinch no alvo."
+        },
+        {
+          "name": "Night Slash",
+          "type": "Dark",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Has an increased chance for a acerto crítico."
+        },
+        {
+          "name": "Taunt",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Provoca o alvo por 3 turnos, impedindo-o de usar Moves Status."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "Aerial Ace",
+          "type": "Flying",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 22",
+          "text": "Este Move nunca erra."
+        },
+        {
+          "name": "Low Kick",
+          "type": "Fighting",
+          "category": "Physical",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Chuta as pernas do alvo. Quanto mais pesado o alvo, maior o Power (de 20 a 120)."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Double Team",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 22",
+          "text": "Aumenta o usuário’s evasion em 1 estágio."
+        },
+        {
+          "name": "Substitute",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 22",
+          "text": "Consome 1/4 do HP máximo do usuário para criar um substituto que recebe ataques e bloqueia efeitos de status conforme as regras do Move, até ser destruído."
+        },
+        {
+          "name": "Aqua Shuriken: Final Form",
+          "type": "Water",
+          "category": "Special",
+          "power": 120,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Mega Evolução",
+          "text": "Move exclusivo de Mega Greninja. Prioridade +1. Se agir antes do alvo, causa +1 dado da QD de dano e tem 20% de chance de causar Flinch. Em Modo Shinobi, ignora Protect e Substitute. Depois de acertar, reduz a Sp. Def do usuário em 1 estágio."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Mega Evolui com Greninjite.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T03:00:00Z",
+      "updatedAt": "2026-12-28T03:00:00Z",
+      "publishedAt": "2026-12-28T03:00:00Z",
+      "repository": {
+        "key": "greninja",
+        "file": "pokemons/greninja.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "6d4586dd-0b12-54ce-abe1-fce86ed21c12",
       "slug": "kabukid",
       "dex": 36,
@@ -2411,6 +2590,265 @@
       "repository": {
         "key": "lamplace",
         "file": "pokemons/lamplace.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "5f52bde3-b66e-56ee-b1af-26c99e73ef26",
+      "slug": "laperion",
+      "dex": 46,
+      "name": "Laperion",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Carrega uma ilha inteira no casco e quase nunca levanta a voz. Onde ele para, a maré obedece.",
+      "type1": "Water",
+      "type2": "Ground",
+      "baseStats": {
+        "hp": 110,
+        "atk": 60,
+        "def": 85,
+        "spa": 100,
+        "spd": 90,
+        "spe": 52
+      },
+      "abilities": [
+        {
+          "name": "Tidefall",
+          "text": "Domínio (exclusivo de Pokémon Apex). Ao entrar em campo, invoca o Domínio das Marés, que dura até o usuário sair de campo. Golpes do tipo Water têm +30% de Power, e golpes Fire, Ground e Rock têm −30% de Power. Ao ser invocado, lava todos os hazards do campo, e nenhum hazard pode ser colocado enquanto durar. Os inimigos sofrem −10 de Precisão. Dissipa o Sol forte e impede que ele seja invocado. Sob Chuva, aliados do tipo Water recebem −1 QD de dano e a chuva não acaba enquanto o Domínio durar."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Mud Shot",
+          "type": "Ground",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 1",
+          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+        },
+        {
+          "name": "Mist",
+          "type": "Ice",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 1",
+          "text": "Protects o usuário’s stats from being changed by enemy moves."
+        },
+        {
+          "name": "Sand Tomb",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 35,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 4",
+          "text": "Prevents o alvo from fleeing and inflicts dano for 2-5 turnos."
+        },
+        {
+          "name": "Whirlpool",
+          "type": "Water",
+          "category": "Special",
+          "power": 35,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 7",
+          "text": "Prende o alvo num redemoinho por 4 rodadas, causando 1/8 do HP máximo dele ao fim de cada rodada. O alvo não pode fugir nem trocar."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 11",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Calm Current",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Por 2 rodadas, golpes críticos contra o usuário e os aliados causam −2 dados da QD de dano."
+        },
+        {
+          "name": "Ancient Beam",
+          "type": "Rock",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 14",
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 15",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Muddy Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 16",
+          "text": "30% de chance de reduzir a Precisão do alvo em 1 estágio."
+        },
+        {
+          "name": "Tectonic Shell",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 18",
+          "text": "Uma crosta de rocha cobre o usuário: Moves físicos contra ele causam −2 dados da QD de dano por 2 rodadas."
+        },
+        {
+          "name": "Echo Resonance",
+          "type": "Water",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 20",
+          "text": "É um Move de som. Causa +1 dado da QD de dano para cada outro Pokémon Water de pé no time do usuário, no máximo +2."
+        },
+        {
+          "name": "Earth Power",
+          "type": "Ground",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 21",
+          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Hydro Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 95,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 22",
+          "text": "10% de chance de causar Confuse no alvo."
+        },
+        {
+          "name": "Power Gem",
+          "type": "Rock",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 30",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Recover",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 36",
+          "text": "Cura 50% do HP Máximo do usuário. Máximo de 3 usos por combate. Não pode ser usado em turnos consecutivos: recarga de 1 turno. Se tentado durante a recarga, falha e consome a ação, mas não gasta um dos 3 usos.\n\nPrecisão especial: —.\nTags: Rework • Cura • 3 usos • Recarga 1 turno."
+        },
+        {
+          "name": "Muddy Water",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 42",
+          "text": "Tem 30% chance de lower o alvo’s Precisão em 1 estágio."
+        },
+        {
+          "name": "Hydro Pump",
+          "type": "Water",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 80,
+          "accuracyCanonical": 80,
+          "learn": "Lv. 50",
+          "text": "Dispara um jato de água de altíssima pressão contra o alvo."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "Stealth Rock",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Espalha pedras pontiagudas no campo inimigo. Quem entra em campo sofre dano conforme a efetividade do tipo Rock."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/laperion.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T03:00:00Z",
+      "updatedAt": "2026-12-28T03:00:00Z",
+      "publishedAt": "2026-12-28T03:00:00Z",
+      "repository": {
+        "key": "laperion",
+        "file": "pokemons/laperion.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -6268,6 +6706,245 @@
       }
     },
     {
+      "id": "ec81b349-aafb-5b78-b39b-b2eadab77119",
+      "slug": "superbeon",
+      "dex": 47,
+      "name": "Superbeon",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Corre no limite entre a onda e o vento. Quem tenta acompanhar perde de vista onde acaba o mar e começa o céu.",
+      "type1": "Water",
+      "type2": "Flying",
+      "baseStats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 65,
+        "spa": 100,
+        "spd": 90,
+        "spe": 100
+      },
+      "abilities": [
+        {
+          "name": "Skycurrent Flow",
+          "text": "Os Moves Water de dano também contam como Flying, e os Flying também contam como Water: a eficácia dos dois tipos é multiplicada, e o STAB vale para cada um.\n• Com Rain Dance em campo ou Tailwind no próprio time, os Moves Water e Flying causam +1 dado da QD de dano e a Speed é multiplicada por 1,2."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Gust",
+          "type": "Flying",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Causa dano normal and pode atingir Pokémon in the air."
+        },
+        {
+          "name": "Quick Attack",
+          "type": "Normal",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Avança rapidamente contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Aqua Jet",
+          "type": "Water",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 4",
+          "text": "Envolve o corpo em água e investe contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Aerial Ace",
+          "type": "Flying",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 10",
+          "text": "Este Move nunca erra."
+        },
+        {
+          "name": "Bubble Beam",
+          "type": "Water",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "Dispara um jato de bolhas. 10% de chance de reduzir a Speed do alvo em 1 estágio."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 14",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Air Cutter",
+          "type": "Flying",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 15",
+          "text": "Has an increased chance for a acerto crítico."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 17",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Tailwind",
+          "type": "Flying",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 18",
+          "text": "Por 3 turnos, friendly Pokémon have doubled Velocidade."
+        },
+        {
+          "name": "Roost",
+          "type": "Flying",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 19",
+          "text": "Heals o usuário by half its max HP."
+        },
+        {
+          "name": "Air Slash",
+          "type": "Flying",
+          "category": "Special",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 20",
+          "text": "Tem 30% de chance de causar Flinch no alvo."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 21",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Aqua Tail",
+          "type": "Water",
+          "category": "Physical",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 22",
+          "text": "Golpeia o alvo com a cauda envolvida por uma corrente de água."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 32",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Hurricane",
+          "type": "Flying",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 70,
+          "accuracyCanonical": 70,
+          "learn": "Lv. 44",
+          "text": "Tem 30% de chance de causar Confusion no alvo."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/superbeon.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T03:00:00Z",
+      "updatedAt": "2026-12-28T03:00:00Z",
+      "publishedAt": "2026-12-28T03:00:00Z",
+      "repository": {
+        "key": "superbeon",
+        "file": "pokemons/superbeon.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "63b74801-5ff1-52cb-b6cc-a41e52a1791d",
       "slug": "thesilbon",
       "dex": 59,
@@ -7610,6 +8287,245 @@
         "revision": 1,
         "sourceOnly": true
       }
+    },
+    {
+      "id": "1ea57d5a-b593-58e8-a966-b9f5a955e7a1",
+      "slug": "vaporage",
+      "dex": 48,
+      "name": "Vaporage",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Mergulha em água fervendo como quem vai à praia. O vapor que solta esconde os passos dele e queima os curiosos.",
+      "type1": "Fire",
+      "type2": "Water",
+      "baseStats": {
+        "hp": 78,
+        "atk": 85,
+        "def": 95,
+        "spa": 115,
+        "spd": 90,
+        "spe": 87
+      },
+      "abilities": [
+        {
+          "name": "Steam Veil",
+          "text": "Enquanto está em campo, os inimigos têm −10 de Precisão contra ele.\n• Ao sofrer dano de um Move físico, ganha +1 estágio de Sp. Atk, no máximo 1 vez por rodada e até +3.\n• Rain Dance e Sunny Day usados por ele duram o dobro.\n• Com Rain ou Sun em campo, recupera 1/16 do HP Máximo por rodada."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Ember",
+          "type": "Fire",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Aqua Jet",
+          "type": "Water",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Envolve o corpo em água e investe contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Flame Charge",
+          "type": "Fire",
+          "category": "Physical",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 4",
+          "text": "Causa dano normal. aumenta o usuário’s Velocidade em 1 estágio."
+        },
+        {
+          "name": "Incinerate",
+          "type": "Fire",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Destroys o alvo’s held berry."
+        },
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Bubble Beam",
+          "type": "Water",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 10",
+          "text": "Dispara um jato de bolhas. 10% de chance de reduzir a Speed do alvo em 1 estágio."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 11",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Will-O-Wisp",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 14",
+          "text": "Causa Burn no alvo."
+        },
+        {
+          "name": "Flame Burst",
+          "type": "Fire",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 15",
+          "text": "Deals splash dano to Pokémon next to o alvo."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 16",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Sunny Day",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 16",
+          "text": "Invoca sol forte por 5 turnos. Golpes Fire recebem +1d6 e golpes Water sofrem −1d6."
+        },
+        {
+          "name": "Scald",
+          "type": "Water",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 18",
+          "text": "Atinge o alvo com água escaldante. Tem 30% de chance de causar Burn."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 20",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Flamethrower",
+          "type": "Fire",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 21",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Steam Eruption",
+          "type": "Water",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 22",
+          "text": "30% de chance de causar Burn. Durante a Rain, com Steam Veil, causa +1 dado da QD de dano e ignora a resistência do alvo."
+        },
+        {
+          "name": "Heat Wave",
+          "type": "Fire",
+          "category": "Special",
+          "power": 95,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 34",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Fire Blast",
+          "type": "Fire",
+          "category": "Special",
+          "power": 110,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 46",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Aura Sphere",
+          "type": "Fighting",
+          "category": "Special",
+          "power": 80,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Dispara uma esfera de aura. Não realiza teste de acerto e ignora Evasiva; ainda respeita proteções e situações de invulnerabilidade aplicáveis."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/vaporage.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T03:00:00Z",
+      "updatedAt": "2026-12-28T03:00:00Z",
+      "publishedAt": "2026-12-28T03:00:00Z",
+      "repository": {
+        "key": "vaporage",
+        "file": "pokemons/vaporage.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
     }
   ],
   "forms": [
@@ -7660,6 +8576,41 @@
       }
     },
     {
+      "id": "5f828eb6-a94f-54f3-96a6-05aeb255eb7e",
+      "speciesId": "78a89cb2-ffcd-5175-ab9b-91c5b797dba1",
+      "slug": "greninja-mega-greninja",
+      "name": "Mega Greninja",
+      "kind": "mega",
+      "type1": "Water",
+      "type2": "Dark",
+      "baseStats": {
+        "hp": 72,
+        "atk": 125,
+        "def": 77,
+        "spa": 133,
+        "spd": 81,
+        "spe": 142
+      },
+      "abilities": [
+        {
+          "name": "Perfect Forme",
+          "text": "Ao usar um Move, muda para o tipo dele até o fim da rodada, com STAB.\n• Se agir antes do alvo, o Move causa +1 dado da QD de dano e tem +10 de Precisão.\n• Ao derrotar um inimigo, entra em Modo Shinobi: +1 estágio de Speed e de Sp. Atk, e críticos causam +1 dado da QD de dano. O Modo Shinobi acumula até 2 vezes e acaba ao sair de campo."
+        }
+      ],
+      "specialRules": "Move exclusivo: Aqua Shuriken: Final Form.",
+      "artId": null,
+      "artUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10294.png",
+      "status": "published",
+      "revision": 1,
+      "updatedAt": "2026-12-28T03:00:00Z",
+      "repository": {
+        "key": "greninja/mega-greninja",
+        "file": "pokemons/greninja.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "24e46a85-5fff-5105-9013-de0114c24067",
       "speciesId": "352153c6-749b-5628-a786-67b8daf4f40b",
       "slug": "toxicle-mega-toxicle",
@@ -7695,5 +8646,5 @@
       }
     }
   ],
-  "hash": "6b12abcbe6f24aedc42e8505faeb5e94648aa2637b3c77f802ac86bda159bd3c"
+  "hash": "8b1d0e9bddd3e83da367aa22082d1cccfb42adb40854c8fed14218c5d5a332df"
 }
