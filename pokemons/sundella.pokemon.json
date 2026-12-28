@@ -1,0 +1,120 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "classification": "fakemon",
+  "status": "published",
+  "category": "",
+  "specialRules": "Move exclusivo: Sweet Contempt.",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T16:00:00Z",
+  "key": "sundella",
+  "name": "Sundella",
+  "dex": 62,
+  "description": "Entra em cena quando quer e sai no melhor momento. Quem vem depois dela encontra o palco pronto e o rival já sem defesa.",
+  "type1": "Fairy",
+  "type2": "Ice",
+  "baseStats": {
+    "hp": 120,
+    "atk": 55,
+    "def": 75,
+    "spa": 95,
+    "spd": 85,
+    "spe": 110
+  },
+  "abilities": [
+    {
+      "name": "Sweet Escape",
+      "text": "Nada a impede de sair nem de entrar em campo: ignora Abilities, Moves e Domínios que prendem, Sticky Web e a teia do Domínio do Enxame.\n• Quando reduz um atributo de um inimigo, o próximo Pokémon que entrar no lugar dela ganha +1 estágio de Attack e +1 de Sp. Atk. Conta 1 vez por rodada e acumula até +2."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Fairy Wind",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Tail Whip",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Sweet Scent",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Baby-Doll Eyes",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Draining Kiss",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Charm",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Icy Wind",
+      "learn": "Lv. 15"
+    },
+    {
+      "name": "Fake Tears",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Wish",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Dazzling Gleam",
+      "learn": "Lv. 28"
+    },
+    {
+      "name": "Ice Beam",
+      "learn": "Lv. 34"
+    },
+    {
+      "name": "Sweet Contempt",
+      "type": "Fairy",
+      "category": "Status",
+      "power": 0,
+      "accuracy": 90,
+      "text": "Move exclusivo de Sundella. Reduz Defense e Sp. Def do alvo em 1 estágio. Depois, o usuário troca de lugar com um aliado.",
+      "learn": "Lv. 36"
+    },
+    {
+      "name": "Aurora Veil",
+      "learn": "Lv. 42"
+    },
+    {
+      "name": "Moonblast",
+      "learn": "Lv. 48"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "U-turn",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Chilly Reception",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Freeze-Dry",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Encore",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "Glacitta",
+    "next": "",
+    "level": "36",
+    "requirements": "Nível 36"
+  },
+  "art": "artes/sundella.png"
+}

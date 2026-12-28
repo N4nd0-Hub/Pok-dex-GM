@@ -1,0 +1,77 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "classification": "fakemon",
+  "status": "published",
+  "category": "",
+  "specialRules": "",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T16:00:00Z",
+  "key": "docitta",
+  "name": "Docitta",
+  "dex": 60,
+  "description": "Cheira a baunilha e oferece confeito a quem encontra. Se alguém recusa, ela insiste até ganhar um sorriso.",
+  "type1": "Fairy",
+  "type2": "",
+  "baseStats": {
+    "hp": 68,
+    "atk": 31,
+    "def": 42,
+    "spa": 54,
+    "spd": 48,
+    "spe": 62
+  },
+  "abilities": [
+    "Sweet Veil",
+    "Run Away"
+  ],
+  "moves": [
+    {
+      "name": "Fairy Wind",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Tail Whip",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Sweet Scent",
+      "learn": "Lv. 3"
+    },
+    {
+      "name": "Baby-Doll Eyes",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Draining Kiss",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Charm",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Icy Wind",
+      "learn": "Lv. 15"
+    },
+    {
+      "name": "Wish",
+      "learn": "Lv. 20"
+    },
+    {
+      "name": "Dazzling Gleam",
+      "learn": "Lv. 26"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "Glacitta",
+    "level": "",
+    "requirements": ""
+  },
+  "art": "artes/docitta.png"
+}
