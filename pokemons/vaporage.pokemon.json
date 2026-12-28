@@ -1,0 +1,120 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "vaporage",
+  "name": "Vaporage",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 48,
+  "category": "",
+  "description": "Mergulha em água fervendo como quem vai à praia. O vapor que solta esconde os passos dele e queima os curiosos.",
+  "type1": "Fire",
+  "type2": "Water",
+  "baseStats": {
+    "hp": 78,
+    "atk": 85,
+    "def": 95,
+    "spa": 115,
+    "spd": 90,
+    "spe": 87
+  },
+  "abilities": [
+    {
+      "name": "Steam Veil",
+      "text": "Enquanto está em campo, os inimigos têm −10 de Precisão contra ele.\n• Ao sofrer dano de um Move físico, ganha +1 estágio de Sp. Atk, no máximo 1 vez por rodada e até +3.\n• Rain Dance e Sunny Day usados por ele duram o dobro.\n• Com Rain ou Sun em campo, recupera 1/16 do HP Máximo por rodada."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Ember",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Aqua Jet",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Flame Charge",
+      "learn": "Lv. 4"
+    },
+    {
+      "name": "Incinerate",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Water Pulse",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Bubble Beam",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Protect",
+      "learn": "Lv. 11"
+    },
+    {
+      "name": "Aqua Ring",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Will-O-Wisp",
+      "learn": "Lv. 14"
+    },
+    {
+      "name": "Flame Burst",
+      "learn": "Lv. 15"
+    },
+    {
+      "name": "Rain Dance",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Sunny Day",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Scald",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Calm Mind",
+      "learn": "Lv. 20"
+    },
+    {
+      "name": "Flamethrower",
+      "learn": "Lv. 21"
+    },
+    {
+      "name": "Steam Eruption",
+      "type": "Water",
+      "category": "Special",
+      "power": 110,
+      "accuracy": 90,
+      "text": "30% de chance de causar Burn. Durante a Rain, com Steam Veil, causa +1 dado da QD de dano e ignora a resistência do alvo.",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Heat Wave",
+      "learn": "Lv. 34"
+    },
+    {
+      "name": "Fire Blast",
+      "learn": "Lv. 46"
+    },
+    {
+      "name": "Aura Sphere",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "",
+  "art": "artes/vaporage.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T03:00:00Z"
+}

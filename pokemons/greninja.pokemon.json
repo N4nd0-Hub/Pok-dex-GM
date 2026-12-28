@@ -1,0 +1,117 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "greninja",
+  "name": "Greninja",
+  "classification": "rework",
+  "status": "published",
+  "dex": 658,
+  "category": "",
+  "description": "Rework de Greninja, com Mega Evolução própria.",
+  "type1": "Water",
+  "type2": "Dark",
+  "baseStats": {
+    "hp": 75,
+    "atk": 110,
+    "def": 75,
+    "spa": 105,
+    "spd": 80,
+    "spe": 95
+  },
+  "abilities": [
+    "Protean"
+  ],
+  "moves": [
+    {
+      "name": "Water Pulse",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Water Shuriken",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Surf",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Dark Pulse",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Night Slash",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Taunt",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Ice Beam",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Aerial Ace",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Low Kick",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "U-turn",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Double Team",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Substitute",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Aqua Shuriken: Final Form",
+      "type": "Water",
+      "category": "Special",
+      "power": 120,
+      "accuracy": 90,
+      "text": "Move exclusivo de Mega Greninja. Prioridade +1. Se agir antes do alvo, causa +1 dado da QD de dano e tem 20% de chance de causar Flinch. Em Modo Shinobi, ignora Protect e Substitute. Depois de acertar, reduz a Sp. Def do usuário em 1 estágio.",
+      "learn": "Mega Evolução"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Mega Evolui com Greninjite.",
+  "art": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+  "forms": [
+    {
+      "key": "mega-greninja",
+      "name": "Mega Greninja",
+      "kind": "mega",
+      "type1": "Water",
+      "type2": "Dark",
+      "baseStats": {
+        "hp": 72,
+        "atk": 125,
+        "def": 77,
+        "spa": 133,
+        "spd": 81,
+        "spe": 142
+      },
+      "abilities": [
+        {
+          "name": "Perfect Forme",
+          "text": "Ao usar um Move, muda para o tipo dele até o fim da rodada, com STAB.\n• Se agir antes do alvo, o Move causa +1 dado da QD de dano e tem +10 de Precisão.\n• Ao derrotar um inimigo, entra em Modo Shinobi: +1 estágio de Speed e de Sp. Atk, e críticos causam +1 dado da QD de dano. O Modo Shinobi acumula até 2 vezes e acaba ao sair de campo."
+        }
+      ],
+      "specialRules": "Move exclusivo: Aqua Shuriken: Final Form.",
+      "art": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10294.png"
+    }
+  ],
+  "revision": 1,
+  "updatedAt": "2026-12-28T03:00:00Z"
+}
