@@ -548,6 +548,29 @@
     "learnRule": "",
     "specialRules": [],
     "description": "Contato. Causa dano dos tipos Electric e Flying ao mesmo tempo: a fraqueza do alvo conta os dois e cada tipo dá o próprio STAB. Tem 20% de chance de causar Paralysis no alvo."
+  },
+  {
+    "id": "tyrant-stinger",
+    "name": "Tyrant Stinger",
+    "type": "Poison",
+    "category": "Physical",
+    "power": 100,
+    "powerLabel": "",
+    "accuracy": 70,
+    "accuracyLabel": "",
+    "alwaysHits": false,
+    "effectChance": 100,
+    "source": "custom",
+    "tags": [
+      "Contato",
+      "Toxic"
+    ],
+    "learnableBy": [
+      "Skordragon"
+    ],
+    "learnRule": "",
+    "specialRules": [],
+    "description": "Contato. Se acertar, causa Toxic no alvo. Se o alvo já estiver com Toxic, o dano do Toxic daquele turno é somado ao golpe."
   }
 ];
   const normalizeApiSlug=value=>String(value||'').trim().toLowerCase()
