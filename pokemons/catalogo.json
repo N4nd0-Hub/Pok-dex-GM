@@ -1051,6 +1051,215 @@
       }
     },
     {
+      "id": "2850927f-fa81-511c-be08-32e05b3a6855",
+      "slug": "cactombar",
+      "dex": 43,
+      "name": "Cactombar",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Resolve tudo ao meio-dia, cara a cara. Quem chega perto demais descobre que os espinhos também queimam.",
+      "type1": "Grass",
+      "type2": "Fire",
+      "baseStats": {
+        "hp": 68,
+        "atk": 72,
+        "def": 74,
+        "spa": 43,
+        "spd": 59,
+        "spe": 71
+      },
+      "abilities": [
+        {
+          "name": "Thorn Recoil",
+          "text": "Quem o acerta com um golpe de contato recebe metade do dano que causou + 1d6 (no máximo 1/4 do HP Máximo de quem atacou).\n• Quem erra um golpe de contato contra ele perde 1/16 do HP Máximo.\n• É imune a Burn.\n• Ao ser atingido por um golpe Fire, seu próximo Move físico causa +1 dado da QD de dano.\n• Ao ser atingido, ganha +1 estágio de Speed por 2 rodadas; não acumula."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sand Attack",
+          "type": "Ground",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Precisão em 1 estágio."
+        },
+        {
+          "name": "Leer",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Ember",
+          "type": "Fire",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 3",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Needle Arm",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Tem 30% de chance de causar Flinch no alvo."
+        },
+        {
+          "name": "Flame Wheel",
+          "type": "Fire",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 9",
+          "text": "Tem 10% chance de Burn o alvo. Lets frozen Pokémon thaw themselves."
+        },
+        {
+          "name": "Sucker Punch",
+          "type": "Dark",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 11",
+          "text": "Only works if o alvo is about to use a damaging move."
+        },
+        {
+          "name": "Spiky Shield",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Blocks damaging attacks and damages attacking Pokémon for 1/8 their max HP."
+        },
+        {
+          "name": "High Noon Burst",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 25,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 12",
+          "text": "Move exclusivo de Cactombar. Acerta de 2 a 6 vezes, alternando Grass e Fire a cada acerto. Se o usuário sofreu um golpe de contato nesta rodada ou na anterior, acerta 1 vez a mais (até 7). Cada acerto tem 10% de chance de causar Flinch. +5 na margem de crítico."
+        },
+        {
+          "name": "Bullet Seed",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 25,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 18",
+          "text": "Atinge de 2 a 5 vezes no mesmo turno."
+        },
+        {
+          "name": "Fire Punch",
+          "type": "Fire",
+          "category": "Physical",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Tem 10% de chance de causar Burn no alvo."
+        },
+        {
+          "name": "Swords Dance",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 30",
+          "text": "O usuário entra em Postura Ofensiva até o fim do próximo turno. O primeiro move Físico de dano usado no próximo turno causa o dobro do dano final. Após ativar a dobra, acertando ou errando, o efeito termina. Se o usuário ficar Incapacitado por Sleep, Freeze ou Flinch antes de atacar, o efeito é perdido.\n\nPrecisão especial: —.\nTags: Rework • Setup • Next Hit x2 • Físico."
+        },
+        {
+          "name": "Seed Bomb",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 34",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Sunny Day",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 38",
+          "text": "Invoca sol forte por 5 turnos. Golpes Fire recebem +1d6 e golpes Water sofrem −1d6."
+        },
+        {
+          "name": "Flare Blitz",
+          "type": "Fire",
+          "category": "Physical",
+          "power": 120,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 45",
+          "text": "User takes 1/3 the dano inflicted in recuo. tem 10% chance de Burn o alvo."
+        },
+        {
+          "name": "Drain Punch",
+          "type": "Fighting",
+          "category": "Physical",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "TM / treinamento",
+          "text": "Um soco que drena a vitalidade do alvo. Cura 25% do dano final causado, após resistências e defesas. É Contato e Punch, portanto recebe sinergia de Iron Fist. Em crítico, apenas o dano base é maximizado; a cura continua sendo 25% do dano final causado.\n\nTags: Rework • Contato • Punch • Cura."
+        },
+        {
+          "name": "Will-O-Wisp",
+          "type": "Fire",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "TM / treinamento",
+          "text": "Causa Burn no alvo."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Move exclusivo: High Noon Burst.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/cactombar.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T02:00:00Z",
+      "updatedAt": "2026-12-28T02:00:00Z",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "repository": {
+        "key": "cactombar",
+        "file": "pokemons/cactombar.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "a6484589-66b0-5d03-9bb0-5d1dc3150698",
       "slug": "cephalure",
       "dex": 40,
@@ -1399,6 +1608,215 @@
       "repository": {
         "key": "cephalure",
         "file": "pokemons/cephalure.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "03f91043-dee4-5bd0-9822-469d9c446c17",
+      "slug": "chubansho",
+      "dex": 41,
+      "name": "Chubansho",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Corre pelos galhos carregando energia de uma planta para a outra. Nunca guarda tudo para si: a melhor parte da corrida é passar adiante.",
+      "type1": "Grass",
+      "type2": "Electric",
+      "baseStats": {
+        "hp": 60,
+        "atk": 48,
+        "def": 52,
+        "spa": 33,
+        "spd": 68,
+        "spe": 80
+      },
+      "abilities": [
+        {
+          "name": "Current Bloom",
+          "text": "Ao entrar em campo, ganha +1 estágio de Speed e +1 de Sp. Def.\n• Cada Move de Status que funciona recupera 1/16 do HP Máximo.\n• Moves Grass e Electric causam +1 dado da QD de dano.\n• Com Baton Pass, além de os estágios passarem, o Pokémon que entra recupera 1/16 do HP Máximo."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Tail Whip",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Absorb",
+          "type": "Grass",
+          "category": "Special",
+          "power": 20,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Quick Attack",
+          "type": "Normal",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 3",
+          "text": "Avança rapidamente contra o alvo. Prioridade +1."
+        },
+        {
+          "name": "Nuzzle",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 20,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 5",
+          "text": "Tem 100% de chance de causar Paralysis no alvo."
+        },
+        {
+          "name": "Baton Pass",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 7",
+          "text": "Allows the trainer to switch out o usuário and pass effects along to its replacement."
+        },
+        {
+          "name": "Spark",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "30% de chance de causar Paralysis."
+        },
+        {
+          "name": "Agility",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "Aumenta o usuário’s Velocidade em 2 estágios."
+        },
+        {
+          "name": "Leaf Blade",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 10",
+          "text": "Has an increased chance for a acerto crítico."
+        },
+        {
+          "name": "Biorelay",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 10",
+          "text": "Move exclusivo de Chubansho. Recupera 1/16 do HP Máximo e aumenta Attack, Sp. Def e Speed em 1 estágio; em Electric Terrain, a Speed sobe 2. Se usar Baton Pass no turno seguinte, quem entra recebe todos os estágios e recupera mais 1/16 do HP Máximo."
+        },
+        {
+          "name": "Leech Seed",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 16",
+          "text": "Seeds o alvo, stealing HP from it every turno."
+        },
+        {
+          "name": "Volt Switch",
+          "type": "Electric",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 22",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Synthesis",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 28",
+          "text": "Heals o usuário by half its max HP. Affected by weather."
+        },
+        {
+          "name": "Wild Charge",
+          "type": "Electric",
+          "category": "Physical",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 36",
+          "text": "User receives 1/4 the dano it inflicts in recuo."
+        },
+        {
+          "name": "Electric Terrain",
+          "type": "Electric",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 42",
+          "text": "Cria Electric Terrain por 5 turnos: quem está no chão não dorme e causa mais dano com Moves Electric."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Move exclusivo: Biorelay.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/chubansho.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T02:00:00Z",
+      "updatedAt": "2026-12-28T02:00:00Z",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "repository": {
+        "key": "chubansho",
+        "file": "pokemons/chubansho.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -3710,6 +4128,215 @@
       "repository": {
         "key": "machop-ondu",
         "file": "pokemons/machop-ondu.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "29c139bf-4993-5902-8250-25a7508a492c",
+      "slug": "magnome",
+      "dex": 42,
+      "name": "Magnome",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Passa a maior parte do dia enterrado, ouvindo as raízes. Quando sobe, o chão inteiro percebe.",
+      "type1": "Grass",
+      "type2": "Ground",
+      "baseStats": {
+        "hp": 90,
+        "atk": 62,
+        "def": 88,
+        "spa": 57,
+        "spd": 76,
+        "spe": 37
+      },
+      "abilities": [
+        {
+          "name": "Subterranean Instinct",
+          "text": "Ao sair do Dig, acertando ou não, fica meio enterrado até o fim da rodada seguinte: os golpes contra ele perdem 2 dados da QD de dano e têm −50 de Precisão, e ele continua atacando normalmente.\n• Ao romper o chão, reduz a Speed dos inimigos em 1 estágio (até −3) e desfaz o clima e o Terrain."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sand Attack",
+          "type": "Ground",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Precisão em 1 estágio."
+        },
+        {
+          "name": "Tackle",
+          "type": "Normal",
+          "category": "Physical",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Leech Seed",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 4",
+          "text": "Seeds o alvo, stealing HP from it every turno."
+        },
+        {
+          "name": "Razor Leaf",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 6",
+          "text": "Has an increased chance for a acerto crítico."
+        },
+        {
+          "name": "Bulldoze",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 8",
+          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+        },
+        {
+          "name": "Ingrain",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 10",
+          "text": "Prevents o usuário from leaving battle. User regains 1/16 of its max HP every turno."
+        },
+        {
+          "name": "Dig",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "User digs underground, dodging all attacks, and hits next turno."
+        },
+        {
+          "name": "Tectonic Ruin",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Move exclusivo de Magnome. Nunca erra. Desfaz o clima e o Terrain, com +1 dado da QD de dano para cada um que estiver ativo, e reduz a Speed de todos em campo, inclusive a do usuário, em 1 estágio por 2 rodadas. Se o usuário estiver meio enterrado, o Power sobe para 90 e ignora Reflect, Light Screen e Aurora Veil."
+        },
+        {
+          "name": "Synthesis",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 18",
+          "text": "Heals o usuário by half its max HP. Affected by weather."
+        },
+        {
+          "name": "Rock Slide",
+          "type": "Rock",
+          "category": "Physical",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 24",
+          "text": "Derruba rochas sobre os inimigos ao redor. 30% de chance de fazer cada alvo hesitar (Flinch)."
+        },
+        {
+          "name": "Seed Bomb",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 28",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Curse",
+          "type": "Ghost",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 34",
+          "text": "Usuário Ghost: perde 50% do HP máximo e amaldiçoa o alvo, que perde 1/4 do HP máximo no fim de cada turno. Outros tipos: +1 estágio de Attack e Defense e −1 estágio de Speed."
+        },
+        {
+          "name": "Power Whip",
+          "type": "Grass",
+          "category": "Physical",
+          "power": 120,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 40",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Earthquake",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 100,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 46",
+          "text": "Faz o chão tremer, atingindo todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Stealth Rock",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Espalha pedras pontiagudas no campo inimigo. Quem entra em campo sofre dano conforme a efetividade do tipo Rock."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Move exclusivo: Tectonic Ruin.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/magnome.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T02:00:00Z",
+      "updatedAt": "2026-12-28T02:00:00Z",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "repository": {
+        "key": "magnome",
+        "file": "pokemons/magnome.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -6575,6 +7202,414 @@
         "revision": 1,
         "sourceOnly": true
       }
+    },
+    {
+      "id": "6918d086-8002-5100-9a02-7cd30650e782",
+      "slug": "trollossal",
+      "dex": 44,
+      "name": "Trollossal",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Fica tanto tempo parado que florestas inteiras já nasceram nas costas dele. Só se levanta para proteger alguém.",
+      "type1": "Grass",
+      "type2": "Rock",
+      "baseStats": {
+        "hp": 123,
+        "atk": 55,
+        "def": 104,
+        "spa": 65,
+        "spd": 102,
+        "spe": 38
+      },
+      "abilities": [
+        {
+          "name": "Rooted Harmony",
+          "text": "É imune a Sleep, Burn, Poison, Badly Poisoned, Paralysis e Freeze.\n• Quando resiste a um desses status, ganha +1 estágio de Defense, Sp. Def ou Attack, sorteado (uma vez por rodada)."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Harden",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 1",
+          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Absorb",
+          "type": "Grass",
+          "category": "Special",
+          "power": 20,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Leech Seed",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 4",
+          "text": "Seeds o alvo, stealing HP from it every turno."
+        },
+        {
+          "name": "Rock Throw",
+          "type": "Rock",
+          "category": "Physical",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 6",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Ingrain",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 8",
+          "text": "Prevents o usuário from leaving battle. User regains 1/16 of its max HP every turno."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 10",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Earth Power",
+          "type": "Ground",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+        },
+        {
+          "name": "Mossy Barrier",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Move exclusivo de Trollossal. Prioridade +2. Aumenta Defense e Sp. Def do usuário em 1 estágio e recupera 1/16 do HP Máximo no fim de cada rodada, por 3 rodadas. Em dupla, o usuário também entra na frente do próximo golpe de um alvo só feito contra o parceiro nesta rodada."
+        },
+        {
+          "name": "Mega Drain",
+          "type": "Grass",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 16",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Power Gem",
+          "type": "Rock",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Synthesis",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 30",
+          "text": "Heals o usuário by half its max HP. Affected by weather."
+        },
+        {
+          "name": "Giga Drain",
+          "type": "Grass",
+          "category": "Special",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 36",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Stone Edge",
+          "type": "Rock",
+          "category": "Physical",
+          "power": 100,
+          "accuracy": 80,
+          "accuracyCanonical": 80,
+          "learn": "Lv. 42",
+          "text": "Has an increased chance for a acerto crítico."
+        },
+        {
+          "name": "Body Press",
+          "type": "Fighting",
+          "category": "Physical",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Dano is calculated using o usuário's Defesa stat as its Ataque, including stat stage changes."
+        },
+        {
+          "name": "Stealth Rock",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Espalha pedras pontiagudas no campo inimigo. Quem entra em campo sofre dano conforme a efetividade do tipo Rock."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Move exclusivo: Mossy Barrier.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/trollossal.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T02:00:00Z",
+      "updatedAt": "2026-12-28T02:00:00Z",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "repository": {
+        "key": "trollossal",
+        "file": "pokemons/trollossal.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "19c1b4e8-38c7-5c95-b456-eec8471c33b8",
+      "slug": "tsarperina",
+      "dex": 45,
+      "name": "Tsarperina",
+      "classification": "fakemon",
+      "category": "",
+      "description": "A selva inteira cresce na direção dela. Um gesto basta para as flores se abrirem, e outro para fecharem o caminho.",
+      "type1": "Grass",
+      "type2": "Fairy",
+      "baseStats": {
+        "hp": 73,
+        "atk": 69,
+        "def": 80,
+        "spa": 87,
+        "spd": 97,
+        "spe": 54
+      },
+      "abilities": [
+        {
+          "name": "Verdant Prison",
+          "text": "Domínio (exclusivo de Pokémon Apex). Ao entrar em campo, invoca o Domínio da Selva, que dura até o usuário sair de campo. Golpes do tipo Grass têm +30% de Power. No fim de cada rodada, os Pokémon em campo dos dois lados recuperam 1/8 do HP Máximo; o banco também recupera, mas só o do time do usuário. Os inimigos não podem trocar de Pokémon enquanto o Domínio durar, nem com golpes como U-turn; quem desmaia é substituído normalmente. Golpes que roubam vida, e o Leech Seed, curam o dobro para os dois lados."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Sweet Kiss",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 75,
+          "accuracyCanonical": 75,
+          "learn": "Lv. 1",
+          "text": "Confuses o alvo."
+        },
+        {
+          "name": "Mega Drain",
+          "type": "Grass",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Leech Seed",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 5",
+          "text": "Seeds o alvo, stealing HP from it every turno."
+        },
+        {
+          "name": "Magical Leaf",
+          "type": "Grass",
+          "category": "Special",
+          "power": 60,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 8",
+          "text": "Este Move nunca erra."
+        },
+        {
+          "name": "Draining Kiss",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 10",
+          "text": "Drains 75% of the dano inflicted to heal o usuário."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Magical Terrain",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 14",
+          "text": "Move exclusivo de Tsarperina. Cria Misty Terrain por 5 rodadas. Enquanto ele durar, os Moves Fairy do usuário e dos aliados causam +1 dado da QD de dano."
+        },
+        {
+          "name": "Aromatherapy",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 15",
+          "text": "Cures the entire party of major status effects."
+        },
+        {
+          "name": "Royal Decree",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 16",
+          "text": "Move exclusivo de Tsarperina. Se o Domínio da Selva do próprio time estiver ativo: o time inteiro recupera 1/16 do HP Máximo, os inimigos perdem 1 estágio de Speed e os Moves Fairy do time causam +1 dado da QD de dano até o fim da rodada seguinte."
+        },
+        {
+          "name": "Giga Drain",
+          "type": "Grass",
+          "category": "Special",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 24",
+          "text": "Drena o alvo. O usuário recupera 50% do dano causado."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 30",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Calm Mind",
+          "type": "Psychic",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 36",
+          "text": "O usuário entra em Concentração por 2 turnos. Durante a Concentração, pode receber 1 Comando de Treinador gratuitamente. Sua Sp.Def não pode ser reduzida por inimigos; se tentarem, cura 18% do HP Máximo, no máximo 1 vez por turno. Enquanto durar, inimigos sofrem -10 de Precisão contra o usuário. Termina após 2 turnos ou se o usuário ficar Incapacitado.\n\nPrecisão especial: —.\nTags: Rework • Setup • Defensivo • Anti-Debuff • Consistência."
+        },
+        {
+          "name": "Moonblast",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 95,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 42",
+          "text": "Tem 30% chance de lower o alvo’s Special Ataque em 1 estágio."
+        },
+        {
+          "name": "Energy Ball",
+          "type": "Grass",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "10% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Synthesis",
+          "type": "Grass",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Heals o usuário by half its max HP. Affected by weather."
+        },
+        {
+          "name": "Triple Axel",
+          "type": "Ice",
+          "category": "Physical",
+          "power": 20,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "TM / treinamento",
+          "text": "Move Multi-Hit de até 3 acertos; cada acerto tem Power maior que o anterior (20, 40 e 60). Faz um teste de precisão por acerto."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "",
+        "level": "",
+        "requirements": ""
+      },
+      "specialRules": "Moves exclusivos: Magical Terrain e Royal Decree.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/tsarperina.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T02:00:00Z",
+      "updatedAt": "2026-12-28T02:00:00Z",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "repository": {
+        "key": "tsarperina",
+        "file": "pokemons/tsarperina.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
     }
   ],
   "forms": [
@@ -6660,5 +7695,5 @@
       }
     }
   ],
-  "hash": "cc601a7d37b07181d8fa2634cdc48be4bab369347db8c9332da854340890ca5f"
+  "hash": "6b12abcbe6f24aedc42e8505faeb5e94648aa2637b3c77f802ac86bda159bd3c"
 }

@@ -1,0 +1,108 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "chubansho",
+  "name": "Chubansho",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 41,
+  "category": "",
+  "description": "Corre pelos galhos carregando energia de uma planta para a outra. Nunca guarda tudo para si: a melhor parte da corrida é passar adiante.",
+  "type1": "Grass",
+  "type2": "Electric",
+  "baseStats": {
+    "hp": 60,
+    "atk": 48,
+    "def": 52,
+    "spa": 33,
+    "spd": 68,
+    "spe": 80
+  },
+  "abilities": [
+    {
+      "name": "Current Bloom",
+      "text": "Ao entrar em campo, ganha +1 estágio de Speed e +1 de Sp. Def.\n• Cada Move de Status que funciona recupera 1/16 do HP Máximo.\n• Moves Grass e Electric causam +1 dado da QD de dano.\n• Com Baton Pass, além de os estágios passarem, o Pokémon que entra recupera 1/16 do HP Máximo."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Tail Whip",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Absorb",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Quick Attack",
+      "learn": "Lv. 3"
+    },
+    {
+      "name": "Nuzzle",
+      "learn": "Lv. 5"
+    },
+    {
+      "name": "Baton Pass",
+      "learn": "Lv. 7"
+    },
+    {
+      "name": "Spark",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Agility",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Leaf Blade",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Biorelay",
+      "type": "Grass",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Move exclusivo de Chubansho. Recupera 1/16 do HP Máximo e aumenta Attack, Sp. Def e Speed em 1 estágio; em Electric Terrain, a Speed sobe 2. Se usar Baton Pass no turno seguinte, quem entra recebe todos os estágios e recupera mais 1/16 do HP Máximo.",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Leech Seed",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Volt Switch",
+      "learn": "Lv. 22"
+    },
+    {
+      "name": "Synthesis",
+      "learn": "Lv. 28"
+    },
+    {
+      "name": "Wild Charge",
+      "learn": "Lv. 36"
+    },
+    {
+      "name": "Electric Terrain",
+      "learn": "Lv. 42"
+    },
+    {
+      "name": "U-turn",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Move exclusivo: Biorelay.",
+  "art": "artes/chubansho.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T02:00:00Z"
+}

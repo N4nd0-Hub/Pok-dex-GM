@@ -1,0 +1,108 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "key": "magnome",
+  "name": "Magnome",
+  "classification": "fakemon",
+  "status": "published",
+  "dex": 42,
+  "category": "",
+  "description": "Passa a maior parte do dia enterrado, ouvindo as raízes. Quando sobe, o chão inteiro percebe.",
+  "type1": "Grass",
+  "type2": "Ground",
+  "baseStats": {
+    "hp": 90,
+    "atk": 62,
+    "def": 88,
+    "spa": 57,
+    "spd": 76,
+    "spe": 37
+  },
+  "abilities": [
+    {
+      "name": "Subterranean Instinct",
+      "text": "Ao sair do Dig, acertando ou não, fica meio enterrado até o fim da rodada seguinte: os golpes contra ele perdem 2 dados da QD de dano e têm −50 de Precisão, e ele continua atacando normalmente.\n• Ao romper o chão, reduz a Speed dos inimigos em 1 estágio (até −3) e desfaz o clima e o Terrain."
+    }
+  ],
+  "moves": [
+    {
+      "name": "Sand Attack",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Tackle",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Leech Seed",
+      "learn": "Lv. 4"
+    },
+    {
+      "name": "Razor Leaf",
+      "learn": "Lv. 6"
+    },
+    {
+      "name": "Bulldoze",
+      "learn": "Lv. 8"
+    },
+    {
+      "name": "Ingrain",
+      "learn": "Lv. 10"
+    },
+    {
+      "name": "Dig",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Tectonic Ruin",
+      "type": "Ground",
+      "category": "Physical",
+      "power": 70,
+      "accuracy": null,
+      "text": "Move exclusivo de Magnome. Nunca erra. Desfaz o clima e o Terrain, com +1 dado da QD de dano para cada um que estiver ativo, e reduz a Speed de todos em campo, inclusive a do usuário, em 1 estágio por 2 rodadas. Se o usuário estiver meio enterrado, o Power sobe para 90 e ignora Reflect, Light Screen e Aurora Veil.",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Synthesis",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Rock Slide",
+      "learn": "Lv. 24"
+    },
+    {
+      "name": "Seed Bomb",
+      "learn": "Lv. 28"
+    },
+    {
+      "name": "Curse",
+      "learn": "Lv. 34"
+    },
+    {
+      "name": "Power Whip",
+      "learn": "Lv. 40"
+    },
+    {
+      "name": "Earthquake",
+      "learn": "Lv. 46"
+    },
+    {
+      "name": "Protect",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Stealth Rock",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "",
+    "next": "",
+    "level": "",
+    "requirements": ""
+  },
+  "specialRules": "Move exclusivo: Tectonic Ruin.",
+  "art": "artes/magnome.png",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T02:00:00Z"
+}
