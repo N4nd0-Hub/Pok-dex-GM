@@ -1,0 +1,125 @@
+{
+  "schema": "pokedex-pokemon-v1",
+  "classification": "fakemon",
+  "status": "published",
+  "category": "",
+  "specialRules": "",
+  "forms": [],
+  "revision": 1,
+  "updatedAt": "2026-12-28T06:00:00Z",
+  "key": "lapisle",
+  "name": "Lapisle",
+  "dex": 53,
+  "description": "A concha virou rocha, e a rocha virou uma ilha pequena. Já nada devagar, para não acordar quem fez ninho nela.",
+  "type1": "Water",
+  "type2": "Ground",
+  "baseStats": {
+    "hp": 88,
+    "atk": 48,
+    "def": 75,
+    "spa": 75,
+    "spd": 74,
+    "spe": 40
+  },
+  "abilities": [
+    "Shell Armor",
+    "Water Absorb"
+  ],
+  "moves": [
+    {
+      "name": "Water Gun",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Withdraw",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Mist",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Mud Shot",
+      "learn": "Lv. 1"
+    },
+    {
+      "name": "Sand Tomb",
+      "learn": "Lv. 4"
+    },
+    {
+      "name": "Whirlpool",
+      "learn": "Lv. 7"
+    },
+    {
+      "name": "Aqua Ring",
+      "learn": "Lv. 9"
+    },
+    {
+      "name": "Protect",
+      "learn": "Lv. 11"
+    },
+    {
+      "name": "Calm Current",
+      "type": "Water",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Por 2 rodadas, golpes críticos contra o usuário e os aliados causam −2 dados da QD de dano.",
+      "learn": "Lv. 12"
+    },
+    {
+      "name": "Ancient Beam",
+      "type": "Rock",
+      "category": "Special",
+      "power": 65,
+      "accuracy": 90,
+      "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio.",
+      "learn": "Lv. 14"
+    },
+    {
+      "name": "Rain Dance",
+      "learn": "Lv. 16"
+    },
+    {
+      "name": "Muddy Pulse",
+      "type": "Water",
+      "category": "Special",
+      "power": 75,
+      "accuracy": 90,
+      "text": "30% de chance de reduzir a Precisão do alvo em 1 estágio.",
+      "learn": "Lv. 18"
+    },
+    {
+      "name": "Tectonic Shell",
+      "type": "Rock",
+      "category": "Status",
+      "power": 0,
+      "accuracy": null,
+      "text": "Uma crosta de rocha cobre o usuário: Moves físicos contra ele causam −2 dados da QD de dano por 2 rodadas.",
+      "learn": "Lv. 21"
+    },
+    {
+      "name": "Earth Power",
+      "learn": "Lv. 26"
+    },
+    {
+      "name": "Surf",
+      "learn": "Lv. 30"
+    },
+    {
+      "name": "Ice Beam",
+      "learn": "TM / treinamento"
+    },
+    {
+      "name": "Stealth Rock",
+      "learn": "TM / treinamento"
+    }
+  ],
+  "evolution": {
+    "previous": "Shellap",
+    "next": "Laperion",
+    "level": "12",
+    "requirements": "Nível 12"
+  },
+  "art": "artes/lapisle.png"
+}

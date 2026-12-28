@@ -2831,24 +2831,257 @@
         }
       ],
       "evolution": {
-        "previous": "",
+        "previous": "Lapisle",
         "next": "",
-        "level": "",
-        "requirements": ""
+        "level": "22",
+        "requirements": "Nível 22",
+        "chainId": "109bcef2-8958-5d75-a545-fbef1d4b379d",
+        "stage": 2,
+        "previousId": "3915d805-ed5e-5c8c-b0bb-29d744ca54c8",
+        "nextIds": []
       },
       "specialRules": "",
       "notes": "",
       "coverArtId": null,
       "coverUrl": "pokemons/artes/laperion.png",
       "status": "published",
-      "revision": 1,
-      "publishedRevision": 1,
-      "createdAt": "2026-12-28T03:00:00Z",
-      "updatedAt": "2026-12-28T03:00:00Z",
-      "publishedAt": "2026-12-28T03:00:00Z",
+      "revision": 2,
+      "publishedRevision": 2,
+      "createdAt": "2026-12-28T06:00:00Z",
+      "updatedAt": "2026-12-28T06:00:00Z",
+      "publishedAt": "2026-12-28T06:00:00Z",
       "repository": {
         "key": "laperion",
         "file": "pokemons/laperion.pokemon.json",
+        "revision": 2,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "3915d805-ed5e-5c8c-b0bb-29d744ca54c8",
+      "slug": "lapisle",
+      "dex": 53,
+      "name": "Lapisle",
+      "classification": "fakemon",
+      "category": "",
+      "description": "A concha virou rocha, e a rocha virou uma ilha pequena. Já nada devagar, para não acordar quem fez ninho nela.",
+      "type1": "Water",
+      "type2": "Ground",
+      "baseStats": {
+        "hp": 88,
+        "atk": 48,
+        "def": 75,
+        "spa": 75,
+        "spd": 74,
+        "spe": 40
+      },
+      "abilities": [
+        {
+          "name": "Shell Armor",
+          "text": "O usuário é imune a golpes críticos e ignora efeitos de Moves que reduzam sua Defense ou Sp.Def como consequência de um acerto."
+        },
+        {
+          "name": "Water Absorb",
+          "text": "Ao ser atingido por um golpe Water, não sofre dano e cura 1/8 (12,5%) do HP Máximo. Sob Rain Dance, cura 3/16 (18,75%) do HP Máximo e remove Burn. Se estiver com HP cheio ao absorver, armazena a energia e o próximo golpe Water recebe +1 dado da QD de dano; não acumula, apenas renova."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Gun",
+          "type": "Water",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Dispara um jato de água contra o alvo."
+        },
+        {
+          "name": "Withdraw",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 1",
+          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Mist",
+          "type": "Ice",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 1",
+          "text": "Protects o usuário’s stats from being changed by enemy moves."
+        },
+        {
+          "name": "Mud Shot",
+          "type": "Ground",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 1",
+          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+        },
+        {
+          "name": "Sand Tomb",
+          "type": "Ground",
+          "category": "Physical",
+          "power": 35,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 4",
+          "text": "Prevents o alvo from fleeing and inflicts dano for 2-5 turnos."
+        },
+        {
+          "name": "Whirlpool",
+          "type": "Water",
+          "category": "Special",
+          "power": 35,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 7",
+          "text": "Prende o alvo num redemoinho por 4 rodadas, causando 1/8 do HP máximo dele ao fim de cada rodada. O alvo não pode fugir nem trocar."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 11",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Calm Current",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 12",
+          "text": "Por 2 rodadas, golpes críticos contra o usuário e os aliados causam −2 dados da QD de dano."
+        },
+        {
+          "name": "Ancient Beam",
+          "type": "Rock",
+          "category": "Special",
+          "power": 65,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 14",
+          "text": "20% de chance de reduzir a Sp. Def do alvo em 1 estágio."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 16",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Muddy Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 75,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 18",
+          "text": "30% de chance de reduzir a Precisão do alvo em 1 estágio."
+        },
+        {
+          "name": "Tectonic Shell",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 21",
+          "text": "Uma crosta de rocha cobre o usuário: Moves físicos contra ele causam −2 dados da QD de dano por 2 rodadas."
+        },
+        {
+          "name": "Earth Power",
+          "type": "Ground",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 26",
+          "text": "Tem 10% chance de lower o alvo’s Special Defesa em 1 estágio."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 30",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "Stealth Rock",
+          "type": "Rock",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Espalha pedras pontiagudas no campo inimigo. Quem entra em campo sofre dano conforme a efetividade do tipo Rock."
+        }
+      ],
+      "evolution": {
+        "previous": "Shellap",
+        "next": "Laperion",
+        "level": "12",
+        "requirements": "Nível 12",
+        "chainId": "109bcef2-8958-5d75-a545-fbef1d4b379d",
+        "stage": 1,
+        "previousId": "4b88b338-0851-5f95-8559-a62a02747c19",
+        "nextIds": [
+          "5f52bde3-b66e-56ee-b1af-26c99e73ef26"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/lapisle.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T06:00:00Z",
+      "updatedAt": "2026-12-28T06:00:00Z",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "repository": {
+        "key": "lapisle",
+        "file": "pokemons/lapisle.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -6281,6 +6514,185 @@
       }
     },
     {
+      "id": "4b88b338-0851-5f95-8559-a62a02747c19",
+      "slug": "shellap",
+      "dex": 52,
+      "name": "Shellap",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Mora numa concha maior que o próprio corpo e nada sorrindo ao lado dos barcos. Quando a maré assusta, se esconde e espera passar.",
+      "type1": "Water",
+      "type2": "",
+      "baseStats": {
+        "hp": 65,
+        "atk": 35,
+        "def": 60,
+        "spa": 50,
+        "spd": 55,
+        "spe": 35
+      },
+      "abilities": [
+        {
+          "name": "Shell Armor",
+          "text": "O usuário é imune a golpes críticos e ignora efeitos de Moves que reduzam sua Defense ou Sp.Def como consequência de um acerto."
+        },
+        {
+          "name": "Water Absorb",
+          "text": "Ao ser atingido por um golpe Water, não sofre dano e cura 1/8 (12,5%) do HP Máximo. Sob Rain Dance, cura 3/16 (18,75%) do HP Máximo e remove Burn. Se estiver com HP cheio ao absorver, armazena a energia e o próximo golpe Water recebe +1 dado da QD de dano; não acumula, apenas renova."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Water Gun",
+          "type": "Water",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Dispara um jato de água contra o alvo."
+        },
+        {
+          "name": "Withdraw",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 1",
+          "text": "Aumenta o usuário’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Mist",
+          "type": "Ice",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 3",
+          "text": "Protects o usuário’s stats from being changed by enemy moves."
+        },
+        {
+          "name": "Mud Shot",
+          "type": "Ground",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 5",
+          "text": "Tem 100% chance de lower o alvo’s Velocidade em 1 estágio."
+        },
+        {
+          "name": "Whirlpool",
+          "type": "Water",
+          "category": "Special",
+          "power": 35,
+          "accuracy": 85,
+          "accuracyCanonical": 85,
+          "learn": "Lv. 7",
+          "text": "Prende o alvo num redemoinho por 4 rodadas, causando 1/8 do HP máximo dele ao fim de cada rodada. O alvo não pode fugir nem trocar."
+        },
+        {
+          "name": "Aqua Ring",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 9",
+          "text": "Restaura 1/16 of o usuário’s max HP each turno."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 11",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "Water Pulse",
+          "type": "Water",
+          "category": "Special",
+          "power": 60,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 14",
+          "text": "Atinge o alvo com uma pulsação de água. Tem 20% de chance de causar Confusion."
+        },
+        {
+          "name": "Calm Current",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 17",
+          "text": "Por 2 rodadas, golpes críticos contra o usuário e os aliados causam −2 dados da QD de dano."
+        },
+        {
+          "name": "Rain Dance",
+          "type": "Water",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 20",
+          "text": "Invoca Rain por 5 turnos. No Heaven & Hell, golpes Water recebem +1d6 e golpes Fire sofrem -1d6 enquanto a chuva durar."
+        },
+        {
+          "name": "Surf",
+          "type": "Water",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 28",
+          "text": "Cria uma grande onda que atinge todos ao redor do usuário, incluindo aliados."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "Lapisle",
+        "level": "",
+        "requirements": "",
+        "chainId": "109bcef2-8958-5d75-a545-fbef1d4b379d",
+        "stage": 0,
+        "previousId": null,
+        "nextIds": [
+          "3915d805-ed5e-5c8c-b0bb-29d744ca54c8"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/shellap.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T06:00:00Z",
+      "updatedAt": "2026-12-28T06:00:00Z",
+      "publishedAt": "2026-12-28T06:00:00Z",
+      "repository": {
+        "key": "shellap",
+        "file": "pokemons/shellap.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "f1491c3f-2cd5-54ee-9cdc-556d894811d7",
       "slug": "soulito",
       "dex": 58,
@@ -8505,25 +8917,25 @@
         }
       ],
       "evolution": {
-        "previous": "",
+        "previous": "Charcadet",
         "next": "",
         "level": "",
-        "requirements": ""
+        "requirements": "Subir de nível durante Rain segurando um Life Vest"
       },
       "specialRules": "",
       "notes": "",
       "coverArtId": null,
       "coverUrl": "pokemons/artes/vaporage.png",
       "status": "published",
-      "revision": 1,
-      "publishedRevision": 1,
-      "createdAt": "2026-12-28T03:00:00Z",
-      "updatedAt": "2026-12-28T03:00:00Z",
-      "publishedAt": "2026-12-28T03:00:00Z",
+      "revision": 2,
+      "publishedRevision": 2,
+      "createdAt": "2026-12-28T06:00:00Z",
+      "updatedAt": "2026-12-28T06:00:00Z",
+      "publishedAt": "2026-12-28T06:00:00Z",
       "repository": {
         "key": "vaporage",
         "file": "pokemons/vaporage.pokemon.json",
-        "revision": 1,
+        "revision": 2,
         "sourceOnly": true
       }
     }
@@ -8646,5 +9058,5 @@
       }
     }
   ],
-  "hash": "8b1d0e9bddd3e83da367aa22082d1cccfb42adb40854c8fed14218c5d5a332df"
+  "hash": "41a876fbb9cdb4d4337bb2e4c9a0ddaa0098563ed0a70d434f6128859c155284"
 }
