@@ -756,7 +756,7 @@ function moveDescriptionFromApi(data){
     const key=normalizeApiSlug(query);
     if(!key)throw Error('Digite o nome do movimento.');
     const local=library.find(move=>normalizeApiSlug(move.name)===key);
-    if(local)return systemMove(local,'Biblioteca GM');
+    if(local){const m=systemMove(local,'Biblioteca GM');m.text=window.POKEDEX_MOVE_TEXTS?.conserta(m.name,m.text)??m.text;return m;}
     const shared=system?.data.moves?.length?system.data.moves:CUSTOM_MOVE_BANK;
     const custom=shared.find(move=>normalizeApiSlug(move.name)===key);
     if(custom)return systemMove(custom,'Ficha Heaven & Hell');
@@ -769,7 +769,7 @@ function moveDescriptionFromApi(data){
           power:Number(data.power||0),
           accuracy:data.accuracy==null?null:Math.min(90,Number(data.accuracy)),
           accuracyCanonical:data.accuracy==null?null:Number(data.accuracy),
-          text:moveDescriptionFromApi(data),source:'PokéAPI'
+          text:window.POKEDEX_MOVE_TEXTS?.de(key)||moveDescriptionFromApi(data),source:'PokéAPI'
         }));
       detailsCache.set(key,pending);
       pending.catch(()=>{if(detailsCache.get(key)===pending)detailsCache.delete(key)});
