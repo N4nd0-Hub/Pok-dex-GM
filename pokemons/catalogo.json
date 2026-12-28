@@ -1822,6 +1822,165 @@
       }
     },
     {
+      "id": "d16a11c3-24b6-508a-b35f-53e62dd48dcc",
+      "slug": "docitta",
+      "dex": 60,
+      "name": "Docitta",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Cheira a baunilha e oferece confeito a quem encontra. Se alguém recusa, ela insiste até ganhar um sorriso.",
+      "type1": "Fairy",
+      "type2": "",
+      "baseStats": {
+        "hp": 68,
+        "atk": 31,
+        "def": 42,
+        "spa": 54,
+        "spd": 48,
+        "spe": 62
+      },
+      "abilities": [
+        {
+          "name": "Sweet Veil",
+          "text": "O usuário e seus aliados ativos são imunes a Sleep e acordam imediatamente se a Ability entrar em campo enquanto estiverem dormindo. Eles também não podem sofrer dano ou efeitos de Abilities que dependam de o alvo estar adormecido."
+        },
+        {
+          "name": "Run Away",
+          "text": "O usuário sempre consegue fugir de encontros contra Pokémon selvagens. Em batalhas de Treinador, pode realizar 1 troca por combate ignorando aprisionamento e recebe +1 estágio de Speed ao retornar ao campo."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Fairy Wind",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Tail Whip",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Sweet Scent",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 3",
+          "text": "Reduz o alvo’s evasion em 1 estágio."
+        },
+        {
+          "name": "Baby-Doll Eyes",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 1 estágio."
+        },
+        {
+          "name": "Draining Kiss",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 9",
+          "text": "Drains 75% of the dano inflicted to heal o usuário."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Icy Wind",
+          "type": "Ice",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 15",
+          "text": "Atinge os oponentes com uma rajada gelada e reduz a Speed dos alvos atingidos em 1 estágio."
+        },
+        {
+          "name": "Wish",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 20",
+          "text": "User will recover half its max HP at the end of the next turno."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 26",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        }
+      ],
+      "evolution": {
+        "previous": "",
+        "next": "Glacitta",
+        "level": "",
+        "requirements": "",
+        "chainId": "682109f1-9979-5545-8935-657fe528811f",
+        "stage": 0,
+        "previousId": null,
+        "nextIds": [
+          "82c63bd1-60bf-5420-a528-1bf4ef9ea6ec"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/docitta.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T16:00:00Z",
+      "updatedAt": "2026-12-28T16:00:00Z",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "repository": {
+        "key": "docitta",
+        "file": "pokemons/docitta.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "8652188c-59ee-53fa-9a70-0f393ec91066",
       "slug": "fonkub",
       "dex": 54,
@@ -2006,6 +2165,195 @@
       "repository": {
         "key": "fonkub",
         "file": "pokemons/fonkub.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
+      "id": "82c63bd1-60bf-5420-a528-1bf4ef9ea6ec",
+      "slug": "glacitta",
+      "dex": 61,
+      "name": "Glacitta",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Finge que não liga para nada, mas ajeita o rabo de cavalo antes de cada luta. O cabelo dela nunca derrete, só escorre de tédio.",
+      "type1": "Fairy",
+      "type2": "Ice",
+      "baseStats": {
+        "hp": 93,
+        "atk": 43,
+        "def": 58,
+        "spa": 74,
+        "spd": 66,
+        "spe": 86
+      },
+      "abilities": [
+        {
+          "name": "Sweet Veil",
+          "text": "O usuário e seus aliados ativos são imunes a Sleep e acordam imediatamente se a Ability entrar em campo enquanto estiverem dormindo. Eles também não podem sofrer dano ou efeitos de Abilities que dependam de o alvo estar adormecido."
+        },
+        {
+          "name": "Run Away",
+          "text": "O usuário sempre consegue fugir de encontros contra Pokémon selvagens. Em batalhas de Treinador, pode realizar 1 troca por combate ignorando aprisionamento e recebe +1 estágio de Speed ao retornar ao campo."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Fairy Wind",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Tail Whip",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Sweet Scent",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s evasion em 1 estágio."
+        },
+        {
+          "name": "Baby-Doll Eyes",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 1 estágio."
+        },
+        {
+          "name": "Draining Kiss",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 9",
+          "text": "Drains 75% of the dano inflicted to heal o usuário."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Icy Wind",
+          "type": "Ice",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 15",
+          "text": "Atinge os oponentes com uma rajada gelada e reduz a Speed dos alvos atingidos em 1 estágio."
+        },
+        {
+          "name": "Fake Tears",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 18",
+          "text": "Reduz o alvo’s Special Defesa em 2 estágios."
+        },
+        {
+          "name": "Wish",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 22",
+          "text": "User will recover half its max HP at the end of the next turno."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 28",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 34",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        }
+      ],
+      "evolution": {
+        "previous": "Docitta",
+        "next": "Sundella",
+        "level": "18",
+        "requirements": "Nível 18",
+        "chainId": "682109f1-9979-5545-8935-657fe528811f",
+        "stage": 1,
+        "previousId": "d16a11c3-24b6-508a-b35f-53e62dd48dcc",
+        "nextIds": [
+          "10028a66-a34f-5372-93e1-0535eb676225"
+        ]
+      },
+      "specialRules": "",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/glacitta.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T16:00:00Z",
+      "updatedAt": "2026-12-28T16:00:00Z",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "repository": {
+        "key": "glacitta",
+        "file": "pokemons/glacitta.pokemon.json",
         "revision": 1,
         "sourceOnly": true
       }
@@ -7536,9 +7884,252 @@
       }
     },
     {
+      "id": "10028a66-a34f-5372-93e1-0535eb676225",
+      "slug": "sundella",
+      "dex": 62,
+      "name": "Sundella",
+      "classification": "fakemon",
+      "category": "",
+      "description": "Entra em cena quando quer e sai no melhor momento. Quem vem depois dela encontra o palco pronto e o rival já sem defesa.",
+      "type1": "Fairy",
+      "type2": "Ice",
+      "baseStats": {
+        "hp": 120,
+        "atk": 55,
+        "def": 75,
+        "spa": 95,
+        "spd": 85,
+        "spe": 110
+      },
+      "abilities": [
+        {
+          "name": "Sweet Escape",
+          "text": "Nada a impede de sair nem de entrar em campo: ignora Abilities, Moves e Domínios que prendem, Sticky Web e a teia do Domínio do Enxame.\n• Quando reduz um atributo de um inimigo, o próximo Pokémon que entrar no lugar dela ganha +1 estágio de Attack e +1 de Sp. Atk. Conta 1 vez por rodada e acumula até +2."
+        }
+      ],
+      "moves": [
+        {
+          "name": "Fairy Wind",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 40,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Tail Whip",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s Defesa em 1 estágio."
+        },
+        {
+          "name": "Sweet Scent",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 1",
+          "text": "Reduz o alvo’s evasion em 1 estágio."
+        },
+        {
+          "name": "Baby-Doll Eyes",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 6",
+          "text": "Reduz o alvo’s Ataque em 1 estágio."
+        },
+        {
+          "name": "Draining Kiss",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 50,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 9",
+          "text": "Drains 75% of the dano inflicted to heal o usuário."
+        },
+        {
+          "name": "Charm",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 12",
+          "text": "Reduz o alvo’s Ataque em 2 estágios."
+        },
+        {
+          "name": "Icy Wind",
+          "type": "Ice",
+          "category": "Special",
+          "power": 55,
+          "accuracy": 90,
+          "accuracyCanonical": 95,
+          "learn": "Lv. 15",
+          "text": "Atinge os oponentes com uma rajada gelada e reduz a Speed dos alvos atingidos em 1 estágio."
+        },
+        {
+          "name": "Fake Tears",
+          "type": "Dark",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 18",
+          "text": "Reduz o alvo’s Special Defesa em 2 estágios."
+        },
+        {
+          "name": "Wish",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 22",
+          "text": "User will recover half its max HP at the end of the next turno."
+        },
+        {
+          "name": "Dazzling Gleam",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 80,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 28",
+          "text": "Causa dano normal sem efeito adicional."
+        },
+        {
+          "name": "Ice Beam",
+          "type": "Ice",
+          "category": "Special",
+          "power": 90,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 34",
+          "text": "Raio de gelo. 10% de chance de deixar o alvo Congelado."
+        },
+        {
+          "name": "Sweet Contempt",
+          "type": "Fairy",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 90,
+          "learn": "Lv. 36",
+          "text": "Move exclusivo de Sundella. Reduz Defense e Sp. Def do alvo em 1 estágio. Depois, o usuário troca de lugar com um aliado."
+        },
+        {
+          "name": "Aurora Veil",
+          "type": "Ice",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "Lv. 42",
+          "text": "Só pode ser usado se Snow ou Hail estiver ativo. Dura 3 turnos e protege todos os aliados; com Light Clay dura 5 turnos. Golpes Físicos e Especiais têm o dano final reduzido em Nível do usuário ÷ 2 como dano fixo. Críticos ignoram Aurora Veil. Não acumula com Light Screen ou Reflect: uma Screen substitui a outra.\n\nPrecisão especial: —.\nTags: Rework • Screen Híbrida • Clima: Hail/Snow • Redução Física & Especial."
+        },
+        {
+          "name": "Moonblast",
+          "type": "Fairy",
+          "category": "Special",
+          "power": 95,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "Lv. 48",
+          "text": "Tem 30% chance de lower o alvo’s Special Ataque em 1 estágio."
+        },
+        {
+          "name": "Protect",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "Protege o usuário dos golpes recebidos neste turno. Usos consecutivos reduzem a chance de sucesso."
+        },
+        {
+          "name": "U-turn",
+          "type": "Bug",
+          "category": "Physical",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Depois de acertar, o usuário troca de lugar com outro Pokémon do time."
+        },
+        {
+          "name": "Chilly Reception",
+          "type": "Ice",
+          "category": "Status",
+          "power": 0,
+          "accuracy": null,
+          "accuracyCanonical": null,
+          "learn": "TM / treinamento",
+          "text": "O usuário tells a chillingly bad joke before switching places with a party Pokémon in waiting. This summons a snowstorm lasting five turnos."
+        },
+        {
+          "name": "Freeze-Dry",
+          "type": "Ice",
+          "category": "Special",
+          "power": 70,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Super-effective against Water."
+        },
+        {
+          "name": "Encore",
+          "type": "Normal",
+          "category": "Status",
+          "power": 0,
+          "accuracy": 90,
+          "accuracyCanonical": 100,
+          "learn": "TM / treinamento",
+          "text": "Obriga o alvo a repetir o último Move usado por 3 rodadas."
+        }
+      ],
+      "evolution": {
+        "previous": "Glacitta",
+        "next": "",
+        "level": "36",
+        "requirements": "Nível 36",
+        "chainId": "682109f1-9979-5545-8935-657fe528811f",
+        "stage": 2,
+        "previousId": "82c63bd1-60bf-5420-a528-1bf4ef9ea6ec",
+        "nextIds": []
+      },
+      "specialRules": "Move exclusivo: Sweet Contempt.",
+      "notes": "",
+      "coverArtId": null,
+      "coverUrl": "pokemons/artes/sundella.png",
+      "status": "published",
+      "revision": 1,
+      "publishedRevision": 1,
+      "createdAt": "2026-12-28T16:00:00Z",
+      "updatedAt": "2026-12-28T16:00:00Z",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "repository": {
+        "key": "sundella",
+        "file": "pokemons/sundella.pokemon.json",
+        "revision": 1,
+        "sourceOnly": true
+      }
+    },
+    {
       "id": "ec81b349-aafb-5b78-b39b-b2eadab77119",
       "slug": "superbeon",
-      "dex": 47,
+      "dex": 56,
       "name": "Superbeon",
       "classification": "fakemon",
       "category": "",
@@ -7766,15 +8357,15 @@
       "coverArtId": null,
       "coverUrl": "pokemons/artes/superbeon.png",
       "status": "published",
-      "revision": 2,
-      "publishedRevision": 2,
-      "createdAt": "2026-12-28T06:30:00Z",
-      "updatedAt": "2026-12-28T06:30:00Z",
-      "publishedAt": "2026-12-28T06:30:00Z",
+      "revision": 3,
+      "publishedRevision": 3,
+      "createdAt": "2026-12-28T15:32:08Z",
+      "updatedAt": "2026-12-28T15:32:08Z",
+      "publishedAt": "2026-12-28T15:32:08Z",
       "repository": {
         "key": "superbeon",
         "file": "pokemons/superbeon.pokemon.json",
-        "revision": 2,
+        "revision": 3,
         "sourceOnly": true
       }
     },
@@ -9480,5 +10071,5 @@
       }
     }
   ],
-  "hash": "5f6297bbb2a378099a233a3dfdc10734e476c3e2c244da1e11cf4d048252055f"
+  "hash": "f90c15ceda3eb851cca97a1ba232dd95cd412f83809cff0a5d9aa72af6c261a0"
 }

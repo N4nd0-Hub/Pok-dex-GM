@@ -4,7 +4,7 @@
   "name": "Superbeon",
   "classification": "fakemon",
   "status": "published",
-  "dex": 47,
+  "dex": 56,
   "category": "",
   "description": "Corre no limite entre a onda e o vento. Quem tenta acompanhar perde de vista onde acaba o mar e começa o céu.",
   "type1": "Water",
@@ -110,6 +110,6 @@
   "specialRules": "",
   "art": "artes/superbeon.png",
   "forms": [],
-  "revision": 2,
-  "updatedAt": "2026-12-28T06:30:00Z"
+  "revision": 3,
+  "updatedAt": "2026-12-28T15:32:08Z"
 }
