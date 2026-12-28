@@ -552,7 +552,7 @@
   {
     "id": "tyrant-stinger",
     "name": "Tyrant Stinger",
-    "type": "Poison",
+    "type": "Dragon",
     "category": "Physical",
     "power": 100,
     "powerLabel": "",
