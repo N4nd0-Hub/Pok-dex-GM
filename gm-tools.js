@@ -129,6 +129,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
           const input=document.querySelector(`[data-move-index="${index}"][data-subfield="${field}"]`);
           if(input)input.value=data[field]??'';
         }
+        move.tags=data.tags||[];window.hhMarcas?.poe('gm'+index,move.tags);
         const nameInput=document.querySelector(`[data-move-index="${index}"][data-subfield="name"]`);
         const heading=nameInput?.closest('.repeat-entry')?.querySelector('.repeat-entry-head > span');
         if(heading)heading.textContent=move.name+' · '+(index+1);
@@ -166,7 +167,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
   const mapPublicMega=r=>({...r.data,id:r.mega_id,status:'published',publishedRevision:r.revision,revision:r.revision,publishedAt:r.published_at});
   const mapAbility=r=>({id:r.id,name:r.name,description:r.description||'',notes:r.notes||'',updatedAt:r.updated_at});
   const mapMove=r=>({id:r.id,name:r.name,type:r.type,category:r.category,power:r.power,accuracy:r.accuracy,
-    canonicalAccuracy:r.canonical_accuracy,description:r.description||'',notes:r.notes||'',updatedAt:r.updated_at});
+    canonicalAccuracy:r.canonical_accuracy,description:r.description||'',notes:r.notes||'',tags:Array.isArray(r.tags)?r.tags:[],updatedAt:r.updated_at});
 
   async function loadExtras(){
     const key=app.mode+'|'+(app.gm?'gm':'public')+'|'+(app.user?.id||'none');
@@ -524,22 +525,22 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     }catch(e){toast(e.message||e,'error')}
   }
   function moveForm(m={id:'',name:'',type:'Normal',category:'Physical',power:40,accuracy:90,canonicalAccuracy:null,description:'',notes:''}){
-    const body=`<div class="modal-body"><div class="field-grid thirds"><div class="field"><label>Nome em inglês</label><input id="libMoveName" value="${esc(m.name)}"></div><div class="field"><label>Type</label><select id="libMoveType">${TYPES.map(t=>`<option ${t===m.type?'selected':''}>${t}</option>`).join('')}</select></div><div class="field"><label>Categoria</label><select id="libMoveCategory">${['Physical','Special','Status'].map(x=>`<option ${x===m.category?'selected':''}>${x}</option>`).join('')}</select></div><div class="field"><label>Power</label><input id="libMovePower" type="number" min="0" max="999" value="${m.power??''}"></div><div class="field"><label>Accuracy RPG · máx. 90</label><input id="libMoveAccuracy" type="number" min="1" max="90" value="${m.accuracy??''}"></div><div class="field"><label>Accuracy canônica</label><input id="libMoveCanonical" type="number" min="1" max="100" value="${m.canonicalAccuracy??''}"></div><div class="field full"><label>Descrição / efeito em português</label><textarea id="libMoveDescription" style="min-height:140px">${esc(m.description)}</textarea></div><div class="field full"><label>Notas privadas</label><textarea id="libMoveNotes">${esc(m.notes)}</textarea></div></div></div>`;
+    const body=`<div class="modal-body"><div class="field-grid thirds"><div class="field"><label>Nome em inglês</label><input id="libMoveName" value="${esc(m.name)}"></div><div class="field"><label>Type</label><select id="libMoveType">${TYPES.map(t=>`<option ${t===m.type?'selected':''}>${t}</option>`).join('')}</select></div><div class="field"><label>Categoria</label><select id="libMoveCategory">${['Physical','Special','Status'].map(x=>`<option ${x===m.category?'selected':''}>${x}</option>`).join('')}</select></div><div class="field"><label>Power</label><input id="libMovePower" type="number" min="0" max="999" value="${m.power??''}"></div><div class="field"><label>Accuracy RPG · máx. 90</label><input id="libMoveAccuracy" type="number" min="1" max="90" value="${m.accuracy??''}"></div><div class="field"><label>Accuracy canônica</label><input id="libMoveCanonical" type="number" min="1" max="100" value="${m.canonicalAccuracy??''}"></div><div class="field full"><label>Conta como</label><div data-marcas="lib" data-tags="${esc(JSON.stringify(m.tags||[]))}"></div></div><div class="field full"><label>Descrição / efeito em português</label><textarea id="libMoveDescription" style="min-height:140px">${esc(m.description)}</textarea></div><div class="field full"><label>Notas privadas</label><textarea id="libMoveNotes">${esc(m.notes)}</textarea></div></div></div>`;
     modalShell(m.id?'Editar Move':'Novo Move','Entrada reutilizável da biblioteca',body,`<button class="btn btn-outline" data-action="toolLibraryBack">Voltar</button><button class="btn btn-primary" data-action="toolMoveSave" data-id="${esc(m.id)}">Salvar Move</button>`,true);
     document.getElementById('modal').dataset.kind='library-move';
   }
   async function saveMove(id){
     const name=document.getElementById('libMoveName')?.value.trim(),type=document.getElementById('libMoveType')?.value,category=document.getElementById('libMoveCategory')?.value;
     let power=document.getElementById('libMovePower')?.value,accuracy=document.getElementById('libMoveAccuracy')?.value,canonical=document.getElementById('libMoveCanonical')?.value;
-    const description=document.getElementById('libMoveDescription')?.value||'',notes=document.getElementById('libMoveNotes')?.value||'';
+    const tags=window.POKEDEX_MARCAS?.lib()||[],description=document.getElementById('libMoveDescription')?.value||'',notes=document.getElementById('libMoveNotes')?.value||'';
     power=power===''?null:Math.trunc(Number(power));accuracy=accuracy===''?null:Math.trunc(Number(accuracy));canonical=canonical===''?null:Math.trunc(Number(canonical));
     if(!name)return toast('Informe o nome do Move.','warning');if(accuracy!=null&&(accuracy<1||accuracy>90))return toast('Accuracy RPG deve ficar entre 1 e 90%.','warning');
     if(category==='Status')power=0;
     try{
       if(app.mode==='demo'){
-        const row={id:id||newid(),name,type,category,power,accuracy,canonicalAccuracy:canonical,description,notes,updatedAt:new Date().toISOString()};app.moveLibrary=app.moveLibrary.filter(x=>x.id!==row.id).concat(row).sort((a,b)=>a.name.localeCompare(b.name));saveLocalExtras();
+        const row={id:id||newid(),name,type,category,power,accuracy,canonicalAccuracy:canonical,description,notes,tags,updatedAt:new Date().toISOString()};app.moveLibrary=app.moveLibrary.filter(x=>x.id!==row.id).concat(row).sort((a,b)=>a.name.localeCompare(b.name));saveLocalExtras();
       }else{
-        const payload={name,type,category,power,accuracy,canonical_accuracy:canonical,description,notes};const r=id?await app.client.from('pokedex_move_library').update(payload).eq('id',id):await app.client.from('pokedex_move_library').insert(payload);if(r.error)throw r.error;await loadExtras();
+        const payload={name,type,category,power,accuracy,canonical_accuracy:canonical,description,notes,tags};const r=id?await app.client.from('pokedex_move_library').update(payload).eq('id',id):await app.client.from('pokedex_move_library').insert(payload);if(r.error)throw r.error;await loadExtras();
       }
       openLibrary('move');render();toast('Move salvo na biblioteca.','success');
     }catch(e){toast(e.message||e,'error')}

@@ -761,7 +761,7 @@ function moveDescriptionFromApi(data){
       ?null:Math.min(90,Number(move.accuracy));
     const extra=[];
     if(move.accuracyLabel)extra.push('Precisão especial: '+move.accuracyLabel+'.');
-    if(move.tags?.length)extra.push('Tags: '+move.tags.join(' • ')+'.');
+    if(move.tags?.length&&source!=='Biblioteca GM')extra.push('Tags: '+move.tags.join(' • ')+'.');
     if(move.learnableBy?.length)extra.push('Pokémon listados: '+move.learnableBy.join(', ')+'.');
     if(move.learnRule)extra.push('Regra de aprendizado: '+move.learnRule);
     return {
@@ -769,6 +769,7 @@ function moveDescriptionFromApi(data){
       power:Number(move.power||0),accuracy,
       accuracyCanonical:rawAccuracy==null||Number(rawAccuracy)<=0?null:Number(rawAccuracy),
       text:(move.description||move.text||'')+(extra.length?'\n\n'+extra.join('\n'):''),
+      tags:[...(move.tags||[])],
       source
     };
   }

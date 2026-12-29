@@ -16,7 +16,7 @@
     return pronto||=(async()=>{
       const r=await fetch(FICHA+'index.html',{cache:'no-cache'});if(!r.ok)throw Error('A Ficha não respondeu.');const html=await r.text();
       versao=(html.match(/name="hh-build" content="([^"]+)"/)||[])[1]||'';
-      const L=[...html.matchAll(/src="(scripts\/arena-(?:rules-v7|pesos-v8|leitor-v8|habilidades-v8|efeitos-v8|engine-v7|prova-v8)\.js[^"]*)"/g)].map(m=>m[1]);
+      const L=[...html.matchAll(/src="(scripts\/(?:marcas-golpe-v8|arena-(?:rules-v7|pesos-v8|leitor-v8|habilidades-v8|efeitos-v8|engine-v7|prova-v8))\.js[^"]*)"/g)].map(m=>m[1]);
       if(!L.some(x=>/leitor/.test(x)))throw Error('Esta versão da Ficha ainda não tem o leitor.');
       await Promise.all(L.map(x=>script(FICHA+x)));if(!window.hhLeitor)throw Error('O leitor não abriu.');return window.hhLeitor;
     })().catch(e=>{pronto=null;throw e;});
@@ -32,15 +32,15 @@
   const SELO={sim:['✓','Funciona'],parte:['~','Em parte'],nao:['✗','Não vale'],fora:['·','Fora da luta'],conto:['·','História']};
   const FRASES={
     ability:[['Ao entrar',['Ao entrar em campo, aumenta seu Attack em 1 estágio.','Quando entra em campo, invoca chuva por 5 turnos.','Ao entrar em campo, reduz a Defense dos inimigos em 1 estágio.']],
-      ['Quando apanha',['Quando é atingido por golpe de contato, 30% de chance de causar Burn no atacante.','Quando for atingido por golpe Fire, ganha +1 estágio de Sp. Atk, no máximo 1 vez por turno.','É imune a golpes Ground e recupera 1/4 do HP máximo quando for atingido por um.','Aguenta um golpe fatal com 1 de HP, 1 vez por batalha.']],
-      ['Quando bate',['Golpes de contato têm 30% de chance de causar Poison.','Seus golpes Water causam +2 dados da QD de dano durante chuva.','Golpes Normal viram Ghost e recebem +20% de Power.','Golpes super efetivos contra ele causam 25% menos dano.']],
-      ['Vida e status',['Recupera 1/16 do HP máximo no fim de cada turno.','Quando o HP cai para metade ou menos, ganha +2 estágios de Defense, 1 vez por batalha.','Imune a Burn, Poison e Paralysis.','Enquanto estiver com 1/3 ou menos do HP, golpes Dark causam 50% a mais de dano.']],
+      ['Quando apanha',['Quando é atingido por golpe de contato, 30% de chance de causar Burn no atacante.','Quando for atingido por golpe Fire, ganha +1 estágio de Sp. Atk, no máximo 1 vez por turno.','É imune a golpes Ground e recupera 1/4 do HP máximo quando for atingido por um.','Aguenta um golpe fatal com 1 de HP, 1 vez por batalha.','Recebe 1 dado a menos de dano.']],
+      ['Quando bate',['Ao causar dano, aumenta em 2 dados de dano.','Golpes de soco e de corte causam 1 dado a mais.','Cada vez que causa dano, aumenta em 1 dado de dano, acumulando até 3 vezes.','Golpes de contato têm 30% de chance de causar Poison.','Seus golpes Water causam +2 dados da QD de dano durante chuva.','Golpes Normal viram Ghost e recebem +20% de Power.','Golpes super efetivos contra ele causam 25% menos dano.']],
+      ['Em troca',['Recebe Burn, mas recebe +2 Estágios de Attack.','Ao derrotar um inimigo, recebe Confusion, mas ganha +2 estágios de Attack.','Quando recebe Poison ou Toxic, ganha +1 estágio de Speed.']],['Vida e status',['Recupera 1/16 do HP máximo no fim de cada turno.','Quando o HP cai para metade ou menos, ganha +2 estágios de Defense, 1 vez por batalha.','Imune a Burn, Poison e Paralysis.','Enquanto estiver com 1/3 ou menos do HP, golpes Dark causam 50% a mais de dano.']],
       ['Ao derrotar',['Quando derrota um inimigo, ganha +1 estágio de Speed.','Quando derrota um inimigo, recupera 25% do HP máximo.']],
       ['Efetividade',['Torna todo dano recebido em neutro.','Não possui fraquezas.','Golpes pouco efetivos do usuário se tornam neutros.','Inverte suas fraquezas e resistências.','Resiste a golpes Fire e Water.','Golpes Dragon são super efetivos contra Fairy.']],
       ['Atributos',['Aumenta o maior atributo do usuário em 1 estágio ao derrotar um inimigo.','Troca a Defense e a Sp. Def do usuário.','Soma metade da Defense ao Attack.','Reduções de atributos no usuário viram aumentos.']],
       ['Limites',['O dano recebido nunca passa de 1/3 do HP máximo por golpe.','Ignora o primeiro golpe recebido ao entrar em campo.','A cada 3 turnos, cura 1/4 do HP máximo.','Para cada aliado derrotado, causa +10% de dano.','Quanto menor o HP, maior o dano, até 80%.']],
       ['Dupla',['Quando um aliado é derrotado, ganha +1 estágio de Attack.','Protege aliados de status.']]],
-    golpe:[['Status',['30% de chance de causar Burn no alvo.','Deixa o alvo com Paralysis.','20% de chance de causar Flinch.']],
+    golpe:[['Categoria',['É um golpe de corte.','Não faz contato.','Conta como soco e som.']],['Em troca',['Recebe Burn, mas recebe +2 Estágios de Attack.','30% de chance de receber Confusion, mas causa 2 dados a mais de dano.']],['Status',['30% de chance de causar Burn no alvo.','Deixa o alvo com Paralysis.','20% de chance de causar Flinch.']],
       ['Atributos',['O usuário ganha +1 estágio de Attack.','Reduz a Defense do alvo em 1 estágio.','Se derrotar o alvo, ganha +2 estágios de Attack.']],
       ['Dano',['O Power dobra se o alvo estiver com Burn.','Se o usuário estiver com menos da metade do HP, o Power aumenta em 50%.','Causa o dobro de dano contra Pokémon Dragon.','O dano usa a Speed do usuário em vez do Attack.']],
       ['Efetividade',['O golpe é super efetivo contra Water.','Ignora as resistências do alvo.','Causa 50% a mais de dano se o alvo for mais rápido.']],
