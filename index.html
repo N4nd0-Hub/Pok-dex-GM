@@ -83,7 +83,7 @@ window.POKEDEX_CONFIG = {
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
   <script src="./mega-picker.js" defer></script>
-  <script src="./evolution-chains.js?v=20261130a" defer></script>
+  <script src="./evolution-chains.js?v=20261229a" defer></script>
   <link rel="stylesheet" href="./system-library.css?bank=1">
   <script src="./system-library.js?bank=2" defer></script>
   <script src="./move-texts-pt.js?v=1" defer></script>
@@ -99,8 +99,8 @@ window.POKEDEX_CONFIG = {
   <script src="./gm-marcas.js?v=1" defer></script>
   <script src="./gm-simulador.js?v=2" defer></script>
 
-  <link rel="stylesheet" href="./move-profiles.css?v=5">
-  <link rel="stylesheet" href="./gm-visual.css?v=2">
+  <link rel="stylesheet" href="./move-profiles.css?v=6">
+  <link rel="stylesheet" href="./gm-visual.css?v=3">
 </head>
 <body>
 <div class="app-shell">
@@ -190,12 +190,12 @@ const ACCENT_PRESETS=['#e31b3d','#1976d2','#168f55','#7b47b8','#d28a22','#343b46
 function validHex(v){return /^#[0-9a-f]{6}$/i.test(String(v||''))}
 function loadAppearance(){try{return {...{theme:'ficha',font:'pixel',follow:true,accent:'#e31b3d'},...(JSON.parse(localStorage.getItem(APPEARANCE_KEY)||'{}'))}}catch{return {theme:'ficha',font:'pixel',follow:true,accent:'#e31b3d'}}}
 let appearance=loadAppearance();
-function accentContrast(hex){const n=parseInt(hex.slice(1),16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;return ((r*299+g*587+b*114)/1000)>150?'#11151c':'#fff'}
+function accentContrast(hex){const n=parseInt(hex.slice(1),16),r=(n>>16)&255,g=(n>>8)&255,b=n&255,L=[r,g,b].map(v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4);return 1.05/(L[0]*.2126+L[1]*.7152+L[2]*.0722+.05)<4?'#11151c':'#fff'}
 function saveAppearance(){localStorage.setItem(APPEARANCE_KEY,JSON.stringify(appearance))}
 function applyAppearance(){
 if(!PAGE_THEMES[appearance.theme])appearance.theme='ficha';if(!PAGE_FONTS[appearance.font])appearance.font='pixel';if(!validHex(appearance.accent))appearance.accent='#e31b3d';
 const t=PAGE_THEMES[appearance.theme],v=t[3],r=document.documentElement,a=appearance.follow?v[7]:appearance.accent;
-[['--bg',v[0]],['--surface',v[1]],['--surface2',v[2]],['--surface3',v[3]],['--line',v[4]],['--line2',v[4]],['--text',v[5]],['--muted',v[6]],['--red',a],['--blue',v[8]],['--orange',v[8]],['--purple',v[8]],['--accent-contrast',accentContrast(a)]].forEach(x=>r.style.setProperty(x[0],x[1]));
+[['--bg',v[0]],['--surface',v[1]],['--surface2',v[2]],['--surface3',v[3]],['--line',v[4]],['--line2',v[4]],['--text',v[5]],['--muted',t[2]?`color-mix(in srgb,${v[6]} 35%,${v[5]})`:`color-mix(in srgb,${v[6]} 70%,${v[5]})`],['--red',a],['--blue',v[8]],['--orange',v[8]],['--purple',v[8]],['--accent-contrast',accentContrast(a)]].forEach(x=>r.style.setProperty(x[0],x[1]));
 const f=PAGE_FONTS[appearance.font];r.style.setProperty('--ui-font',f[2]);r.style.setProperty('--display-font',f[3]);r.style.colorScheme=t[2]?'light':'dark';r.dataset.tema=appearance.theme;r.dataset.claro=t[2]?'1':'0';r.style.setProperty('--pokedex-color',/^#[0-9a-f]{6}$/i.test(a)?a:'#e0393e');
 }
 function openAppearance(){
