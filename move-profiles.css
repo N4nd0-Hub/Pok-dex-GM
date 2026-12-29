@@ -43,12 +43,12 @@
 .mp-cta small{color:var(--muted);font-size:12.5px}
 /* atalhos do assistente de evolução */
 .chain-inherit{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:8px;padding:9px 12px;border:1px dashed var(--line2);border-radius:12px;font-size:12.5px}
-.chain-inherit label{display:flex;gap:6px;align-items:center;cursor:pointer}
-.chain-bst-tool{display:flex;gap:6px;align-items:center;margin-left:auto}
+.chain-inherit{color:var(--text)}.chain-inherit label{display:flex;flex:1 1 220px;gap:10px;align-items:center;min-height:42px;cursor:pointer}html body .modal .chain-inherit input[type=checkbox]{flex:none;width:22px;min-height:22px;height:22px;accent-color:var(--red)}
+.chain-bst-tool{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-left:auto}
 .chain-bst-tool input{width:84px;padding:6px 8px;border:1px solid var(--line2);border-radius:8px;background:var(--surface2);color:var(--text)}
 .chain-pool{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid color-mix(in srgb,var(--accent,#e31b3d) 50%,var(--line2));border-radius:14px;background:color-mix(in srgb,var(--accent,#e31b3d) 7%,transparent)}
 .chain-pool div{display:grid;gap:3px}
-.chain-pool small{color:var(--muted);font-size:12.5px}
+.chain-pool small{color:color-mix(in srgb,var(--text) 80%,var(--surface));font-size:12.5px}
 @media (max-width:760px){.mp-head,.mp-body,.mp-foot{padding-left:14px;padding-right:14px}}
 .mp-copy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px;padding:12px 14px;border:1px dashed var(--line2,#344457);border-radius:14px;background:var(--surface2,#141e2c)}
 .mp-copy>div{display:grid;gap:4px;flex:1;min-width:240px}
