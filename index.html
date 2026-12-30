@@ -89,7 +89,7 @@ window.POKEDEX_CONFIG = {
   <script src="./gm-moves.js?v=1" defer></script>
   <script src="./gm-itens.js?v=1" defer></script>
   <script src="./gm-evolucao.js?v=1" defer></script>
-  <script src="./gm-editor.js?v=2" defer></script>
+  <script src="./gm-editor.js?v=3" defer></script>
   <script src="./gm-megas.js?v=1" defer></script>
   <script src="./gm-tools.js?bank=4" defer></script>
   <script src="./move-pool-data.js?v=1" defer></script>
@@ -100,12 +100,14 @@ window.POKEDEX_CONFIG = {
   <script src="./gm-arte.js?v=1" defer></script>
   <script src="./gm-leitor.js?v=3" defer></script>
   <script src="./gm-marcas.js?v=1" defer></script>
-  <script src="./gm-simulador.js?v=4" defer></script>
+  <script src="./gm-sim-regras.js?v=1" defer></script>
+  <script src="./gm-simulador.js?v=5" defer></script>
   <script src="./gm-aparicoes.js?v=3" defer></script>
 
   <link rel="stylesheet" href="./move-profiles.css?v=6">
-  <link rel="stylesheet" href="./gm-visual.css?v=7">
+  <link rel="stylesheet" href="./gm-visual.css?v=8">
   <link rel="stylesheet" href="./gm-editor.css?v=2">
+  <link rel="stylesheet" href="./gm-simulador.css?v=1">
 </head>
 <body>
 <div class="app-shell">
@@ -396,7 +398,7 @@ window.addEventListener('beforeunload',evt=>{if(app.editor?.dirty){evt.preventDe
 const apiEditor={app,isEditable,modalShell,closeModal,closeDrawer,openEditor,montaEditor,renderEditor,editorDirty,toast,slug,esc,byId,visible,artTag,hydrateArt,render,demoPersist,loadCatalog,saveDraft,handleArt,doPublish,newForm,TYPES,statsTotal,PLACEHOLDER};
 window.POKEDEX_GM_EDITOR.setup(apiEditor);window.POKEDEX_ITENS.setup(apiEditor);window.POKEDEX_EVOLUCAO.setup(apiEditor);window.POKEDEX_MEGAS.setup(apiEditor);
 window.POKEDEX_GM_TOOLS_SETUP?.({app,isEditable,modalShell,closeModal,openEditor,renderEditor,editorDirty,toast,slug,esc,byId,render,newid,TYPES,STAT_KEYS,STAT_LABELS,statsTotal});window.POKEDEX_MOVE_PROFILES?.setup?.({app,editorDirty,refreshEditor,renderEditor,toast,isEditable,byId,demoPersist,loadCatalog,render});
-window.POKEDEX_GM_API={app,visible,visibleForms,assetImage,modalShell,closeModal,TYPES,STAT_KEYS,STAT_LABELS,statsTotal,editorDirty};
+window.POKEDEX_GM_API={app,visible,visibleForms,assetImage,modalShell,closeModal,TYPES,STAT_KEYS,STAT_LABELS,statsTotal,editorDirty,toast};
 window.POKEDEX_GM_MOVES.setup({app,refreshEditor,editorDirty,toast,esc},moveFields);
 window.POKEDEX_REPOSITORY_SETUP?.({app,esc,toast,render,modalShell,openEditor,openDetail,handleArt});
 app.displayLimit=24;

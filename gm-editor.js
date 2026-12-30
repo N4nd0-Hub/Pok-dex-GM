@@ -97,5 +97,5 @@
     const l=t.closest('.ed-st');if(l){poe(l,t.value,t);const a=$('edAlvo');if(a&&ed().tab==='stats'){a.value=soma(ed().model.baseStats);$('edAlvoN').textContent=soma(ed().model.baseStats);}}}
   function poe(l,v,menos){const n=Number(v)||0;l.style.setProperty('--v',Math.min(100,n/2.55)+'%');for(const i of l.querySelectorAll('input'))if(i!==menos){if(i.type==='range'&&n>i.max)i.max=n;i.value=n;}}
   function setup(a){A=a;document.addEventListener('click',clica);document.addEventListener('input',digita);}
-  root.POKEDEX_GM_EDITOR={pecas:{tipos,fraquezas,trocaTipo,ROT},setup,desenha,refaz,lado,mudou,conteudo,zona,get etapas(){return ETAPAS;}};
+  root.POKEDEX_GM_EDITOR={pecas:{TT,tipos,fraquezas,trocaTipo,ROT},setup,desenha,refaz,lado,mudou,conteudo,zona,get etapas(){return ETAPAS;}};
 })(typeof window!=='undefined'?window:globalThis);
