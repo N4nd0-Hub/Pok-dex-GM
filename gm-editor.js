@@ -1,0 +1,101 @@
+/* =========================================================================
+   Pokédex GM — editor de fakemon
+   À esquerda, a carta do Pokémon e as etapas (com o que ainda falta); à
+   direita, a etapa aberta em #editorBody. Os campos continuam sendo lidos por
+   editorInput (index.html), pelos atributos data-path / data-form-*.
+   A etapa Moves é de gm-moves.js e a Evolução, de gm-evolucao.js.
+   window.POKEDEX_GM_EDITOR = {setup, desenha, refaz, lado, conteudo}
+   ========================================================================= */
+((root)=>{
+  'use strict';
+  const TT={Normal:{Rock:.5,Ghost:0,Steel:.5},Fire:{Fire:.5,Water:.5,Grass:2,Ice:2,Bug:2,Rock:.5,Dragon:.5,Steel:2},Water:{Fire:2,Water:.5,Grass:.5,Ground:2,Rock:2,Dragon:.5},Electric:{Water:2,Electric:.5,Grass:.5,Ground:0,Flying:2,Dragon:.5},Grass:{Fire:.5,Water:2,Grass:.5,Poison:.5,Ground:2,Flying:.5,Bug:.5,Rock:2,Dragon:.5,Steel:.5},Ice:{Fire:.5,Water:.5,Grass:2,Ice:.5,Ground:2,Flying:2,Dragon:2,Steel:.5},Fighting:{Normal:2,Ice:2,Poison:.5,Flying:.5,Psychic:.5,Bug:.5,Rock:2,Ghost:0,Dark:2,Steel:2,Fairy:.5},Poison:{Grass:2,Poison:.5,Ground:.5,Rock:.5,Ghost:.5,Steel:0,Fairy:2},Ground:{Fire:2,Electric:2,Grass:.5,Poison:2,Flying:0,Bug:.5,Rock:2,Steel:2},Flying:{Electric:.5,Grass:2,Fighting:2,Bug:2,Rock:.5,Steel:.5},Psychic:{Fighting:2,Poison:2,Psychic:.5,Dark:0,Steel:.5},Bug:{Fire:.5,Grass:2,Fighting:.5,Poison:.5,Flying:.5,Psychic:2,Ghost:.5,Dark:2,Steel:.5,Fairy:.5},Rock:{Fire:2,Ice:2,Fighting:.5,Ground:.5,Flying:2,Bug:2,Steel:.5},Ghost:{Normal:0,Psychic:2,Ghost:2,Dark:.5},Dragon:{Dragon:2,Steel:.5,Fairy:0},Dark:{Fighting:.5,Psychic:2,Ghost:2,Dark:.5,Fairy:.5},Steel:{Fire:.5,Water:.5,Electric:.5,Ice:2,Rock:2,Steel:.5,Fairy:2},Fairy:{Fire:.5,Fighting:2,Poison:.5,Dragon:2,Dark:2,Steel:.5}};
+  function defesa(tipos){const R={x4:[],x2:[],meio:[],quarto:[],zero:[]};for(const a of Object.keys(TT)){const m=tipos.filter(Boolean).reduce((v,d)=>v*(TT[a][d]??1),1);(m===0?R.zero:m>=4?R.x4:m>=2?R.x2:m<=.25?R.quarto:m<1?R.meio:[]).push(a);}return R;}
+  const KS=['hp','atk','def','spa','spd','spe'];
+  /* como o BST se divide em cada estilo */
+  const PERFIS={igual:['Equilibrado',[1,1,1,1,1,1]],fis:['Atacante físico',[.95,1.5,.9,.55,.85,1.25]],esp:['Atacante especial',[.9,.5,.8,1.55,.95,1.3]],vel:['Veloz',[.8,1.15,.7,1.15,.75,1.45]],muro:['Muro físico',[1.25,.85,1.6,.6,1,.7]],muroe:['Muro especial',[1.3,.6,.95,.85,1.6,.7]],bruto:['Bruto lento',[1.35,1.5,1.15,.6,.95,.45]]};
+  const soma=s=>KS.reduce((a,k)=>a+(Number(s?.[k])||0),0);
+  function reparte(peso,bst){const t=peso.reduce((a,b)=>a+b,0),o={};let u=0;KS.forEach((k,i)=>{o[k]=Math.max(1,Math.min(255,Math.round(bst*peso[i]/t/5)*5));u+=o[k];});for(let r=bst-u,n=0;r&&n<60;n++){const k=KS[[...peso.keys()].sort((a,b)=>peso[b]-peso[a])[n%6]],p=Math.max(-5,Math.min(5,r)),v=Math.max(1,Math.min(255,o[k]+p));r-=v-o[k];o[k]=v;}return o;}
+  const escala=(st,bst)=>{const b=soma(st);return b<7?reparte([1,1,1,1,1,1],bst):root.POKEDEX_EVOLUCAO?root.POKEDEX_EVOLUCAO.regras.escala(st,bst):st;};
+  /* primeiro número da Pokédex livre depois do maior já usado */
+  const livre=L=>L.reduce((m,s)=>Math.max(m,Number(s.dex)||0),0)+1;
+  if(typeof module!=='undefined'&&module.exports){module.exports={TT,defesa,PERFIS,reparte,livre};return;}
+
+  let A=null;const $=id=>document.getElementById(id),esc=s=>A.esc(String(s??'')),ed=()=>A.app.editor,EV=()=>root.POKEDEX_EVOLUCAO;
+  const ROT={hp:'HP',atk:'Attack',def:'Defense',spa:'Sp. Atk',spd:'Sp. Def',spe:'Speed'};
+  const gema=t=>`<i class="gema ${esc(t.toLowerCase())}" title="${esc(t)}"></i>`;
+  const ETAPAS=[['basic','Identidade',0],['stats','Atributos',1],['abilities','Abilities',2],['moves','Moves',3],['evo','Evolução',4],['forms','Formas',5],['rules','Regras',6]];
+  function estado(k){const e=ed(),s=e.model,ab=s.abilities.filter(a=>a.name?.trim()),r=(t,f)=>({t,f});
+    if(k==='basic')return !s.name.trim()?r('Falta o nome',1):r([s.type1,s.type2].filter(Boolean).join(' / '));
+    if(k==='stats'){const b=soma(s.baseStats);return b<60?r('Falta definir',1):r('BST '+b);}
+    if(k==='abilities')return ab.length?(ab.some(a=>!a.text?.trim())?r('Falta o efeito',1):r(ab.length===1?ab[0].name:ab.length+' Abilities')):r('Falta criar',1);
+    if(k==='moves')return s.moves.length?r(s.moves.length+(s.moves.length>1?' Moves':' Move')):r('Sem nenhum',1);
+    if(k==='evo'){const x=EV().resumo(e);return x.falta?r('Falta completar',1):r(x.n>1?x.n+' na linha':'Não evolui');}
+    if(k==='forms'){const n=e.forms.filter(f=>f.status!=='archived').length;return r(n?n+(n>1?' formas':' forma'):'Nenhuma');}
+    return r(s.specialRules?.trim()||s.notes?.trim()?'Escritas':'Opcional');}
+  /* ---------- lado: carta e etapas ---------- */
+  const etapas=()=>ETAPAS.map(([k,n,i])=>{const s=estado(k),e=ed();return `<button type="button" class="ed-et${e.tab===k?' on':''}${s.f?' falta':''}" data-action="editorTab" data-tab="${k}" ${e.tab===k?'aria-current="step"':''}><i class="ei e${i}"></i><span><b>${n}</b><small>${esc(s.t)}</small></span></button>`;}).join('');
+  const resumoCarta=s=>`<b class="ed-nome">${esc(s.name||'Novo Pokémon')}</b><div class="types">${[s.type1,s.type2].filter(Boolean).map(t=>`<span class="type ${esc(t.toLowerCase())}">${esc(t)}</span>`).join('')}</div>`;
+  const carta=s=>`<div class="ed-carta t-${esc(String(s.type1||'normal').toLowerCase())}">${zona('species',s.coverArtId)}<div class="ed-resumo">${resumoCarta(s)}</div></div>`;
+  let q=0;function lado(){cancelAnimationFrame(q);q=requestAnimationFrame(()=>{const e=ed(),n=$('edEtapas');if(!e||!n||e.oculto)return;n.innerHTML=etapas();const c=document.querySelector('.ed-carta'),s=e.model;if(c){c.className='ed-carta t-'+String(s.type1||'normal').toLowerCase();c.querySelector('.ed-resumo').innerHTML=resumoCarta(s);}const h=document.querySelector('#modal .modal-head h2');if(h)h.textContent=s.name||'Novo Pokémon';});}
+  /* ---------- peças ---------- */
+  function zona(scope,id,index=null){const ix=index!=null?`data-index="${index}"`:'';return `<div class="ed-zona"><div class="drop-zone${id?' tem':''}" tabindex="0" role="button" aria-label="${id?'Trocar a arte':'Enviar arte'}" data-drop="${scope}" ${ix} data-action="chooseArt"><img data-asset="${esc(id||'')}" src="${A.PLACEHOLDER}" alt="Arte" ${id?'':'hidden'}>${id?'<span class="ed-troca">Trocar arte</span>':'<i class="ei e20"></i><strong>Enviar arte</strong><small>Toque ou arraste<br>PNG, JPEG ou WebP</small>'}<input type="file" accept="image/png,image/jpeg,image/webp" hidden data-art-input="${scope}" ${ix}></div>${id?`<button type="button" class="ed-x" data-action="removeArt" data-scope="${scope}" ${ix} title="Remover arte" aria-label="Remover arte">✕</button>`:''}</div>`;}
+  const seg=(attr,O,v)=>`<div class="ed-seg" role="group">${Object.entries(O).map(([k,t])=>`<button type="button" ${attr} data-v="${k}" class="${v===k?'on':''}" aria-pressed="${v===k}">${t}</button>`).join('')}</div>`;
+  const tipos=(t1,t2,attr)=>`<div class="ed-tipos" role="group" aria-label="Tipos">${A.TYPES.map(t=>`<button type="button" ${attr} data-v="${t}" class="${t===t1?'on um':t===t2?'on dois':''}" aria-pressed="${t===t1||t===t2}">${gema(t)}<span>${t}</span></button>`).join('')}</div>`;
+  function fraquezas(a,b){const R=defesa([a,b]),l=(n,L)=>L.length?`<div><b>${n}</b><span>${L.map(gema).join('')}</span></div>`:'';return `<div class="ed-fraq">${l('Leva ×4',R.x4)}${l('Leva ×2',R.x2)}${l('Leva ½',R.meio)}${l('Leva ¼',R.quarto)}${l('Imune',R.zero)}</div>`;}
+  function barras(st,fi=null){const at=k=>fi==null?`data-path="stat.${k}"`:`data-form-index="${fi}" data-form-field="stat.${k}"`,b=soma(st);
+    return `<div class="ed-sts" data-fi="${fi??''}">${KS.map(k=>{const v=Number(st?.[k])||0;return `<div class="ed-st s-${k}" style="--v:${Math.min(100,v/2.55)}%"><label>${ROT[k]}</label><input type="range" min="1" max="${Math.max(255,v)}" ${at(k)} value="${v}" aria-label="${ROT[k]}"><input type="number" min="0" max="999" inputmode="numeric" ${at(k)} value="${v}" aria-label="${ROT[k]}, valor"></div>`;}).join('')}
+      <div class="ed-bst"><span>BST</span><strong data-bst-target="${fi??'species'}">${b}</strong><div><button type="button" class="mv-b" data-ed="bst" data-n="-10" data-fi="${fi??''}" aria-label="Menos 10">−</button><button type="button" class="mv-b" data-ed="bst" data-n="10" data-fi="${fi??''}" aria-label="Mais 10">+</button></div></div></div>`;}
+  const area=(l,p,v,ph='')=>`<label class="field full"><span class="ed-rot">${l}</span><textarea data-path="${p}" placeholder="${esc(ph)}">${esc(v)}</textarea></label>`;
+  function abilityRow(a,i,fi=null){const p=fi==null?'data-ability-index':'data-form-ability-index',m=fi==null?'':`data-form-index="${fi}"`;
+    return `<div class="repeat-entry ed-ab"><div class="repeat-entry-head"><span>${i?'Ability '+(i+1):'Principal'}</span><span>${i?`<button type="button" class="mv-b" data-ed="abSobe" data-i="${i}" data-fi="${fi??''}" title="Subir" aria-label="Subir Ability">↑</button>`:''}<button type="button" class="mv-b ruim" data-action="removeAbility" data-index="${i}" ${m} title="Remover" aria-label="Remover Ability">✕</button></span></div><div class="field-grid"><div class="field"><label>Nome em inglês</label><input ${p}="${i}" data-subfield="name" ${m} value="${esc(a.name||'')}" autocomplete="off"></div><div class="field full"><label>Efeito em português</label><textarea ${p}="${i}" data-subfield="text" ${m}>${esc(a.text||'')}</textarea></div></div></div>`;}
+  const TIPOF={mega:'Mega',alternate:'Outra forma',regional:'Regional',shiny:'Shiny',primal:'Primal',gigantamax:'Gigantamax',other:'Outra'};
+  const VIS={published:'Aparece',draft:'Rascunho',archived:'Arquivada'};
+  /* ---------- etapas ---------- */
+  const E={
+    basic(e){const s=e.model,novo=!e.original&&!s.name;return `${novo?`<div class="ed-inicio"><b>Começar de outro jeito</b><div><button type="button" class="btn" data-action="quickTextImport">Colar um texto pronto</button><button type="button" class="btn" data-action="toolReworkWizard">Rework de um oficial</button></div></div>`:''}
+      <section class="ed-bloco"><h3>Nome</h3><div class="ed-l2"><input class="ed-gr" data-path="name" value="${esc(s.name)}" maxlength="120" placeholder="Nome do Pokémon" aria-label="Nome" autocomplete="off">${seg('data-ed="classe"',{fakemon:'Fakemon',rework:'Rework',official:'Oficial'},s.classification)}</div></section>
+      <section class="ed-bloco"><h3>Tipos <small>um ou dois</small></h3>${tipos(s.type1,s.type2,'data-ed="tipo"')}${fraquezas(s.type1,s.type2)}</section>
+      <section class="ed-bloco"><h3>Pokédex</h3><div class="ed-l3"><label><span class="ed-rot">Categoria</span><input data-path="category" value="${esc(s.category||'')}" placeholder="Pokémon Floresta"></label><label><span class="ed-rot">Número</span><span class="ed-junto"><input data-path="dex" type="number" min="1" max="999999" value="${esc(s.dex??'')}" placeholder="—"><button type="button" class="btn btn-sm" data-ed="dex">Próximo livre</button></span></label></div>${area('Descrição','description',s.description||'')}</section>
+      <details class="ed-mais"><summary>Avançado</summary><label class="field"><span class="ed-rot">Endereço (slug)</span><input data-path="slug" value="${esc(s.slug)}" placeholder="ex.: sceptile-heaven"></label></details>`;},
+    stats(e){const s=e.model,p=EV().anterior(e);return `<div class="ed-stats"><section class="ed-bloco">${barras(s.baseStats)}</section><section class="ed-bloco ed-graf"><canvas id="edHex" width="150" height="128" aria-hidden="true"></canvas>${p?`<p>Pontilhado: <b>${esc(p.name)}</b> (BST ${soma(p.baseStats)})</p>`:''}</section></div>
+      <section class="ed-bloco"><h3>Dividir o BST por estilo</h3><div class="ed-perfis">${Object.entries(PERFIS).map(([k,[n,w]])=>`<button type="button" data-ed="perfil" data-v="${k}"><span aria-hidden="true">${w.map((x,i)=>`<i class="s-${KS[i]}" style="height:${Math.round(x*22)}px"></i>`).join('')}</span><b>${n}</b></button>`).join('')}</div>
+      <div class="ed-alvo"><label for="edAlvo">BST</label><input id="edAlvo" type="range" min="150" max="780" step="5" value="${Math.max(150,soma(s.baseStats)<60?450:soma(s.baseStats))}"><b id="edAlvoN">${soma(s.baseStats)<60?450:soma(s.baseStats)}</b></div></section>`;},
+    abilities(e){return `<div class="form-section ed-bloco"><h3>Abilities</h3><button type="button" class="btn btn-primary btn-sm mb" data-action="addAbility">+ Criar Ability</button> <div class="repeat-list">${e.model.abilities.map((a,i)=>abilityRow(a,i)).join('')||'<p class="ev-vazio">Nenhuma Ability ainda.</p>'}</div></div>`;},
+    moves:e=>root.POKEDEX_GM_MOVES.tab(e.model),
+    evo:()=>EV().tab(),
+    forms(e){const F=e.forms;e.forma=Math.max(0,Math.min(F.length-1,e.forma??0));const f=F[e.forma],i=e.forma;
+      return `<div class="ed-formas">${F.map((x,j)=>`<button type="button" class="${j===i?'on':''}" aria-pressed="${j===i}" data-ed="forma" data-i="${j}"><span>${x.artId?`<img data-asset="${esc(x.artId)}" alt="">`:'<i class="ei e5"></i>'}</span><b>${esc(x.name||'Nova forma')}</b><small>${TIPOF[x.kind]||x.kind}</small></button>`).join('')}<button type="button" class="mais" data-action="addForm"><span>+</span><b>Nova forma</b></button></div>
+      ${f?`<div class="form-card" data-form-card="${i}"><div class="ed-fcab">${zona('form',f.artId,i)}<div><input class="ed-gr" data-form-index="${i}" data-form-field="name" value="${esc(f.name||'')}" placeholder="Nome da forma" aria-label="Nome da forma" autocomplete="off"><div class="ed-l2"><label><span class="ed-rot">O que é</span><select data-form-index="${i}" data-form-field="kind">${Object.entries(TIPOF).map(([k,t])=>`<option value="${k}" ${f.kind===k?'selected':''}>${t}</option>`).join('')}</select></label><label><span class="ed-rot">Ao publicar</span><select data-form-index="${i}" data-form-field="status">${Object.entries(VIS).map(([k,t])=>`<option value="${k}" ${f.status===k?'selected':''}>${t}</option>`).join('')}</select></label></div><button type="button" class="btn btn-danger btn-sm" data-action="removeForm" data-index="${i}">Remover forma</button></div></div>
+        <section class="ed-bloco"><h3>Tipos</h3>${tipos(f.type1,f.type2,`data-ed="tipoF" data-i="${i}"`)}</section>
+        <section class="ed-bloco"><h3>Atributos <small>${soma(f.baseStats)-soma(e.model.baseStats)>=0?'+':'−'}${Math.abs(soma(f.baseStats)-soma(e.model.baseStats))} de BST em relação ao normal</small></h3>${barras(f.baseStats,i)}</section>
+        <section class="ed-bloco"><h3>Abilities da forma</h3><div class="repeat-list">${f.abilities.map((a,j)=>abilityRow(a,j,i)).join('')}</div><button type="button" class="btn btn-outline btn-sm mt" data-action="addFormAbility" data-index="${i}">+ Criar Ability</button></section>
+        <section class="ed-bloco"><h3>Regras da forma</h3><label class="field full"><textarea data-form-index="${i}" data-form-field="specialRules" aria-label="Regras da forma">${esc(f.specialRules||'')}</textarea></label><details class="ed-mais"><summary>Avançado</summary><label class="field"><span class="ed-rot">Endereço (slug)</span><input data-form-index="${i}" data-form-field="slug" value="${esc(f.slug||'')}"></label></details></section></div>`:'<p class="ev-vazio">Megas, formas regionais e a forma para onde uma Ability como "ativa sua outra forma" leva ficam aqui.</p>'}`;},
+    rules(e){const s=e.model;return `<section class="ed-bloco"><h3>Regras especiais</h3>${area('Os jogadores veem','specialRules',s.specialRules||'','Efeitos adicionais, condições, Gimmicks…')}</section><section class="ed-bloco"><h3>Notas do Mestre</h3>${area('Só você vê','notes',s.notes||'')}</section>`;}
+  };
+  const conteudo=()=>{const e=ed();return (E[e.tab]||E.basic)(e);};
+  function grafico(){const c=$('edHex'),e=ed();if(!c||!root.hhDexArte)return;const s=e.model,p=EV().anterior(e),n=st=>KS.map(k=>Math.min(1,(Number(st?.[k])||0)/180)),cor=getComputedStyle(document.querySelector('.ed-carta')).getPropertyValue('--tc').trim();root.hhDexArte.hexagono(c,n(s.baseStats),/^#[0-9a-f]{6}$/i.test(cor)?cor:'#e0393e',-1,p?n(p.baseStats):null);}
+  function depois(){const b=$('editorBody');A.hydrateArt($('modal'));root.POKEDEX_GM_TOOLS_EDITOR?.();root.POKEDEX_REPOSITORY_UI?.afterEditor();const t=ed().tab;if(t==='stats')grafico();if(t==='evo')EV().depoisPinta();b.dataset.etapa=t;}
+  function indicador(sujo){const d=$('saveIndicator');if(d){d.textContent=sujo?'● Falta salvar':'✓ Tudo salvo';d.className=sujo?'form-warning':'file-note';}}
+  function desenha(){const e=ed();if(!e||e.oculto)return;const s=e.model;
+    A.modalShell(s.name||'Novo Pokémon',s.status==='published'?'Publicado':e.original?'Rascunho':'Ainda não salvo',`<div class="ed"><aside class="ed-lado"><div id="edCarta">${carta(s)}</div><nav id="edEtapas" class="ed-etapas" aria-label="Etapas">${etapas()}</nav></aside><div class="modal-body" id="editorBody">${conteudo()}</div></div>`,
+      `<span id="saveIndicator"></span><div class="ed-fim"><button type="button" class="btn btn-outline" data-sim-abre="ed:"><i class="nv sim mini" aria-hidden="true"></i>Testar</button><button type="button" class="btn btn-outline" data-action="saveDraft">Salvar rascunho</button><button type="button" class="btn btn-primary" data-action="publish">Salvar e publicar</button></div>`);
+    const m=$('modal');m.dataset.kind='editor';m.classList.add('ed-jan','larga');indicador(e.dirty);depois();const on=document.querySelector('.ed-et.on');if(on&&on.parentElement.scrollWidth>on.parentElement.clientWidth)on.parentElement.scrollLeft=on.offsetLeft-on.parentElement.offsetLeft-60;}
+  function refaz(){const e=ed(),b=$('editorBody');if(!e||!b||e.oculto)return;const y=b.scrollTop;b.innerHTML=conteudo();b.scrollTop=y;$('edCarta').innerHTML=carta(e.model);$('edEtapas').innerHTML=etapas();indicador(e.dirty);depois();}
+  function mudou(){indicador(true);lado();if(ed()?.tab==='stats')grafico();}
+  /* ---------- toques ---------- */
+  function trocaTipo(o,t){if(o.type1===t){if(!o.type2)return;o.type1=o.type2;o.type2='';}else if(o.type2===t)o.type2='';else if(!o.type2)o.type2=t;else o.type2=t;}
+  function clica(ev){const b=ev.target.closest?.('[data-ed]'),e=ed();if(!b||!e||!b.closest('#modal'))return;ev.preventDefault();const k=b.dataset.ed,s=e.model,alvo=b.dataset.fi!=null&&b.dataset.fi!==''?e.forms[+b.dataset.fi]:s;
+    if(k==='forma'){e.forma=+b.dataset.i;const d=e.dirty;refaz();e.dirty=d;indicador(d);return;}
+    if(k==='classe')s.classification=b.dataset.v;else if(k==='tipo')trocaTipo(s,b.dataset.v);else if(k==='tipoF')trocaTipo(e.forms[+b.dataset.i],b.dataset.v);
+    else if(k==='dex')s.dex=livre((A.app.items||[]).filter(x=>x.id!==s.id));
+    else if(k==='perfil')s.baseStats=reparte(PERFIS[b.dataset.v][1],Number($('edAlvo').value));
+    else if(k==='bst')alvo.baseStats=escala(alvo.baseStats,Math.max(60,Math.min(1200,soma(alvo.baseStats)+Number(b.dataset.n))));
+    else if(k==='abSobe'){const L=alvo.abilities,i=+b.dataset.i;[L[i-1],L[i]]=[L[i],L[i-1]];}else return;
+    const f=`[data-ed="${k}"]${b.dataset.v?`[data-v="${CSS.escape(b.dataset.v)}"]`:''}${b.dataset.n?`[data-n="${b.dataset.n}"]`:''}`;A.editorDirty();refaz();document.querySelector('#editorBody '+f)?.focus({preventScroll:true});}
+  function digita(ev){const t=ev.target;if(!ed()||!t.closest?.('#editorBody'))return;
+    if(t.id==='edAlvo'){const s=ed().model;s.baseStats=escala(s.baseStats,Number(t.value));$('edAlvoN').textContent=soma(s.baseStats);for(const k of KS)poe(document.querySelector('.ed-st.s-'+k),s.baseStats[k]);document.querySelector('[data-bst-target=species]').textContent=soma(s.baseStats);A.editorDirty();return;}
+    const l=t.closest('.ed-st');if(l){poe(l,t.value,t);const a=$('edAlvo');if(a&&ed().tab==='stats'){a.value=soma(ed().model.baseStats);$('edAlvoN').textContent=soma(ed().model.baseStats);}}}
+  function poe(l,v,menos){const n=Number(v)||0;l.style.setProperty('--v',Math.min(100,n/2.55)+'%');for(const i of l.querySelectorAll('input'))if(i!==menos){if(i.type==='range'&&n>i.max)i.max=n;i.value=n;}}
+  function setup(a){A=a;document.addEventListener('click',clica);document.addEventListener('input',digita);}
+  root.POKEDEX_GM_EDITOR={setup,desenha,refaz,lado,mudou,conteudo,zona,get etapas(){return ETAPAS;}};
+})(typeof window!=='undefined'?window:globalThis);
