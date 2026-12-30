@@ -46,9 +46,16 @@
     try{await Promise.all([regras(),le()]);}catch(e){const c=document.getElementById('apCorpo');if(c)c.innerHTML=`<p class="mv-nada">${esc(e.message)}</p>`;return;}
     const c=document.getElementById('apCorpo');if(!c)return;const alvo=S.app.published.find(s=>s.id===id);busca=alvo?alvo.name:'';filtro='todos';
     c.innerHTML=`<div class="info-strip">A chance vale por encontro, em áreas do tipo do fakemon. Chance em branco usa a da raridade. As que você não digitar somam no máximo ${F.TETO}% por encontro; as digitadas valem inteiras. No automático, evolução final e fakemon muito forte não aparecem.</div>
+      <form class="ap-senha" id="apSenha"><div><b>Senha dos Extras</b><small id="apSenhaSt">…</small></div><input type="password" maxlength="80" autocomplete="new-password" placeholder="Nova senha" aria-label="Nova senha dos Extras"><button class="btn btn-primary btn-sm">Salvar senha</button><button type="button" class="btn btn-outline btn-sm" data-ap-tira>Remover</button></form>
       <div class="ap-barra"><input id="apBusca" type="search" placeholder="Buscar nome ou tipo" value="${esc(busca)}"><select id="apFiltro"><option value="todos">Todos</option><option value="sim">Aparecem</option><option value="nao">Não aparecem</option></select><select id="apOrdem"><option value="dex">Número</option><option value="nome">Nome</option><option value="bst">BST</option><option value="chance">Chance</option></select><b id="apConta"></b></div><div id="apLista" class="ap-lista"></div>`;
-    document.getElementById('apOrdem').value=ordem;lista();
+    document.getElementById('apOrdem').value=ordem;lista();situacao();
   }
+  /* senha que libera, na Pokédex da Ficha, os Pokémon que o personagem ainda não viu */
+  const diz=t=>{const e=document.getElementById('apSenhaSt');if(e)e.textContent=t;};
+  async function situacao(){const {app}=A();if(app.mode==='demo'||!app.client)return diz('Entre como GM para mudar.');try{const {data,error}=await app.client.rpc('pokedex_lock_info');if(error)throw error;diz(data.tem?'Há uma senha ativa.':'Sem senha: só o Modo Mestre libera tudo.');}catch(e){diz('Não consegui consultar.');}}
+  async function senha(v){const {app}=A();if(app.mode==='demo'||!app.gm)return diz('Entre como GM para mudar.');diz('Salvando…');try{const {error}=await app.client.rpc('pokedex_set_lock',{p_pass:v});if(error)throw error;diz(v?'Senha salva. Quem usava a antiga precisa da nova.':'Senha removida.');const i=document.querySelector('#apSenha input');if(i)i.value='';}catch(e){diz('Não salvou: '+(e.message||'sem conexão'));}}
+  document.addEventListener('submit',e=>{if(e.target.id!=='apSenha')return;e.preventDefault();const v=e.target.querySelector('input').value.trim();v.length<4?diz('Use pelo menos 4 letras.'):senha(v);});
+  document.addEventListener('click',e=>{if(e.target.closest?.('[data-ap-tira]')&&confirm('Remover a senha? Quem liberou com ela volta a ver só o que encontrou.'))senha(null);});
   document.addEventListener('input',e=>{if(e.target.id==='apBusca'){busca=e.target.value;lista();}});
   document.addEventListener('change',e=>{
     const t=e.target;if(t.id==='apFiltro'){filtro=t.value;return lista();}if(t.id==='apOrdem'){ordem=t.value;return lista();}
