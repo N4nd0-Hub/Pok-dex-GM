@@ -145,7 +145,23 @@ kcccck....kccgkk
 .kccgcccccckggk.
 ..kk.kkccgk.kk..
 ......kcgk......
-......kkkk......""")]
+......kkkk......"""),('#c98a34',"""
+................
+.......k........
+......kvk...k...
+...k..kvk..kvk..
+..kvk.kvVkkvVk..
+..kvVkkvVkvvk...
+.k.kvVkvVkvVk.k.
+kvkkvVvvVvvVkkvk
+kvVkkvkkkkvkVkVk
+.kvVkkyyyykkvVk.
+.kvVvkywkykvvVk.
+kvvVVkkkkkkvVVk.
+kvVvVVvVvVvVvVVk
+kVVVVVVVVVVVVVVk
+.kkkkkkkkkkkkkk.
+................""")]
 Z=4;T=20
 im=Image.new('RGBA',(T*len(I),T))
 h=lambda c:tuple(int(c[i:i+2],16) for i in (1,3,5))+(255,)
@@ -160,4 +176,6 @@ for n,(cor,g) in enumerate(I):
     for y,l in enumerate(g.strip('\n').split('\n')):
         for x,k in enumerate(l):
             if P.get(k):im.putpixel((x0+2+x,2+y),h(P[k]))
-im.resize((im.width*Z,im.height*Z),0).save('assets/icones.png',optimize=True)
+# o último ícone (Aparições) sai num arquivo só dele, para não mexer nas posições dos outros
+im.crop((0,0,9*T,T)).resize((9*T*Z,T*Z),0).save('assets/icones.png',optimize=True)
+im.crop((9*T,0,10*T,T)).resize((T*Z,T*Z),0).save('assets/icone-selvagem.png',optimize=True)
