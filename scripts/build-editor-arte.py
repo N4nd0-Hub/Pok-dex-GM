@@ -313,14 +313,19 @@ FIXO={'V':3,'V2':4,'couro2':5,'N':6}
 cor_it=lambda m,k:((10 if m=='A' else 20 if m=='B' else 30 if m=='W' else FIXO[m]*10+10),k*40,0,255)
 a=junta(IC,cor_ic);b=junta(IT,cor_it)
 a.save(os.path.join(OUT,'editor.png'),optimize=True);b.save(os.path.join(OUT,'itens-modelos.png'),optimize=True)
-pl=Image.open(os.path.join(OUT,'icones.png')).convert('RGBA').crop((40,0,60,20));q=pl.load();fundo=[q[x,2+(y%2)] for y in range(2) for x in (3,)]
-for y in range(20):
-    for x in range(20):
-        if 3<=x<=16 and 3<=y<=15:q[x,y]=q[2+(x%2),3+(y%2)]
+folha=Image.open(os.path.join(OUT,'icones.png')).convert('RGBA');folha=folha.resize((folha.width//4,folha.height//4),0)
+pl=folha.crop((40,0,60,20));q=pl.load();fundo=[q[8,2],q[9,2]]
+for y in range(2,17):
+    for x in range(2,18):q[x,y]=fundo[(x+y)%2]
 BOL=['....oooooo....','...occddcdo...','...oo.oo.oo...','..occcccccdo..','.occbccccccdo.','.ocbcccccccdo.','.odddyyyddddo.','.ocoryyyrrodo.','.ocorrrrrrodo.','.ocorrrrrrodo.','.oddoooooodeo.','..oooooooooo..']
 CB={'o':'241018','c':'c88850','d':'8c5030','b':'f4cc90','y':'ffd84c','r':'d83c44','e':'5c2c20'}
 for y,l in enumerate(BOL):
     for x,c in enumerate(l):
         if c!='.':q[3+x,3+y]=hx(CB[c])+(255,)
 pl.save(os.path.join(OUT,'icone-itens.png'),optimize=True)
+mg=folha.crop((20,0,40,20));q=mg.load()
+for x,y,c in [(a,b,'0b0f18') for a in range(11,19) for b in range(11,19) if not((a<13 or a>16) and (b<13 or b>16))]:q[x,y]=hx(c)+(255,)
+for k in range(12,18):
+    for w in(14,15):q[k,w]=hx('7ce87c' if w==14 else '3cb050')+(255,);q[w,k]=hx('7ce87c' if w==14 else '3cb050')+(255,)
+mg.save(os.path.join(OUT,'icone-mega.png'),optimize=True)
 print('editor',len(IC),[f.__name__ for f in IC]);print('itens',len(IT),[f.__name__[2:] for f in IT])

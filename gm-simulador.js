@@ -24,7 +24,7 @@
     if(k==='ed'){const e=app().editor;if(!e)return null;const f=id===''?null:e.forms[+id];return f?deForma(f,e.model):deEspecie(e.model,e.forms);}
     if(k==='sp'){const s=todos().find(x=>x.id===id);return s&&deEspecie(s,formas().filter(f=>f.speciesId===s.id));}
     if(k==='fo'){const f=formas().find(x=>x.id===id);return f&&deForma(f,todos().find(s=>s.id===f.speciesId));}
-    if(k==='me'){const m=megas().find(x=>x.id===id);return m&&{k,nome:m.name,tipos:[m.type1,m.type2],baseStats:m.baseStats,abilities:abs(m),moves:[],megas:[],arte:m,golpesDe:m.parentSlug};}
+    if(k==='me'||k==='mg'){const mg=window.POKEDEX_GM_MEGA?.m,m=k==='mg'?mg&&{...mg,artUrl:window.POKEDEX_MEGAS.arte.get(mg.id)||mg.artUrl}:megas().find(x=>x.id===id);return m&&{k,nome:m.name,tipos:[m.type1,m.type2],baseStats:m.baseStats,abilities:abs(m),moves:[],megas:[],arte:m,golpesDe:m.parentSlug};}
     return null;
   }
   // a forma para onde uma Ability como "ativa sua outra forma" leva: a primeira que não é Mega nem Shiny
@@ -106,7 +106,7 @@
   /* ---------- tela ---------- */
   function opcoes(src){
     const o=(v,n)=>`<option value="${esc(v)}" ${v===src?'selected':''}>${esc(n)}</option>`,g=(n,L)=>L.length?`<optgroup label="${n}">${L.join('')}</optgroup>`:'',e=app().editor,az=(a,b)=>String(a.name).localeCompare(String(b.name));
-    return g('No editor agora',e?[o('ed:',(e.model.name||'Sem nome')+' (sem salvar)'),...e.forms.map((f,i)=>o('ed:'+i,(f.name||'Forma')+' (sem salvar)'))]:[])+g('Espécies',[...todos()].sort(az).map(s=>o('sp:'+s.id,s.name)))+g('Formas e Megas',[...formas()].sort(az).map(f=>o('fo:'+f.id,f.name)))+g('Megas independentes',[...megas()].sort(az).map(m=>o('me:'+m.id,m.name)))+g('Oficial',[`<option value="of:" ${src.startsWith('of:')?'selected':''}>Pokémon oficial, pelo nome</option>`]);
+    return g('No editor agora',e?[o('ed:',(e.model.name||'Sem nome')+' (sem salvar)'),...e.forms.map((f,i)=>o('ed:'+i,(f.name||'Forma')+' (sem salvar)'))]:window.POKEDEX_GM_MEGA?.m?[o('mg:',window.POKEDEX_GM_MEGA.m.name+' (sem salvar)')]:[])+g('Espécies',[...todos()].sort(az).map(s=>o('sp:'+s.id,s.name)))+g('Formas e Megas',[...formas()].sort(az).map(f=>o('fo:'+f.id,f.name)))+g('Megas independentes',[...megas()].sort(az).map(m=>o('me:'+m.id,m.name)))+g('Oficial',[`<option value="of:" ${src.startsWith('of:')?'selected':''}>Pokémon oficial, pelo nome</option>`]);
   }
   function cartao(l,i){
     const c=S[l][i],b=c.src?base(c.src):null,of=c.src.startsWith('of:'),P=`data-l="${l}" data-i="${i}"`,sel=b&&!of?(c.mv||escolhe(b,c.level)):[],st=b?.baseStats;

@@ -1,0 +1,7 @@
+/* Ateliê de Megas: a conta dos pontos e o nome */
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),M=require('../gm-megas.js');
+const fly={hp:80,atk:100,def:80,spa:80,spd:80,spe:100},slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+test('todo estilo dá exatamente o ganho pedido e não mexe no HP',()=>{for(const e of Object.keys(M.ESTILOS))for(const g of [0,5,100,135,250]){const s=M.ganho(fly,e,g);assert.equal(M.soma(s)-M.soma(fly),g,e+g);assert.equal(s.hp,80);for(const k in s)assert.ok(s[k]>=fly[k]&&s[k]<=255);}});
+test('estilo segue o melhor ataque e respeita o teto',()=>{assert.equal(M.palpite(fly),'fis');assert.equal(M.palpite({atk:36,spa:106}),'esp');assert.ok(M.ganho({...fly,spa:130},'bruto',100).spa>=185);const s=M.ganho({hp:1,atk:250,def:250,spa:10,spd:10,spe:250},'fis',100);assert.ok(Object.values(s).every(v=>v<=255));assert.equal(M.soma(s),771+100);});
+test('segunda Mega do mesmo Pokémon ganha outro nome',()=>{assert.equal(M.nomeLivre('Flygon',new Set(),slug),'Mega Flygon');assert.equal(M.nomeLivre('Flygon',new Set(['mega-flygon']),slug),'Mega Flygon Alter');assert.equal(M.nomeLivre('Flygon',new Set(['mega-flygon','mega-flygon-alter']),slug),'Mega Flygon 2');});
+test('ícones do menu têm o tamanho da placa',()=>{for(const f of ['icone-itens.png','icone-mega.png']){const b=fs.readFileSync(path.join(__dirname,'../assets',f));assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],[20,20]);}});

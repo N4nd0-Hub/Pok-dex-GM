@@ -89,7 +89,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
       if(text)text.value=ability.text;
       if(!input.dataset.megaAbility)editorDirty();
       if(status)status.textContent='✓ Efeito preenchido · '+(match.origin==='gm'?'Biblioteca GM':'Ficha Heaven & Hell');
-      abilityLookups.delete(ability);
+      abilityLookups.delete(ability);text?.dispatchEvent(new Event('input',{bubbles:true}));
     };
     if(immediate)run();else pending.timer=setTimeout(run,550);
   }
@@ -216,7 +216,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     <div class="gm-tool-grid">
       <section class="gm-tool-card fakemon"><span class="gm-tool-icon">✦</span><div><span class="eyebrow">ESPÉCIE NOVA</span><h2>Adicionar Pokémon</h2><p>Crie um Fakemon do zero. Abre o editor já classificado como Fakemon, sem misturar com Pokémon oficiais.</p></div><button class="btn btn-primary" data-action="toolCreateFakemon">＋ Criar Fakemon</button></section>
       <section class="gm-tool-card rework"><span class="gm-tool-icon">↻</span><div><span class="eyebrow">POKÉAPI → H&H</span><h2>Alterar Pokémon</h2><p>Busque um Pokémon oficial na PokéAPI, importe Tipagem, BST e Abilities e abra diretamente como Rework.</p></div><button class="btn btn-primary" data-action="toolReworkWizard">⌕ Buscar Pokémon oficial</button></section>
-      <section class="gm-tool-card mega"><span class="gm-tool-icon">⬡</span><div><span class="eyebrow">MEGA INDEPENDENTE</span><h2>Criar Fake Mega Evolution</h2><p>Cria somente a Mega. O Pokémon-base fica na PokéAPI e não é duplicado nem transformado em Fakemon no seu banco.</p></div><button class="btn btn-primary" data-action="toolMegaWizard">✦ Criar Mega Evolution</button></section>
+      <section class="gm-tool-card mega"><span class="gm-tool-icon">⬡</span><div><span class="eyebrow">MEGA INDEPENDENTE</span><h2>Criar Mega</h2><p>Para Pokémon oficiais e para os seus.</p></div><button class="btn btn-primary" data-action="toolMegaWizard">✦ Criar Mega Evolution</button></section>
       <section class="gm-tool-card library"><span class="gm-tool-icon">⚙</span><div><span class="eyebrow">BANCO DA FICHA</span><h2>Abilities, Moves & Regras</h2><p>Consulte os efeitos alterados de Heaven & Hell, busque movimentos e adicione tudo direto ao Pokémon.</p></div><button class="btn btn-primary" data-action="toolLibrary">Abrir Biblioteca</button></section>
       <section class="gm-tool-card simula"><span class="gm-tool-icon">⚔</span><div><span class="eyebrow">BATALHA DA FICHA</span><h2>Simulador de Fakemon</h2><p>Lute com o Pokémon antes de publicar, meça a força dele e revise se cada Ability e move funciona.</p></div><button class="btn btn-primary" data-sim-abre="">Abrir simulador</button></section>
       <section class="gm-tool-card leitor"><span class="gm-tool-icon">?</span><div><span class="eyebrow">TEXTO → REGRA</span><h2>Leitor de Ability e move</h2><p>Escreva o efeito e veja, frase por frase, o que a batalha entende.</p></div><button class="btn btn-primary" data-action="leitor">Abrir leitor</button></section>
@@ -346,42 +346,10 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     toast(name+' carregado como Rework. Agora altere apenas o que quiser.','success');
   }
 
-  function openMegaWizard(existing=null){
-    if(!isEditable())return toast('Faça login como GM para criar Megas.','warning');
-    if(existing)return openMegaEditor(existing);
-    megaEditor=null;
-    const body=`<div class="modal-body"><div class="info-strip"><b>Mega independente:</b> o Pokémon original continuará vindo da PokéAPI. Nenhuma espécie-base será criada no Supabase.</div><div class="field full"><label>Pokémon original</label><input id="customMegaBaseSearch" type="search" placeholder="Ex.: Flygon, Milotic ou 330" autocomplete="off"></div><button class="btn btn-primary btn-full mt" data-action="toolMegaSearch">⌕ Buscar base oficial</button><div id="customMegaBaseResult" class="tool-poke-result"></div></div>`;
-    modalShell('Criar Fake Mega Evolution','Escolha apenas o Pokémon-base oficial',body,'<button class="btn btn-outline" data-action="closeModal">Fechar</button>',true);
-    document.getElementById('modal').dataset.kind='custom-mega-search';
-    setTimeout(()=>document.getElementById('customMegaBaseSearch')?.focus(),0);
-  }
-  async function searchMegaBase(){
-    const input=document.getElementById('customMegaBaseSearch'),box=document.getElementById('customMegaBaseResult');if(!input||!box)return;
-    box.innerHTML='<p class="progress">Consultando PokéAPI…</p>';
-    try{
-      const result=await pokeFetch(input.value),p=result.p,types=pokeTypes(p);
-      megaEditor={id:newid(),parentPokeapiId:p.id,parentName:titleCase(p.species?.name||p.name),parentSlug:slug(p.species?.name||p.name),
-        parentSpriteUrl:pokeArt(p),name:'Mega '+titleCase(p.species?.name||p.name),slug:'mega-'+slug(p.species?.name||p.name)+'-hh',
-        category:'Mega Evolution',type1:types[0]||'Normal',type2:types[1]||'',baseStats:pokeStats(p),
-        abilities:[{name:'',text:''}],specialRules:'',notes:'',artPath:'',artUrl:'',status:'draft',revision:1,newFile:null};
-      box.innerHTML=`<div class="tool-poke-card">${pokeArt(p)?`<img src="${esc(pokeArt(p))}" alt="">`:''}<div><span class="eyebrow">BASE OFICIAL #${p.id}</span><h3>${esc(megaEditor.parentName)}</h3><p>${esc(types.join(' / '))} · BST ${statsTotal(megaEditor.baseStats)}</p><small>A Mega será uma entrada própria ligada a este ID da PokéAPI.</small></div><button class="btn btn-primary" data-action="toolMegaContinue">Criar Mega →</button></div>`;
-    }catch(e){megaEditor=null;box.innerHTML='<div class="info-strip warning">'+esc(e.message||e)+'</div>'}
-  }
-  function megaStatInputs(m){return STAT_KEYS.map(k=>`<div class="field"><label>${STAT_LABELS[k]}</label><input type="number" min="1" max="999" data-mega-stat="${k}" value="${Number(m.baseStats?.[k])||1}"></div>`).join('')}
+  /* a tela da Mega é do ateliê (gm-megas.js); aqui ficam os dados e o banco */
   function openMegaEditor(m){
     if(m)megaEditor={...JSON.parse(JSON.stringify(m)),newFile:null};
-    if(!megaEditor)return;
-    const a=megaEditor.abilities?.[0]||{name:'',text:''};
-    const img=megaEditor.artUrl||megaEditor.parentSpriteUrl||'';
-    const body=`<div class="modal-body custom-mega-editor"><div class="custom-mega-parent">${img?`<img src="${esc(img)}" alt="">`:''}<div><span class="eyebrow">BASE POKÉAPI #${megaEditor.parentPokeapiId}</span><b>${esc(megaEditor.parentName)}</b><small>Somente referência; não ocupa uma espécie no seu banco.</small></div></div>
-      <div class="form-section"><h3 class="subheading">IDENTIDADE DA MEGA</h3><div class="field-grid thirds"><div class="field"><label>Nome</label><input data-mega-field="name" value="${esc(megaEditor.name)}"></div><div class="field"><label>Slug</label><input data-mega-field="slug" value="${esc(megaEditor.slug)}"></div><div class="field"><label>Categoria</label><input data-mega-field="category" value="${esc(megaEditor.category)}"></div><div class="field"><label>Tipo 1</label><select data-mega-field="type1">${TYPES.map(t=>`<option ${t===megaEditor.type1?'selected':''}>${t}</option>`).join('')}</select></div><div class="field"><label>Tipo 2</label><select data-mega-field="type2"><option value="">Nenhum</option>${TYPES.map(t=>`<option ${t===megaEditor.type2?'selected':''}>${t}</option>`).join('')}</select></div></div></div>
-      <div class="form-section"><h3 class="subheading">BASE STATS <span class="mega-bst">/ BST <b id="customMegaBST">${statsTotal(megaEditor.baseStats)}</b></span></h3><div class="stat-grid">${megaStatInputs(megaEditor)}</div><p class="settings-help">Os valores começam com o Pokémon original apenas como referência. Ajuste o BST da Mega livremente.</p></div>
-      <div class="form-section"><h3 class="subheading">ABILITY DA MEGA</h3><div class="field-grid"><div class="field"><label>Nome em inglês</label><input data-mega-ability="name" value="${esc(a.name||'')}"></div><div class="field full"><label>Efeito em português</label><textarea data-mega-ability="text">${esc(a.text||'')}</textarea></div></div><button class="btn btn-outline btn-sm mt" data-action="toolMegaPickAbility">＋ Puxar da Biblioteca</button></div>
-      <div class="form-section"><h3 class="subheading">ARTE & REGRAS</h3><div class="custom-mega-art">${img?`<img id="customMegaPreview" src="${esc(img)}" alt="">`:'<div id="customMegaPreview"></div>'}<div><input id="customMegaArtFile" type="file" accept="image/png,image/jpeg,image/webp"><small>PNG, JPEG ou WebP · máximo 10 MB. Se não enviar, a Pokédex usa a arte oficial do Pokémon-base como referência temporária.</small></div></div><div class="field full mt"><label>Regras especiais</label><textarea data-mega-field="specialRules">${esc(megaEditor.specialRules||'')}</textarea></div><div class="field full mt"><label>Notas privadas do GM</label><textarea data-mega-field="notes">${esc(megaEditor.notes||'')}</textarea></div></div>
-      </div>`;
-    modalShell(megaEditor.name||'Nova Mega','Mega independente · Pokémon-base via PokéAPI',body,`<button class="btn btn-outline" data-action="toolMegaSave">Salvar rascunho</button><button class="btn btn-primary" data-action="toolMegaPublish">✦ Salvar & Publicar</button>`);
-    document.getElementById('modal').dataset.kind='custom-mega-editor';
-    injectAbilityInputs(document.getElementById('modal'));
+    if(megaEditor)window.POKEDEX_MEGAS.desenha();
   }
   function megaPayload(){
     const m=megaEditor;if(!m)throw Error('Mega não carregada.');
@@ -438,8 +406,8 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
         const pub=await app.client.rpc('pokedex_publish_custom_mega',{p_id:megaEditor.id});if(pub.error)throw pub.error;
         await loadExtras();
       }
-      const n=megaEditor.name;megaEditor=null;closeModal(true);render();toast(n+' publicada como Mega independente.','success');
-    }catch(e){toast('Não foi possível publicar a Mega: '+(e.message||e),'error')}
+      const n=megaEditor.name;megaEditor=null;closeModal(true);render();toast(n+' publicada.','success');return true;
+    }catch(e){toast('Não foi possível publicar a Mega: '+(e.message||e),'error');return false}
   }
   async function unpublishMega(id,archive=false){
     const m=app.customMegas.find(x=>x.id===id);if(!m)return;
@@ -618,9 +586,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     else if(a==='toolReworkWizard')openReworkWizard();
     else if(a==='toolReworkSearch')await searchRework();
     else if(a==='toolReworkUse')useRework();
-    else if(a==='toolMegaWizard')openMegaWizard();
-    else if(a==='toolMegaSearch')await searchMegaBase();
-    else if(a==='toolMegaContinue')openMegaEditor();
+    else if(a==='toolMegaWizard')window.POKEDEX_MEGAS.abre();
     else if(a==='toolMegaSave'){try{await saveMega(true)}catch(e){toast(e.message||e,'error')}}
     else if(a==='toolMegaPublish')await publishMega();
     else if(a==='toolMegaDetail')megaDetail(id);
@@ -656,13 +622,13 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     else if(a==='toolFormPickAbility')picker('ability','form:'+el.dataset.index);
     else if(a==='toolLookupAbility'){const input=el.parentElement.querySelector('input');if(input)queueAbilityLookup(input,true);}
     else if(a==='toolLookupMove')queueMoveLookup(el.dataset.index,true);
-    else if(a==='toolUseAbility'){const x=libraryEntries('ability').find(v=>v.id===id);if(!x)return;if(pickerTarget==='mega'&&megaEditor){megaEditor.abilities=[{name:x.name,text:x.description}];openMegaEditor();toast('Ability adicionada à Mega.','success')}else if(app.editor){const list=pickerTarget.startsWith('form:')?app.editor.forms[Number(pickerTarget.split(':')[1])]?.abilities:app.editor.model.abilities;if(!list)return;const blank=list.find(a=>!a.name.trim()&&!a.text.trim());if(blank)Object.assign(blank,{name:x.name,text:x.description});else list.push({name:x.name,text:x.description});editorDirty();renderEditor();toast('Ability adicionada ao Pokémon.','success')}}
+    else if(a==='toolUseAbility'){const x=libraryEntries('ability').find(v=>v.id===id);if(!x)return;if(pickerTarget==='mega'&&megaEditor){megaEditor.abilities=[{name:x.name,text:x.description}];megaEditor.sujo=true;openMegaEditor();toast('Ability adicionada à Mega.','success')}else if(app.editor){const list=pickerTarget.startsWith('form:')?app.editor.forms[Number(pickerTarget.split(':')[1])]?.abilities:app.editor.model.abilities;if(!list)return;if(app.editor.mega){list.splice(0,1,{name:x.name,text:x.description});editorDirty();renderEditor();return}const blank=list.find(a=>!a.name.trim()&&!a.text.trim());if(blank)Object.assign(blank,{name:x.name,text:x.description});else list.push({name:x.name,text:x.description});editorDirty();renderEditor();toast('Ability adicionada ao Pokémon.','success')}}
     else if(a==='toolUseMove'){const x=libraryEntries('move').find(v=>v.id===id),editor=app.editor;if(x&&editor){const data=await window.POKEDEX_MOVE_LOOKUP.lookup(x.name,app.moveLibrary);if(app.editor!==editor)return;renderEditor();window.POKEDEX_GM_MOVES.cria({...data,learn:''},0);toast('Move adicionado ao Pokémon.','success')}}
     else if(a==='toolUseRule'){const x=libraryEntries('rules').find(v=>v.id===id);if(x&&app.editor){const text=ruleText(x);if(!(app.editor.model.specialRules||'').includes(text)){app.editor.model.specialRules=[app.editor.model.specialRules,text].filter(Boolean).join('\n\n');editorDirty();}app.editor.tab='rules';renderEditor();toast('Regra adicionada ao Pokémon.','success');}}
     else if(a==='toolReturnEditor'){if(pickerTarget==='mega'&&megaEditor)openMegaEditor();else if(app.editor)renderEditor();else closeModal(true)}
   }
 
-  const own=new Set(['toolCreateFakemon','toolReworkWizard','toolReworkSearch','toolReworkUse','toolMegaWizard','toolMegaSearch','toolMegaContinue','toolMegaSave','toolMegaPublish','toolMegaDetail','toolMegaEdit','toolMegaPublishExisting','toolMegaUnpublish','toolMegaArchive','toolMegaDelete','toolMegaPickAbility','toolLibrary','toolLibraryTab','toolAbilityNew','toolAbilityEdit','toolAbilitySave','toolAbilityDelete','toolMoveNew','toolMoveEdit','toolMoveSave','toolMoveDelete','toolLibraryBack','toolLibraryCopyAbility','toolLibraryCopyMove','toolPickAbility','toolPickMove','toolLookupMove','toolUseAbility','toolUseMove','toolReturnEditor','toolSystemSync','toolLibraryMore','toolRuleCopy','toolPickRules','toolFormPickAbility','toolLookupAbility','toolUseRule']);
+  const own=new Set(['toolCreateFakemon','toolReworkWizard','toolReworkSearch','toolReworkUse','toolMegaWizard','toolMegaSave','toolMegaPublish','toolMegaDetail','toolMegaEdit','toolMegaPublishExisting','toolMegaUnpublish','toolMegaArchive','toolMegaDelete','toolMegaPickAbility','toolLibrary','toolLibraryTab','toolAbilityNew','toolAbilityEdit','toolAbilitySave','toolAbilityDelete','toolMoveNew','toolMoveEdit','toolMoveSave','toolMoveDelete','toolLibraryBack','toolLibraryCopyAbility','toolLibraryCopyMove','toolPickAbility','toolPickMove','toolLookupMove','toolUseAbility','toolUseMove','toolReturnEditor','toolSystemSync','toolLibraryMore','toolRuleCopy','toolPickRules','toolFormPickAbility','toolLookupAbility','toolUseRule']);
   document.addEventListener('click',ev=>{const el=ev.target.closest('[data-action]');if(!el||!own.has(el.dataset.action))return;ev.preventDefault();ev.stopImmediatePropagation();Promise.resolve(action(el)).catch(e=>toast(e.message||e,'error'))},true);
   document.addEventListener('input',ev=>{
     const el=ev.target;
@@ -680,17 +646,11 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
       }
     }
     if(!megaEditor)return;
-    if(el.dataset.megaField!=null){megaEditor[el.dataset.megaField]=el.value;if(el.dataset.megaField==='slug')megaEditor.slugEdited=true;if(el.dataset.megaField==='name'&&!megaEditor.slugEdited)megaEditor.slug='mega-'+slug(el.value).replace(/^mega-/,'');}
-    else if(el.dataset.megaStat){megaEditor.baseStats[el.dataset.megaStat]=Math.trunc(Number(el.value)||0);const b=document.getElementById('customMegaBST');if(b)b.textContent=statsTotal(megaEditor.baseStats)}
-    else if(el.dataset.megaAbility){megaEditor.abilities=megaEditor.abilities?.length?megaEditor.abilities:[{name:'',text:''}];megaEditor.abilities[0][el.dataset.megaAbility]=el.value}
+    if(el.dataset.megaAbility){megaEditor.abilities=megaEditor.abilities?.length?megaEditor.abilities:[{name:'',text:''}];megaEditor.abilities[0][el.dataset.megaAbility]=el.value}
   });
   document.addEventListener('change',ev=>{
     const el=ev.target;
     if(el.id==='systemLibraryGroup'){libraryGroup=el.value;libraryLimit=40;document.getElementById('systemLibraryResults').innerHTML=libraryListHTML();return;}
-    if(el.id==='customMegaArtFile'&&megaEditor){
-      const f=el.files?.[0];if(!f)return;megaEditor.newFile=f;
-      const img=document.getElementById('customMegaPreview');if(img?.tagName==='IMG')img.src=URL.createObjectURL(f);
-    }
   });
   document.addEventListener('keydown',ev=>{
     if(ev.key!=='Enter')return;
@@ -701,9 +661,9 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
       ev.preventDefault();queueAbilityLookup(ev.target,true);
     }
     if(ev.target.id==='reworkPokeSearch'){ev.preventDefault();searchRework()}
-    if(ev.target.id==='customMegaBaseSearch'){ev.preventDefault();searchMegaBase()}
   });
 
+  window.POKEDEX_GM_MEGA={get m(){return megaEditor},set m(v){megaEditor=v},abre:openMegaEditor,salva:saveMega,publica:publishMega,injeta:injectAbilityInputs};
   window.POKEDEX_GM_TOOLS_AFTER_RENDER=afterRender;
   window.POKEDEX_GM_TOOLS_EDITOR=injectEditor;
   window.POKEDEX_GM_TOOLS_LOAD=loadExtras;
