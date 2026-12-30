@@ -1,0 +1,3 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),A=require('../gm-aparicoes.js');
+test('espécie do GM vira o formato das regras da Ficha',()=>{const m=A.monta({id:'x',name:'N',type1:'Bug',type2:'',baseStats:{hp:1},moves:[{name:'T',power:40,learn:'Lv. 16 / TM'},{name:'U',learn:'TM16'}]});assert.equal(m.gmId,'x');assert.deepEqual(m.types,['Bug']);assert.equal(m.moves[0].learnLevel,16);assert.equal(m.moves[1].learnLevel,null);});
+test('a tela e o ícone estão ligados na página',()=>{const h=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');assert.match(h,/gm-aparicoes\.js/);assert.match(h,/gm-only" data-ap-abre=""/);assert.ok(fs.existsSync(path.join(__dirname,'../assets/icone-selvagem.png')));});
