@@ -1,0 +1,5 @@
+const test=require('node:test'),assert=require('node:assert/strict'),M=require('../gm-moves.js');
+test('nível lido do texto, sem confundir com TM',()=>{for(const [t,n] of [['Lv. 16 / TM',16],['Nível 5',5],['nv 30',30],['12',12],['Inicial',0],['Evolução',0],['TM16',Infinity],['Egg',Infinity],['',Infinity]])assert.equal(M.nivel(t),n,t);});
+test('organizar mantém todos os golpes e a ordem de quem empata',()=>{const L=[{name:'C',learn:'TM02',power:0,type:'Fire',category:'Status'},{name:'B',learn:'Lv. 20',power:80,type:'Bug',category:'Special'},{name:'A',learn:'Lv. 3',power:40,type:'Fire',category:'Physical'},{name:'D',learn:'Lv. 20',power:90,type:'Bug',category:'Physical'}],n=k=>M.ordena(L,k).map(m=>m.name).join('');
+  assert.equal(n('nivel'),'ABDC');assert.equal(n('nome'),'ABCD');assert.equal(n('tipo'),'DBAC');assert.equal(n('categoria'),'DABC');assert.equal(n('power'),'DBAC');assert.equal(L[0].name,'C');});
+test('mudar de lugar',()=>{assert.deepEqual(M.muda([1,2,3,4],0,2),[2,3,1,4]);assert.deepEqual(M.muda([1,2,3,4],3,0),[4,1,2,3]);assert.deepEqual(M.muda([1,2,3],1,9),[1,3,2]);});

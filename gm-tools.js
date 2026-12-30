@@ -130,9 +130,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
           if(input)input.value=data[field]??'';
         }
         move.tags=data.tags||[];window.hhMarcas?.poe('gm'+index,move.tags);
-        const nameInput=document.querySelector(`[data-move-index="${index}"][data-subfield="name"]`);
-        const heading=nameInput?.closest('.repeat-entry')?.querySelector('.repeat-entry-head > span');
-        if(heading)heading.textContent=move.name+' · '+(index+1);
+        window.POKEDEX_GM_MOVES?.atualiza(index);
         editorDirty();
         moveLookupStatus(move,'✓ '+data.name+' preenchido · '+data.source+(data.accuracy==null?' · Sem teste de precisão':''));
       }catch(error){
@@ -659,7 +657,7 @@ window.POKEDEX_GM_TOOLS_SETUP = function(api){
     else if(a==='toolLookupAbility'){const input=el.parentElement.querySelector('input');if(input)queueAbilityLookup(input,true);}
     else if(a==='toolLookupMove')queueMoveLookup(el.dataset.index,true);
     else if(a==='toolUseAbility'){const x=libraryEntries('ability').find(v=>v.id===id);if(!x)return;if(pickerTarget==='mega'&&megaEditor){megaEditor.abilities=[{name:x.name,text:x.description}];openMegaEditor();toast('Ability adicionada à Mega.','success')}else if(app.editor){const list=pickerTarget.startsWith('form:')?app.editor.forms[Number(pickerTarget.split(':')[1])]?.abilities:app.editor.model.abilities;if(!list)return;const blank=list.find(a=>!a.name.trim()&&!a.text.trim());if(blank)Object.assign(blank,{name:x.name,text:x.description});else list.push({name:x.name,text:x.description});editorDirty();renderEditor();toast('Ability adicionada ao Pokémon.','success')}}
-    else if(a==='toolUseMove'){const x=libraryEntries('move').find(v=>v.id===id),editor=app.editor;if(x&&editor){const data=await window.POKEDEX_MOVE_LOOKUP.lookup(x.name,app.moveLibrary);if(app.editor!==editor)return;editor.model.moves.push({...data,learn:''});editorDirty();renderEditor();toast('Move adicionado ao Pokémon.','success')}}
+    else if(a==='toolUseMove'){const x=libraryEntries('move').find(v=>v.id===id),editor=app.editor;if(x&&editor){const data=await window.POKEDEX_MOVE_LOOKUP.lookup(x.name,app.moveLibrary);if(app.editor!==editor)return;renderEditor();window.POKEDEX_GM_MOVES.cria({...data,learn:''},0);toast('Move adicionado ao Pokémon.','success')}}
     else if(a==='toolUseRule'){const x=libraryEntries('rules').find(v=>v.id===id);if(x&&app.editor){const text=ruleText(x);if(!(app.editor.model.specialRules||'').includes(text)){app.editor.model.specialRules=[app.editor.model.specialRules,text].filter(Boolean).join('\n\n');editorDirty();}app.editor.tab='rules';renderEditor();toast('Regra adicionada ao Pokémon.','success');}}
     else if(a==='toolReturnEditor'){if(pickerTarget==='mega'&&megaEditor)openMegaEditor();else if(app.editor)renderEditor();else closeModal(true)}
   }
