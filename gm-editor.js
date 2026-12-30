@@ -76,11 +76,11 @@
   function grafico(){const c=$('edHex'),e=ed();if(!c||!root.hhDexArte)return;const s=e.model,p=EV().anterior(e),n=st=>KS.map(k=>Math.min(1,(Number(st?.[k])||0)/180)),cor=getComputedStyle(document.querySelector('.ed-carta')).getPropertyValue('--tc').trim();root.hhDexArte.hexagono(c,n(s.baseStats),/^#[0-9a-f]{6}$/i.test(cor)?cor:'#e0393e',-1,p?n(p.baseStats):null);}
   function depois(){const b=$('editorBody');A.hydrateArt($('modal'));root.POKEDEX_GM_TOOLS_EDITOR?.();root.POKEDEX_REPOSITORY_UI?.afterEditor();const t=ed().tab;if(t==='stats')grafico();if(t==='evo')EV().depoisPinta();b.dataset.etapa=t;}
   function indicador(sujo){const d=$('saveIndicator');if(d){d.textContent=sujo?'● Falta salvar':'✓ Tudo salvo';d.className=sujo?'form-warning':'file-note';}}
-  function desenha(){const e=ed();if(!e||e.oculto)return;const s=e.model;
+  function desenha(){const e=ed();if(e?.mega)return root.POKEDEX_MEGAS.desenha();if(!e||e.oculto)return;const s=e.model;
     A.modalShell(s.name||'Novo Pokémon',s.status==='published'?'Publicado':e.original?'Rascunho':'Ainda não salvo',`<div class="ed"><aside class="ed-lado"><div id="edCarta">${carta(s)}</div><nav id="edEtapas" class="ed-etapas" aria-label="Etapas">${etapas()}</nav></aside><div class="modal-body" id="editorBody">${conteudo()}</div></div>`,
       `<span id="saveIndicator"></span><div class="ed-fim"><button type="button" class="btn btn-outline" data-sim-abre="ed:"><i class="nv sim mini" aria-hidden="true"></i>Testar</button><button type="button" class="btn btn-outline" data-action="saveDraft">Salvar rascunho</button><button type="button" class="btn btn-primary" data-action="publish">Salvar e publicar</button></div>`);
     const m=$('modal');m.dataset.kind='editor';m.classList.add('ed-jan','larga');indicador(e.dirty);depois();const on=document.querySelector('.ed-et.on');if(on&&on.parentElement.scrollWidth>on.parentElement.clientWidth)on.parentElement.scrollLeft=on.offsetLeft-on.parentElement.offsetLeft-60;}
-  function refaz(){const e=ed(),b=$('editorBody');if(!e||!b||e.oculto)return;const y=b.scrollTop;b.innerHTML=conteudo();b.scrollTop=y;$('edCarta').innerHTML=carta(e.model);$('edEtapas').innerHTML=etapas();indicador(e.dirty);depois();}
+  function refaz(){if(ed()?.mega)return root.POKEDEX_MEGAS.pinta();const e=ed(),b=$('editorBody');if(!e||!b||e.oculto)return;const y=b.scrollTop;b.innerHTML=conteudo();b.scrollTop=y;$('edCarta').innerHTML=carta(e.model);$('edEtapas').innerHTML=etapas();indicador(e.dirty);depois();}
   function mudou(){indicador(true);lado();if(ed()?.tab==='stats')grafico();}
   /* ---------- toques ---------- */
   function trocaTipo(o,t){if(o.type1===t){if(!o.type2)return;o.type1=o.type2;o.type2='';}else if(o.type2===t)o.type2='';else if(!o.type2)o.type2=t;else o.type2=t;}
@@ -97,5 +97,5 @@
     const l=t.closest('.ed-st');if(l){poe(l,t.value,t);const a=$('edAlvo');if(a&&ed().tab==='stats'){a.value=soma(ed().model.baseStats);$('edAlvoN').textContent=soma(ed().model.baseStats);}}}
   function poe(l,v,menos){const n=Number(v)||0;l.style.setProperty('--v',Math.min(100,n/2.55)+'%');for(const i of l.querySelectorAll('input'))if(i!==menos){if(i.type==='range'&&n>i.max)i.max=n;i.value=n;}}
   function setup(a){A=a;document.addEventListener('click',clica);document.addEventListener('input',digita);}
-  root.POKEDEX_GM_EDITOR={setup,desenha,refaz,lado,mudou,conteudo,zona,get etapas(){return ETAPAS;}};
+  root.POKEDEX_GM_EDITOR={pecas:{tipos,fraquezas,trocaTipo,ROT},setup,desenha,refaz,lado,mudou,conteudo,zona,get etapas(){return ETAPAS;}};
 })(typeof window!=='undefined'?window:globalThis);
