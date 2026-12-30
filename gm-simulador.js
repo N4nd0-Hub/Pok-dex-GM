@@ -27,7 +27,9 @@
     if(k==='me'){const m=megas().find(x=>x.id===id);return m&&{k,nome:m.name,tipos:[m.type1,m.type2],baseStats:m.baseStats,abilities:abs(m),moves:[],megas:[],arte:m,golpesDe:m.parentSlug};}
     return null;
   }
-  const deEspecie=(s,F)=>({k:'sp',nome:s.name||'Sem nome',tipos:[s.type1,s.type2],baseStats:s.baseStats,abilities:abs(s),moves:(s.moves||[]).filter(m=>m.name),arte:s,megas:F.filter(f=>/mega|primal/i.test(f.kind||'')&&f.status!=='archived').map(f=>({nome:f.name,tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),arte:f}))});
+  // a forma para onde uma Ability como "ativa sua outra forma" leva: a primeira que não é Mega nem Shiny
+  const outraDe=(s,F)=>{const f=F.find(f=>!/mega|primal|shiny|gigantamax/i.test((f.kind||'')+' '+(f.name||''))&&f.status!=='archived');if(!f)return null;const st={};for(const k of K.filter(k=>k!=='hp')){const d=(Number(f.baseStats?.[k])||0)-(Number(s.baseStats?.[k])||0);if(f.baseStats&&d)st[k]=d;}return {nome:f.name,tipos:[f.type1,f.type2],st,arte:f};};
+  const deEspecie=(s,F)=>({k:'sp',nome:s.name||'Sem nome',tipos:[s.type1,s.type2],baseStats:s.baseStats,abilities:abs(s),moves:(s.moves||[]).filter(m=>m.name),arte:s,megas:F.filter(f=>/mega|primal/i.test(f.kind||'')&&f.status!=='archived').map(f=>({nome:f.name,tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),arte:f})),outra:outraDe(s,F)});
   const deForma=(f,s)=>({k:'fo',nome:f.name||'Forma',tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),moves:(s?.moves||[]).filter(m=>m.name),arte:f,megas:[]});
   async function foto(x){const u=x?.coverUrl||x?.artUrl||x?.thumbUrl||x?.parentSpriteUrl;if(u)return new URL(u,location.href).href;const id=x?.coverArtId||x?.artId;try{const r=id?await A().assetImage(id,false):'';return /^data:image\/svg/.test(r)?'':r;}catch(e){return '';}}
   /* cinco golpes que combinam: os mais fortes de tipos diferentes e um de status */
@@ -46,6 +48,7 @@
     const ab=b.abilities[c.ab]||b.abilities[0]||{},mv=(c.mv||escolhe(b,level)).map(i=>b.moves[i]).filter(Boolean);let moves=mv;
     if(!moves.length&&b.golpesDe){const f=await janela().hhSim.monta({especie:b.golpesDe,level}).catch(()=>null);moves=(f?.moves||[]).map(m=>({...m,text:m.desc}));}
     return {name:b.nome,types:b.tipos.filter(Boolean),baseStats:b.baseStats,level,estilo,ability:ab.name||'',abilityText:ab.text||'',moves,img:await foto(b.arte),item:c.item||'',
+      outraForma:b.outra?{name:b.outra.nome,types:b.outra.tipos.filter(Boolean),img:await foto(b.outra.arte),st:b.outra.st}:null,
       megas:await Promise.all(b.megas.map(async m=>({name:m.nome,types:m.tipos.filter(Boolean),baseStats:m.baseStats,ability:m.abilities[0]?.name||'',abilityText:m.abilities[0]?.text||'',img:await foto(m.arte)})))};
   }
 
