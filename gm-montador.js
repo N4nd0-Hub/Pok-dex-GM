@@ -11,7 +11,9 @@
   const CH=[0,10,20,30,50],semAc=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const chip=(k,v,on,txt,gema)=>`<button type="button" class="mtd-c${on?' on':''}" data-mt="${k}" data-v="${esc(v)}" aria-pressed="${on}">${gema?`<i class="gema ${gema}"></i>`:''}${esc(txt)}</button>`;
   const linha=(n,h)=>`<div class="mtd-l"><b>${n}</b><div>${h}</div></div>`;
-  const sel=(k,n,op,v)=>`<label class="mtd-s"><b>${n}</b><select data-mt-s="${k}">${op.map(o=>`<option value="${esc(o.v)}"${o.v===v?' selected':''}>${esc(o.n)}</option>`).join('')}</select></label>`;
+  const um=(o,v)=>`<option value="${esc(o.v)}"${o.v===v?' selected':''}>${esc(o.n)}</option>`;
+  const opcoes=(op,v)=>op[0]?.g?[...new Set(op.map(o=>o.g))].map(g=>`<optgroup label="${esc(g)}">${op.filter(o=>o.g===g).map(o=>um(o,v)).join('')}</optgroup>`).join(''):op.map(o=>um(o,v)).join('');
+  const sel=(k,n,op,v)=>`<label class="mtd-s"><b>${n}</b><select data-mt-s="${k}">${opcoes(op,v)}</select></label>`;
   function campo(M,k,c,v){
     const C=M.CAMPOS[c],tp=/^tipo/.test(c);
     return linha(C.n,C.op.map(o=>chip('campo:'+k,o.v,C.varios?v.includes(o.v):String(v)===String(o.v),o.n,tp?String(o.v).toLowerCase():'')).join(''));
