@@ -18,13 +18,13 @@
       versao=(html.match(/name="hh-build" content="([^"]+)"/)||[])[1]||'';
       const L=[...html.matchAll(/src="(scripts\/(?:marcas-golpe-v8|arena-(?:rules-v7|pesos-v8|leitor-v8|habilidades-v8|efeitos-v8|engine-v7|prova-v8))\.js[^"]*)"/g)].map(m=>m[1]);
       if(!L.some(x=>/leitor/.test(x)))throw Error('Esta versão da Ficha ainda não tem o leitor.');
-      await Promise.all(L.map(x=>script(FICHA+x)));if(!window.hhLeitor)throw Error('O leitor não abriu.');return window.hhLeitor;
+      await Promise.all(L.map(x=>script(FICHA+x)));/* peças do montador: sem elas o leitor continua valendo */await script(FICHA+'scripts/montador-v8.js?v='+versao).catch(()=>{});if(!window.hhLeitor)throw Error('O leitor não abriu.');return window.hhLeitor;
     })().catch(e=>{pronto=null;throw e;});
   }
   const le=(tipo,d)=>window.hhLeitor?.ler(tipo,d);
   /* luta a frase sozinha: uma vez com ela e outra sem, com os mesmos dados */
   function testa(tipo,d,frase,tipos){
-    const P=window.hhProva;if(!P)return null;const base={...d,name:d.name&&!window.hhLeitor.pronta(tipo,d.name)?d.name:'Teste'};
+    const P=window.hhProva;if(!P)return null;if(frase.mec)return [P.testa(tipo,{...d,name:'Teste',text:d.text,sem:String(d.text).replace(frase.txt,'').trim()},{mec:frase.mec,tipos})];const base={...d,name:d.name&&!window.hhLeitor.pronta(tipo,d.name)?d.name:'Teste'};
     if(frase.velha)return [P.testa(tipo,{...base,text:frase.txt},{regra:null,tipos})];
     return (frase.regras||[]).map(regra=>P.testa(tipo,{...base,text:d.text},{regra,tipos}));
   }
@@ -49,15 +49,15 @@
       ['Regra',['Tem prioridade +1.','Nunca erra.','Atravessa Protect.','O alvo não pode trocar por 3 turnos.']]]};
   const conta=r=>{const L=r.frases.filter(f=>f.ok!=='fora'&&f.ok!=='conto');return {n:L.length,sim:L.filter(f=>f.ok==='sim').length,parte:L.filter(f=>f.ok==='parte').length,nao:L.filter(f=>f.ok==='nao').length};};
   function linhaHTML(f,i,tipo){
-    const [s,t]=SELO[f.ok],luta=f.regras?.length||f.velha;
-    return `<li class="lt-f ${f.ok}"><i title="${t}">${s}</i><div><p>${esc(f.txt)}</p>${f.diz.map(x=>`<b>${esc(x)}</b>`).join('')}${(f.sup||[]).map(x=>`<small>O leitor ${esc(x)}.</small>`).join('')}${f.ok==='nao'?`<small>A luta ignora esta frase.${f.resto?.length?` Palavras que ele não ligou a nada: ${esc(f.resto.slice(0,8).join(', '))}.`:''}</small>`:f.ok==='parte'&&f.resto?.length?`<small>Ficou de fora: ${esc(f.resto.slice(0,8).join(', '))}.</small>`:''}<div class="lt-luta" hidden></div></div>${luta?`<button type="button" class="lt-b" data-lt="testa" data-i="${i}">▶ Testar</button>`:''}</li>`;
+    const [s,t]=SELO[f.ok],luta=f.regras?.length||f.velha||f.mec&&window.hhProva;
+    return `<li class="lt-f ${f.ok}"><i title="${t}">${s}</i><div><p>${esc(f.txt)}</p>${f.diz.map(x=>`<b>${esc(x)}</b>`).join('')}${(f.sup||[]).map(x=>`<small>O leitor ${esc(x)}.</small>`).join('')}${f.ok==='nao'?`<small>A luta ignora esta frase.${f.resto?.length?` Palavras que ele não ligou a nada: ${esc(f.resto.slice(0,8).join(', '))}.`:''}</small>`:f.ok==='parte'&&f.resto?.length?`<small>Ficou de fora: ${esc(f.resto.slice(0,8).join(', '))}.</small>`:''}<div class="lt-luta" hidden></div></div><div class="lt-fim">${luta?`<button type="button" class="lt-b" data-lt="testa" data-i="${i}">▶ Testar</button>`:''}<button type="button" class="lt-tira" data-lt="tira" data-i="${i}" title="Tirar do texto" aria-label="Tirar do texto: ${esc(f.txt)}">✕</button></div></li>`;
   }
   function painelHTML(tipo,d){
-    if(!String(d.text||'').trim())return `<div class="lt-topo"><span class="lt-nome">LEITOR</span><span class="lt-n">Escreva o efeito para ver o que a batalha entende.</span><button type="button" class="lt-b" data-lt="frases">+ Frases</button></div><div class="lt-frases" hidden></div>`;
+    if(!String(d.text||'').trim())return `<div class="lt-topo"><span class="lt-nome">LEITOR</span><span class="lt-n">Escreva o efeito para ver o que a batalha entende.</span>${window.hhMontador?'<button type="button" class="lt-b" data-lt="montar">+ Mecânicas</button>':''}<button type="button" class="lt-b" data-lt="frases">Exemplos</button></div><div class="lt-frases" hidden></div>`;
     const r=le(tipo,d),c=conta(r);
     if(r.pronta)return `<div class="lt-topo"><span class="lt-nome">LEITOR</span><span class="lt-n">Regra pronta</span></div><p class="lt-aviso"><b>${esc(d.name)}</b> já tem regra própria no site. A luta usa a regra pronta, e não este texto. Para o texto valer, dê outro nome.</p>`;
     const cheio=c.n?Math.round(100*(c.sim+c.parte/2)/c.n):0;
-    return `<div class="lt-topo"><span class="lt-nome">LEITOR</span><span class="lt-n">${c.n?`${c.sim} de ${c.n} ${c.n>1?'frases':'frase'}${c.parte?`, ${c.parte} em parte`:''}`:'Nenhuma regra de luta'}</span><span class="lt-barra"><i style="width:${cheio}%" class="${c.nao?'r':c.parte?'y':'g'}"></i></span><button type="button" class="lt-b" data-lt="frases">+ Frases</button></div><div class="lt-frases" hidden></div>
+    return `<div class="lt-topo"><span class="lt-nome">LEITOR</span><span class="lt-n">${c.n?`${c.sim} de ${c.n} ${c.n>1?'frases':'frase'}${c.parte?`, ${c.parte} em parte`:''}`:'Nenhuma regra de luta'}</span><span class="lt-barra"><i style="width:${cheio}%" class="${c.nao?'r':c.parte?'y':'g'}"></i></span>${window.hhMontador?'<button type="button" class="lt-b" data-lt="montar">+ Mecânicas</button>':''}<button type="button" class="lt-b" data-lt="frases">Exemplos</button></div><div class="lt-frases" hidden></div>
       ${r.limite?'<p class="lt-aviso">O texto passa de 900 letras. A batalha só recebe as primeiras 900.</p>':''}<ul>${r.frases.map((f,i)=>linhaHTML(f,i,tipo)).join('')}</ul>`;
   }
   function lutaHTML(R){
@@ -95,8 +95,10 @@
     const b=e.target.closest('[data-lt]');if(!b)return;const p=b.closest('.lt'),t=p?._t;if(!t)return;e.preventDefault();const {tipo,d,tipos}=dados(t);
     if(b.dataset.lt==='de-novo')pinta(t);
     if(b.dataset.lt==='frases'){const q=p.querySelector('.lt-frases');if(q.hidden)abreFrases(p,tipo);else q.hidden=true;}
+    if(b.dataset.lt==='montar')window.POKEDEX_MONTADOR?.abre(t);
+    if(b.dataset.lt==='tira'){const f=le(tipo,d).frases[+b.dataset.i];t.value=t.value.replace(f.txt,'').replace(/ {2,}/g,' ').trim();t.dispatchEvent(new Event('input',{bubbles:true}));pinta(t);}
     if(b.dataset.lt==='poe'){const s=t.value.trimEnd();t.value=(s?s+(/[.!?]$/.test(s)?' ':'. '):'')+b.textContent;t.dispatchEvent(new Event('input',{bubbles:true}));pinta(t);}
-    if(b.dataset.lt==='testa'){const f=le(tipo,d).frases[+b.dataset.i],q=b.parentElement.querySelector('.lt-luta');if(!q.hidden){q.hidden=true;b.textContent='▶ Testar';return;}q.innerHTML=lutaHTML(testa(tipo,d,f,tipos.filter(Boolean)));q.hidden=false;b.textContent='Fechar';}
+    if(b.dataset.lt==='testa'){const f=le(tipo,d).frases[+b.dataset.i],q=b.closest('.lt-f').querySelector('.lt-luta');if(!q.hidden){q.hidden=true;b.textContent='▶ Testar';return;}q.innerHTML=lutaHTML(testa(tipo,d,f,tipos.filter(Boolean)));q.hidden=false;b.textContent='Fechar';}
   });
   const olha=raiz=>raiz.querySelectorAll?.(CAMPOS).forEach(t=>{if(!t._lt?.isConnected)pinta(t);});
   /* leitor avulso: escrever sem abrir nenhum Pokémon */
@@ -106,5 +108,5 @@
     const m=document.getElementById('modal');m.dataset.kind='leitor';const troca=()=>m.classList.toggle('lt-golpe',v(document,'#ltTipo')==='golpe');m.querySelector('#ltTipo').addEventListener('change',troca);troca();olha(m);document.getElementById('ltTexto').focus();
   }
   document.addEventListener('DOMContentLoaded',()=>{const m=document.getElementById('modal');if(!m)return;let q=0;new MutationObserver(()=>{cancelAnimationFrame(q);q=requestAnimationFrame(()=>olha(m));}).observe(m,{childList:true,subtree:true});});
-  window.POKEDEX_LEITOR={carrega,le,testa,conta,abre,pinta,lutaHTML,FICHA,FRASES,get versao(){return versao;}};
+  window.POKEDEX_LEITOR={dados,carrega,le,testa,conta,abre,pinta,lutaHTML,FICHA,FRASES,get versao(){return versao;}};
 })();
