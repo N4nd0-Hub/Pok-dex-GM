@@ -136,3 +136,5 @@ html body .mg-ganho{margin:0 0 13px}html body .mg-perfis{grid-template-columns:r
   .mg-antes{grid-template-columns:96px 30px minmax(0,1fr);gap:7px}.mg-antes>.ei{width:24px;height:24px;background-size:504px 24px;background-position-x:calc(var(--i)*-24px)}.mg-antes figure div{height:104px}.mg-antes figure img{max-height:96px}.mg-zona{min-height:190px}
   html body .mg-st{grid-template-columns:58px minmax(0,1fr) 56px 46px}.mg-st em{padding:3px 4px;font-size:12px}html body .mg-perfis{grid-template-columns:repeat(3,minmax(0,1fr))}html body .mg-prox{width:100%}
 }
+.nv.rwk{background:url(assets/icone-rework.png?v=1) 0 0/100% 100% no-repeat}#classFilter[hidden]{display:none}
+@media(min-width:781px){.filters:has(#classFilter[hidden]) .search-wrap{grid-column:span 2}}
