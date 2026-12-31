@@ -48,7 +48,7 @@
   const area=(l,p,v,ph='')=>`<label class="field full"><span class="ed-rot">${l}</span><textarea data-path="${p}" placeholder="${esc(ph)}">${esc(v)}</textarea></label>`;
   function abilityRow(a,i,fi=null){const p=fi==null?'data-ability-index':'data-form-ability-index',m=fi==null?'':`data-form-index="${fi}"`;
     return `<div class="repeat-entry ed-ab"><div class="repeat-entry-head"><span>${i?'Ability '+(i+1):'Principal'}</span><span>${i?`<button type="button" class="mv-b" data-ed="abSobe" data-i="${i}" data-fi="${fi??''}" title="Subir" aria-label="Subir Ability">↑</button>`:''}<button type="button" class="mv-b ruim" data-action="removeAbility" data-index="${i}" ${m} title="Remover" aria-label="Remover Ability">✕</button></span></div><div class="field-grid"><div class="field"><label>Nome em inglês</label><input ${p}="${i}" data-subfield="name" ${m} value="${esc(a.name||'')}" autocomplete="off"></div><div class="field full"><label>Efeito em português</label><textarea ${p}="${i}" data-subfield="text" ${m}>${esc(a.text||'')}</textarea></div></div></div>`;}
-  const TIPOF={mega:'Mega',alternate:'Outra forma',regional:'Regional',shiny:'Shiny',primal:'Primal',gigantamax:'Gigantamax',other:'Outra'};
+  const TIPOF={mega:'Mega',alternate:'Outra forma',trigger:'Por gatilho',regional:'Regional',shiny:'Shiny',primal:'Primal',gigantamax:'Gigantamax',other:'Outra'};
   const VIS={published:'Aparece',draft:'Rascunho',archived:'Arquivada'};
   /* ---------- etapas ---------- */
   const E={
@@ -69,6 +69,7 @@
         <section class="ed-bloco"><h3>Tipos</h3>${tipos(f.type1,f.type2,`data-ed="tipoF" data-i="${i}"`)}</section>
         <section class="ed-bloco"><h3>Atributos <small>${soma(f.baseStats)-soma(e.model.baseStats)>=0?'+':'−'}${Math.abs(soma(f.baseStats)-soma(e.model.baseStats))} de BST em relação ao normal</small></h3>${barras(f.baseStats,i)}</section>
         <section class="ed-bloco"><h3>Abilities da forma</h3><div class="repeat-list">${f.abilities.map((a,j)=>abilityRow(a,j,i)).join('')}</div><button type="button" class="btn btn-outline btn-sm mt" data-action="addFormAbility" data-index="${i}">+ Criar Ability</button></section>
+        ${root.POKEDEX_FORMAS?.bloco(i)||''}
         <section class="ed-bloco"><h3>Regras da forma</h3><label class="field full"><textarea data-form-index="${i}" data-form-field="specialRules" aria-label="Regras da forma">${esc(f.specialRules||'')}</textarea></label><details class="ed-mais"><summary>Avançado</summary><label class="field"><span class="ed-rot">Endereço (slug)</span><input data-form-index="${i}" data-form-field="slug" value="${esc(f.slug||'')}"></label></details></section></div>`:'<p class="ev-vazio">Megas, formas regionais e a forma para onde uma Ability como "ativa sua outra forma" leva ficam aqui.</p>'}`;},
     rules(e){const s=e.model;return `<section class="ed-bloco"><h3>Regras especiais</h3>${area('Os jogadores veem','specialRules',s.specialRules||'','Efeitos adicionais, condições, Gimmicks…')}</section><section class="ed-bloco"><h3>Notas do Mestre</h3>${area('Só você vê','notes',s.notes||'')}</section>`;}
   };

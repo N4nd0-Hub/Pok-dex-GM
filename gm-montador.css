@@ -13,3 +13,5 @@
 .mtd-aviso{margin-top:8px;color:#8cf0a4;font:600 13px/1.4 var(--lt)}.mtd-aviso:empty{display:none}
 .lt-tira{display:grid;place-items:center;width:36px;height:36px;border:3px solid #02060a;background:#17394a;color:#ffb4a0;font:400 14px var(--px)}.lt-tira:hover{background:#7c2c1c;color:#fff}.lt-fim{display:flex;gap:6px;align-items:center}
 @media(max-width:640px){.mtd{padding:9px}.mtd-l{grid-template-columns:1fr;gap:4px}.mtd-l>b{padding-top:0}.mtd-p .btn{width:100%}.mtd-pecas{max-height:250px}.lt-f>.lt-fim{grid-column:2}}
+/* gatilhos de forma (gm-formas.js) */
+.fgt-sai{margin-top:10px}.fgt-sai .mtd-l{margin:0}.fgt-x{flex:1 1 200px;min-width:0;min-height:40px;padding:6px 10px;border:3px solid #02060a;background:#17394a;color:#fff;font:600 14px var(--lt)}.fgt .mtd-c:hover{filter:brightness(1.18)}

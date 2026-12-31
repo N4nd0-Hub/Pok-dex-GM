@@ -31,7 +31,7 @@
   }
   // a forma para onde uma Ability como "ativa sua outra forma" leva: a primeira que não é Mega nem Shiny
   const outraDe=(s,F)=>{const f=F.find(f=>!/mega|primal|shiny|gigantamax/i.test((f.kind||'')+' '+(f.name||''))&&f.status!=='archived');if(!f)return null;const st={};for(const k of K.filter(k=>k!=='hp')){const d=(Number(f.baseStats?.[k])||0)-(Number(s.baseStats?.[k])||0);if(f.baseStats&&d)st[k]=d;}return {nome:f.name,tipos:[f.type1,f.type2],st,arte:f};};
-  const deEspecie=(s,F)=>({k:'sp',meu:1,nome:s.name||'Sem nome',tipos:[s.type1,s.type2],baseStats:s.baseStats,abilities:abs(s),moves:(s.moves||[]).filter(m=>m.name),arte:s,megas:F.filter(f=>/mega|primal/i.test(f.kind||'')&&f.status!=='archived').map(f=>({nome:f.name,tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),arte:f})),outra:outraDe(s,F)});
+  const deEspecie=(s,F)=>({k:'sp',meu:1,nome:s.name||'Sem nome',tipos:[s.type1,s.type2],baseStats:s.baseStats,abilities:abs(s),moves:(s.moves||[]).filter(m=>m.name),arte:s,megas:F.filter(f=>/mega|primal/i.test(f.kind||'')&&f.status!=='archived').map(f=>({nome:f.name,tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),arte:f})),outra:outraDe(s,F),formas:F.filter(f=>!/mega|primal|shiny|gigantamax/i.test(f.kind||'')&&f.status!=='archived'&&/forma|derrotad/i.test(f.specialRules||'')).map(f=>({f,o:outraDe(s,[{...f,kind:'alternate',name:'Forma'}]),hp:(Number(f.baseStats?.hp)||0)-(Number(s.baseStats?.hp)||0)})).map(({f,o,hp})=>({...o,nome:f.name||'Forma',st:hp>0?{...o.st,hp}:o.st,ability:abs(f)[0],regras:String(f.specialRules).slice(0,900)}))});
   const deForma=(f,s)=>({k:'fo',meu:1,nome:f.name||'Forma',tipos:[f.type1,f.type2],baseStats:f.baseStats,abilities:abs(f),moves:(s?.moves||[]).filter(m=>m.name),arte:f,megas:[]});
   async function foto(x){const u=x?.coverUrl||x?.artUrl||x?.thumbUrl||x?.parentSpriteUrl;if(u)return new URL(u,location.href).href;const id=x?.coverArtId||x?.artId;try{const r=id?await A().assetImage(id,false):'';return /^data:image\/svg/.test(r)?'':r;}catch(e){return '';}}
   const SPR=id=>`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
@@ -54,6 +54,7 @@
     const ab=b.abilities[c.ab]||b.abilities[0]||{},L=await Promise.all(sel(c,b).map(async s=>{const m=acha(b,s);if(!m.slug)return m;try{const d=await window.POKEDEX_MOVE_LOOKUP.lookup(s,app().moveLibrary);return {...m,...d,priority:m.priority};}catch(e){return m;}}));
     return {name:b.nome,types:b.tipos.filter(Boolean),baseStats:b.baseStats,level:c.level,estilo:estilo(c,b),pontos:pts(c,b),nature:c.nature,ability:ab.name||'',abilityText:ab.text||'',species:b.slug||b.golpesDe||'',moves:L,img:await foto(b.arte),item:c.item||'',
       outraForma:b.outra?{name:b.outra.nome,types:b.outra.tipos.filter(Boolean),img:await foto(b.outra.arte),st:b.outra.st}:null,
+      formas:await Promise.all((b.formas||[]).map(async f=>({name:f.nome,types:f.tipos.filter(Boolean),img:await foto(f.arte),st:f.st,ability:f.ability?.name||'',abilityText:f.ability?.text||'',regras:f.regras}))),
       megas:await Promise.all(b.megas.map(async m=>({name:m.nome,types:m.tipos.filter(Boolean),baseStats:m.baseStats,ability:m.abilities[0]?.name||'',abilityText:m.abilities[0]?.text||'',img:await foto(m.arte)})))};
   }
   /* a montagem de cada Pokémon fica guardada neste navegador */
