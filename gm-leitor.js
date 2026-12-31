@@ -21,6 +21,8 @@
       await Promise.all(L.map(x=>script(FICHA+x)));/* peças do montador: sem elas o leitor continua valendo */await script(FICHA+'scripts/montador-v8.js?v='+versao).catch(()=>{});if(!window.hhLeitor)throw Error('O leitor não abriu.');return window.hhLeitor;
     })().catch(e=>{pronto=null;throw e;});
   }
+  /* formas alternativas (Ninetales Alola, Rotom Heat…): a tabela é a da Ficha. Sem ela, as telas seguem só com as espécies */
+  let fms=null;const formas=()=>fms||=script(FICHA+'scripts/formas-v8.js?d='+new Date().toISOString().slice(0,13)).then(()=>window.hhFormas?.LISTA||[]).catch(()=>{fms=null;return [];});
   const le=(tipo,d)=>window.hhLeitor?.ler(tipo,d);
   /* luta a frase sozinha: uma vez com ela e outra sem, com os mesmos dados */
   function testa(tipo,d,frase,tipos){
@@ -108,5 +110,5 @@
     const m=document.getElementById('modal');m.dataset.kind='leitor';const troca=()=>m.classList.toggle('lt-golpe',v(document,'#ltTipo')==='golpe');m.querySelector('#ltTipo').addEventListener('change',troca);troca();olha(m);document.getElementById('ltTexto').focus();
   }
   document.addEventListener('DOMContentLoaded',()=>{const m=document.getElementById('modal');if(!m)return;let q=0;new MutationObserver(()=>{cancelAnimationFrame(q);q=requestAnimationFrame(()=>olha(m));}).observe(m,{childList:true,subtree:true});});
-  window.POKEDEX_LEITOR={dados,carrega,le,testa,conta,abre,pinta,lutaHTML,FICHA,FRASES,get versao(){return versao;}};
+  window.POKEDEX_LEITOR={dados,carrega,formas,le,testa,conta,abre,pinta,lutaHTML,FICHA,FRASES,get versao(){return versao;}};
 })();
